@@ -20,6 +20,10 @@ esp32:
 external_components:
   - source: github://andyboeh/esphome-dmx512
     components: [ dmx512 ]
+  - source:
+      type: local
+      path: local_components
+    components: [front_spi_overlay]
 
 uart:
   id: uart_bus
@@ -75,7 +79,9 @@ ethernet:
   type: LAN8720
   mdc_pin: GPIO23
   mdio_pin: GPIO18
-  clk_mode: GPIO17_OUT
+  clk:
+    pin: GPIO17
+    mode: CLK_OUT
   phy_addr: 0
   power_pin: GPIO12
   use_address: 192.168.105.110
@@ -93,12 +99,14 @@ ota:
 # Multiple SPI buses for LED strips
 spi:
   - id: spi_downlight
+    interface: software
     clk_pin: GPIO13   
     mosi_pin: GPIO14 
   - id: spi_printer
     clk_pin: GPIO15  
     mosi_pin: GPIO16 
   - id: spi_front
+    interface: spi2
     clk_pin: GPIO32
     mosi_pin: GPIO33
 
@@ -154,11 +162,13 @@ light:
           min_brightness: 25%
           max_brightness: 100%
 
-  - platform: spi_led_strip
+  - platform: front_spi_overlay
     id: front_leds
+    output_id: front_overlay_output
     name: "Front LED Strip"
     spi_id: spi_front
-    num_leds: 151
+    data_rate: 2MHz
+    num_leds: 266  # Left side 37, left fingers 96, right fingers 96, right side 37.
     default_transition_length: 0.2s
     effects:
       - pulse:
@@ -177,6 +187,544 @@ light:
           name: "Twinkle"
           twinkle_probability: 50%   # Low probability = less chaotic, calmer
           progress_interval: 10ms  # Slower updates = smoother animation
+
+      - addressable_lambda:
+          name: "Looplicht (3 leds)"
+          update_interval: 8ms
+          lambda: |-
+            static front_spi_overlay::EffectClock clock;
+            const int steps = clock.steps(id(front_effect_speed).state, millis(), initial_run);
+            if (!initial_run && steps == 0)
+              return;
+
+            constexpr int panel_size = front_spi_overlay::PANEL_LEDS;
+            front_spi_overlay::EffectFrame frame(it);
+
+            static int position = 0;
+            if (initial_run)
+              position = 0;
+
+            position = (position + steps) % (panel_size - 2);
+            it.all() = Color::BLACK;
+            for (int pixel = position; pixel < position + 3; pixel++)
+              frame.linear_pixel(pixel, current_color);
+            frame.finish_linear();
+
+      - addressable_lambda:
+          name: "Pingpong (1 led)"
+          update_interval: 8ms
+          lambda: |-
+            static front_spi_overlay::EffectClock clock;
+            const int steps = clock.steps(id(front_effect_speed).state, millis(), initial_run);
+            if (!initial_run && steps == 0)
+              return;
+
+            constexpr int panel_size = front_spi_overlay::PANEL_LEDS;
+            front_spi_overlay::EffectFrame frame(it);
+
+            static int phase = 0;
+            constexpr int end = panel_size - 1;
+            constexpr int cycle = 2 * end;
+            if (initial_run)
+              phase = 0;
+            phase = (phase + steps) % cycle;
+            const int position = phase <= end ? phase : cycle - phase;
+
+            it.all() = Color::BLACK;
+            frame.linear_pixel(position, current_color);
+            frame.finish_linear();
+
+      - addressable_lambda:
+          name: "Dubbele loper (2 leds)"
+          update_interval: 8ms
+          lambda: |-
+            static front_spi_overlay::EffectClock clock;
+            const int steps = clock.steps(id(front_effect_speed).state, millis(), initial_run);
+            if (!initial_run && steps == 0)
+              return;
+
+            constexpr int panel_size = front_spi_overlay::PANEL_LEDS;
+            front_spi_overlay::EffectFrame frame(it);
+
+            static int position = 0;
+            if (initial_run)
+              position = 0;
+
+            const auto color = current_color;
+            const int count = panel_size;
+            position = (position + steps) % count;
+            it.all() = Color::BLACK;
+            frame.linear_pixel(position, color);
+            frame.linear_pixel((position + count / 2) % count, color);
+            frame.finish_linear();
+
+      - addressable_lambda:
+          name: "Ademlicht (3 leds)"
+          update_interval: 8ms
+          lambda: |-
+            static front_spi_overlay::EffectClock clock;
+            const int steps = clock.steps(id(front_effect_speed).state, millis(), initial_run);
+            if (!initial_run && steps == 0)
+              return;
+
+            constexpr int panel_size = front_spi_overlay::PANEL_LEDS;
+            front_spi_overlay::EffectFrame frame(it);
+
+            static int phase = 0;
+            if (initial_run)
+              phase = 0;
+
+            phase = (phase + 4 * steps) % 128;
+            const int level = phase <= 64 ? phase : 128 - phase;
+            const auto color = current_color * static_cast<uint8_t>(level * 255 / 64);
+            const int count = panel_size;
+            it.all() = Color::BLACK;
+            frame.linear_pixel(count / 4, color);
+            frame.linear_pixel(count / 2, color);
+            frame.linear_pixel(3 * count / 4, color);
+            frame.finish_linear();
+
+      - addressable_lambda:
+          name: "Komeet (12 leds)"
+          update_interval: 8ms
+          lambda: |-
+            static front_spi_overlay::EffectClock clock;
+            const int steps = clock.steps(id(front_effect_speed).state, millis(), initial_run);
+            if (!initial_run && steps == 0)
+              return;
+
+            constexpr int panel_size = front_spi_overlay::PANEL_LEDS;
+            front_spi_overlay::EffectFrame frame(it);
+
+            static int head = 0;
+            if (initial_run)
+              head = 0;
+
+            const int count = panel_size;
+            head = (head + steps) % count;
+            it.all() = Color::BLACK;
+            for (int tail = 0; tail < 12; tail++) {
+              const auto level = static_cast<uint8_t>((64 - 4 * tail) * 255 / 64);
+              frame.linear_pixel((head + count - tail) % count, current_color * level);
+            }
+            frame.finish_linear();
+
+      - addressable_lambda:
+          name: "Streepjes (24 leds)"
+          update_interval: 8ms
+          lambda: |-
+            static front_spi_overlay::EffectClock clock;
+            const int steps = clock.steps(id(front_effect_speed).state, millis(), initial_run);
+            if (!initial_run && steps == 0)
+              return;
+
+            constexpr int panel_size = front_spi_overlay::PANEL_LEDS;
+            front_spi_overlay::EffectFrame frame(it);
+
+            static int position = 0;
+            if (initial_run)
+              position = 0;
+
+            const int count = panel_size;
+            const int spacing = count / 4;
+            const auto color = current_color;
+            position = (position + steps) % spacing;
+            it.all() = Color::BLACK;
+            for (int group = 0; group < 4; group++) {
+              for (int pixel = 0; pixel < 6; pixel++)
+                frame.linear_pixel((position + group * spacing + pixel) % count, color);
+            }
+            frame.finish_linear();
+
+      - addressable_lambda:
+          name: "Halve golf (48 leds)"
+          update_interval: 8ms
+          lambda: |-
+            static front_spi_overlay::EffectClock clock;
+            const int steps = clock.steps(id(front_effect_speed).state, millis(), initial_run);
+            if (!initial_run && steps == 0)
+              return;
+
+            constexpr int panel_size = front_spi_overlay::PANEL_LEDS;
+            front_spi_overlay::EffectFrame frame(it);
+
+            static int position = 0;
+            if (initial_run)
+              position = 0;
+
+            const int count = panel_size;
+            const int width = count / 2;
+            position = (position + steps) % count;
+            it.all() = Color::BLACK;
+            for (int offset = 0; offset < width; offset++) {
+              const int edge = offset < width / 2 ? offset : width - 1 - offset;
+              const auto level = static_cast<uint8_t>(64 + 191 * edge / ((width - 1) / 2));
+              frame.linear_pixel((position + offset) % count, current_color * level);
+            }
+            frame.finish_linear();
+
+      - addressable_lambda:
+          name: "Radar"
+          update_interval: 8ms
+          lambda: |-
+            static front_spi_overlay::EffectClock clock;
+            static int phase = 0;
+            const int steps = clock.steps(id(front_effect_speed).state, millis(), initial_run);
+            if (!initial_run && steps == 0)
+              return;
+
+            front_spi_overlay::EffectFrame frame(it);
+            if (initial_run)
+              phase = 0;
+            phase = (phase + steps) % 64;
+            
+            const float angle = phase * 0.09817477f;
+            const float beam_x = std::cos(angle);
+            const float beam_y = std::sin(angle);
+            // The first column starts at the bottom; each next column reverses direction.
+            const auto &heights = front_spi_overlay::FINGER_HEIGHTS;
+            int start = 0;
+            for (int x = 0; x < 10; x++) {
+              const int height = heights[x];
+              const int dx = 2 * x - 9;
+              for (int row = 0; row < height; row++) {
+                const int y = 2 * row + 12 - height;
+                const int pixel = start + (x % 2 == 0 ? height - 1 - row : row);
+                uint8_t level = 0;
+                const int dy = y - 11;
+                const float forward = dx * beam_x + dy * beam_y;
+                const float sideways = dy * beam_x - dx * beam_y;
+                const float trail_width = 1.3f + forward * 0.42f;
+                if (forward >= 0 && sideways >= -0.75f && sideways <= trail_width) {
+                  const float trail = sideways > 0 ? sideways / trail_width : 0.0f;
+                  level = static_cast<uint8_t>(255.0f - 213.0f * trail);
+                }
+                frame.matrix_pixel(pixel, row + (front_spi_overlay::PANEL_ROWS - height) / 2, current_color * level);
+              }
+              start += height;
+            }
+            frame.finish_matrix();
+
+      - addressable_lambda:
+          name: "Diamantpuls"
+          update_interval: 8ms
+          lambda: |-
+            static front_spi_overlay::EffectClock clock;
+            static int phase = 0;
+            const int steps = clock.steps(id(front_effect_speed).state, millis(), initial_run);
+            if (!initial_run && steps == 0)
+              return;
+
+            front_spi_overlay::EffectFrame frame(it);
+            if (initial_run)
+              phase = 0;
+            phase = (phase + steps) % 26;
+            
+            // The first column starts at the bottom; each next column reverses direction.
+            const auto &heights = front_spi_overlay::FINGER_HEIGHTS;
+            int start = 0;
+            for (int x = 0; x < 10; x++) {
+              const int height = heights[x];
+              const int dx = std::abs(2 * x - 9);
+              for (int row = 0; row < height; row++) {
+                const int y = 2 * row + 12 - height;
+                const int pixel = start + (x % 2 == 0 ? height - 1 - row : row);
+                uint8_t level = 0;
+                const int distance = dx + std::abs(y - 11);
+                const int tail = phase - distance;
+                if (tail >= 0 && tail < 6)
+                  level = (54 - 8 * tail) * 255 / 54;
+                frame.matrix_pixel(pixel, row + (front_spi_overlay::PANEL_ROWS - height) / 2, current_color * level);
+              }
+              start += height;
+            }
+            frame.finish_matrix();
+
+      - addressable_lambda:
+          name: "Meteorenregen"
+          update_interval: 8ms
+          lambda: |-
+            static front_spi_overlay::EffectClock clock;
+            static int phase = 0;
+            const int steps = clock.steps(id(front_effect_speed).state, millis(), initial_run);
+            if (!initial_run && steps == 0)
+              return;
+
+            front_spi_overlay::EffectFrame frame(it);
+            if (initial_run)
+              phase = 0;
+            phase = (phase + steps) % 136;
+            
+            // The first column starts at the bottom; each next column reverses direction.
+            const auto &heights = front_spi_overlay::FINGER_HEIGHTS;
+            int start = 0;
+            for (int x = 0; x < 10; x++) {
+              const int height = heights[x];
+              const int travel = phase + phase * (x % 3) / 4;
+              const int head = (travel + 7 * x + 3 * (x % 3)) % 34 - 4;
+              for (int row = 0; row < height; row++) {
+                const int y = 2 * row + 12 - height;
+                const int pixel = start + (x % 2 == 0 ? height - 1 - row : row);
+                uint8_t level = 0;
+                const int tail = head - y;
+                if (tail >= 0 && tail < 8)
+                  level = (52 - 6 * tail) * 255 / 52;
+                frame.matrix_pixel(pixel, row + (front_spi_overlay::PANEL_ROWS - height) / 2, current_color * level);
+              }
+              start += height;
+            }
+            frame.finish_matrix();
+
+      - addressable_lambda:
+          name: "DNA-golf"
+          update_interval: 8ms
+          lambda: |-
+            static front_spi_overlay::EffectClock clock;
+            static int phase = 0;
+            const int steps = clock.steps(id(front_effect_speed).state, millis(), initial_run);
+            if (!initial_run && steps == 0)
+              return;
+
+            front_spi_overlay::EffectFrame frame(it);
+            if (initial_run)
+              phase = 0;
+            phase = (phase + steps) % 32;
+            
+            const float angle = phase * 0.19634954f;
+            // The first column starts at the bottom; each next column reverses direction.
+            const auto &heights = front_spi_overlay::FINGER_HEIGHTS;
+            int start = 0;
+            for (int x = 0; x < 10; x++) {
+              const int height = heights[x];
+              const int crest = static_cast<int>(11.5f + 8.0f * std::sin(angle + 0.65f * x));
+              const int opposite = 22 - crest;
+              for (int row = 0; row < height; row++) {
+                const int y = 2 * row + 12 - height;
+                const int pixel = start + (x % 2 == 0 ? height - 1 - row : row);
+                uint8_t level = 0;
+                const int distance = std::min(std::abs(y - crest), std::abs(y - opposite));
+                if (distance < 4)
+                  level = (48 - 11 * distance) * 255 / 48;
+                frame.matrix_pixel(pixel, row + (front_spi_overlay::PANEL_ROWS - height) / 2, current_color * level);
+              }
+              start += height;
+            }
+            frame.finish_matrix();
+
+      - addressable_lambda:
+          name: "Fotoafteller 3-2-1"
+          update_interval: 16ms
+          lambda: |-
+            const uint32_t now = millis();
+
+            static uint32_t started = 0;
+            if (initial_run)
+              started = now;
+            const uint32_t elapsed = (now - started) % 4200;
+            static constexpr uint8_t digits[3][7] = {
+              {0b11111, 0b00001, 0b00001, 0b01111, 0b00001, 0b00001, 0b11111},
+              {0b11111, 0b00001, 0b00001, 0b11111, 0b10000, 0b10000, 0b11111},
+              {0b00100, 0b01100, 0b00100, 0b00100, 0b00100, 0b00100, 0b01110},
+            };
+
+            front_spi_overlay::EffectFrame frame(it);
+            const auto &heights = front_spi_overlay::FINGER_HEIGHTS;
+            int start = 0;
+            // The first column starts at the bottom; each next column is reversed.
+            for (int x = 0; x < 10; x++) {
+              const int height = heights[x];
+              for (int row = 0; row < height; row++) {
+                const int y = row + (12 - height) / 2;
+                const int pixel = start + (x % 2 == 0 ? height - 1 - row : row);
+                uint8_t level = 0;
+                if (elapsed < 3000 && x >= 3 && x <= 7 && y >= 2 && y <= 8) {
+                  if ((digits[elapsed / 1000][y - 2] & (1u << (7 - x))) != 0)
+                    level = 255;
+                } else if (elapsed >= 3000 && elapsed < 3360) {
+                  const bool horizontal = (y == 3 || y == 8) && x >= 2 && x <= 7;
+                  const bool vertical = (x == 2 || x == 7) && y >= 3 && y <= 8;
+                  if (horizontal || vertical)
+                    level = 255 - static_cast<int>(elapsed - 3000) / 2;
+                }
+                const auto color = current_color * level;
+                frame.matrix_pixel(pixel, y, color);
+              }
+              start += height;
+            }
+            frame.finish_matrix();
+
+      - addressable_lambda:
+          name: "REC-kader"
+          update_interval: 8ms
+          lambda: |-
+            static front_spi_overlay::EffectClock clock;
+            static int phase = 0;
+            const int steps = clock.steps(id(front_effect_speed).state, millis(), initial_run, 2);
+            if (!initial_run && steps == 0)
+              return;
+            if (initial_run)
+              phase = 0;
+            phase = (phase + steps) % 32;
+
+            const int pulse = phase <= 16 ? phase : 32 - phase;
+
+            front_spi_overlay::EffectFrame frame(it);
+            const auto &heights = front_spi_overlay::FINGER_HEIGHTS;
+            int start = 0;
+            // The first column starts at the bottom; each next column is reversed.
+            for (int x = 0; x < 10; x++) {
+              const int height = heights[x];
+              for (int row = 0; row < height; row++) {
+                const int y = row + (12 - height) / 2;
+                const int pixel = start + (x % 2 == 0 ? height - 1 - row : row);
+                uint8_t level = 0;
+                const bool corner_vertical = (x == 1 || x == 8) && (y == 3 || y == 4 || y == 8 || y == 9);
+                const bool corner_horizontal = (x == 2 || x == 7) && (y == 3 || y == 9);
+                if (corner_vertical || corner_horizontal)
+                  level = 86;
+                if ((x == 6 || x == 7) && (y == 4 || y == 5))
+                  level = 70 + 185 * pulse / 16;
+                const auto color = current_color * level;
+                frame.matrix_pixel(pixel, y, color);
+              }
+              start += height;
+            }
+            frame.finish_matrix();
+
+      - addressable_lambda:
+          name: "Filmstrip"
+          update_interval: 8ms
+          lambda: |-
+            static front_spi_overlay::EffectClock clock;
+            static int phase = 0;
+            const int steps = clock.steps(id(front_effect_speed).state, millis(), initial_run, 2);
+            if (!initial_run && steps == 0)
+              return;
+            if (initial_run)
+              phase = 0;
+            phase = (phase + steps) % 18;
+
+            const int shift = phase / 3;
+            const int blend = phase % 3;
+            const auto exposure = [](int column, int film_row) {
+              if (column == 1 || column == 8)
+                return film_row == 1 || film_row == 2 ? 255 : 0;
+              if (column < 2 || column > 7)
+                return 0;
+              if (column == 2 || column == 7 || film_row == 0 || film_row == 5)
+                return 92;
+              return film_row == 2 || film_row == 3 ? 28 : 10;
+            };
+
+            front_spi_overlay::EffectFrame frame(it);
+            const auto &heights = front_spi_overlay::FINGER_HEIGHTS;
+            int start = 0;
+            // The first column starts at the bottom; each next column is reversed.
+            for (int x = 0; x < 10; x++) {
+              const int height = heights[x];
+              for (int row = 0; row < height; row++) {
+                const int y = row + (12 - height) / 2;
+                const int pixel = start + (x % 2 == 0 ? height - 1 - row : row);
+                uint8_t level = 0;
+                const int film_row = (y + 6 - shift) % 6;
+                level = (exposure(x, film_row) * (3 - blend) + exposure(x, (film_row + 5) % 6) * blend) / 3;
+                const auto color = current_color * level;
+                frame.matrix_pixel(pixel, y, color);
+              }
+              start += height;
+            }
+            frame.finish_matrix();
+
+      - addressable_lambda:
+          name: "Filmklapper"
+          update_interval: 8ms
+          lambda: |-
+            static front_spi_overlay::EffectClock clock;
+            static int phase = 0;
+            const int steps = clock.steps(id(front_effect_speed).state, millis(), initial_run, 2);
+            if (!initial_run && steps == 0)
+              return;
+            if (initial_run)
+              phase = 0;
+            phase = (phase + steps) % 32;
+
+            const int lift = phase < 8 ? phase * 3 / 7 : (phase < 14 ? 3 : (phase < 17 ? 16 - phase : 0));
+
+            front_spi_overlay::EffectFrame frame(it);
+            const auto &heights = front_spi_overlay::FINGER_HEIGHTS;
+            int start = 0;
+            // The first column starts at the bottom; each next column is reversed.
+            for (int x = 0; x < 10; x++) {
+              const int height = heights[x];
+              for (int row = 0; row < height; row++) {
+                const int y = row + (12 - height) / 2;
+                const int pixel = start + (x % 2 == 0 ? height - 1 - row : row);
+                uint8_t level = 0;
+                if (x >= 2 && x <= 7) {
+                  const int lid = 4 - (x - 2) * lift / 5;
+                  if (y == lid)
+                    level = x % 2 == 0 ? 255 : 96;
+                  if (y >= 5 && y <= 9 && (x == 2 || x == 7 || y == 5 || y == 9))
+                    level = 118;
+                  if (y == 7 && x >= 3 && x <= 6)
+                    level = phase >= 17 && phase < 20 ? 255 : 26;
+                }
+                const auto color = current_color * level;
+                frame.matrix_pixel(pixel, y, color);
+              }
+              start += height;
+            }
+            frame.finish_matrix();
+
+      - addressable_lambda:
+          name: "Golf omhoog"
+          update_interval: 8ms
+          lambda: |-
+            static front_spi_overlay::EffectClock clock;
+            static int position = 0;
+            const int steps = clock.steps(id(front_effect_speed).state, millis(), initial_run);
+            if (!initial_run && steps == 0)
+              return;
+            if (initial_run)
+              position = 0;
+
+            position = (position + steps) % front_spi_overlay::WAVE_CYCLE;
+            front_spi_overlay::draw_vertical_wave(it, position, true, current_color);
+
+      - addressable_lambda:
+          name: "Golf heen en weer"
+          update_interval: 8ms
+          lambda: |-
+            static front_spi_overlay::EffectClock clock;
+            static int position = 0;
+            const int steps = clock.steps(id(front_effect_speed).state, millis(), initial_run);
+            if (!initial_run && steps == 0)
+              return;
+            if (initial_run)
+              position = 0;
+
+            constexpr int cycle = front_spi_overlay::WAVE_CYCLE;
+            position = (position + steps) % (2 * cycle);
+            front_spi_overlay::draw_vertical_wave(it, position % cycle, position < cycle, current_color);
+
+      - addressable_lambda:
+          name: "Kaderloop"
+          update_interval: 8ms
+          lambda: |-
+            static front_spi_overlay::EffectClock clock;
+            static int position = 0;
+            const int steps = clock.steps(id(front_effect_speed).state, millis(), initial_run);
+            if (!initial_run && steps == 0)
+              return;
+            if (initial_run)
+              position = 0;
+
+            constexpr int count = front_spi_overlay::FRONT_LEDS;
+            constexpr int tail = 14;
+            position = (position + steps) % count;
+            it.all() = Color::BLACK;
+            for (int age = 0; age < tail; age++)
+              it[(position + count - age) % count] = current_color * static_cast<uint8_t>(255 - 16 * age);
 
   - platform: spi_led_strip
     id: downlight_light
@@ -446,3 +994,41 @@ script:
           # Lower brightness to be "not too distracting"
           brightness: 40%
           effect: "Twinkle"
+
+number:
+  - platform: template
+    id: front_effect_speed
+    name: "Front Effectsnelheid"
+    min_value: 30
+    max_value: 100
+    step: 1
+    mode: slider
+    unit_of_measurement: "%"
+    optimistic: true
+    restore_value: true
+    initial_value: 30
+    on_value:
+      then:
+        - lambda: |-
+            // Convert saved positions from the old 1-10 slider.
+            if (x < 30.0f) {
+              auto call = id(front_effect_speed).make_call();
+              call.set_value(std::clamp(x * 10.0f, 30.0f, 100.0f));
+              call.perform();
+            }
+
+  - platform: template
+    id: front_background_level
+    name: "Front Achtergrond"
+    icon: mdi:brightness-6
+    unit_of_measurement: "%"
+    min_value: 0
+    max_value: 100
+    step: 1
+    mode: slider
+    optimistic: true
+    restore_value: true
+    initial_value: 0
+    on_value:
+      then:
+        - lambda: id(front_overlay_output).set_background_level(x / 100.0f);
