@@ -1,0 +1,25 @@
+Two clips, four bores and screw heads clear. TH35 nominal static fit.
+Hook overlap 1.85 / 1.60 mm, lip play 0.40 mm, wall clearance 2.20 mm.
+J1 plug XY 15.19..30.43 / 29.33..52.93 mm, height above PCB 53.91
+J2 plug XY 16.70..28.86 / 12.55..24.75 mm, height above PCB 35.41
+J8 plug XY 31.17..43.33 / 132.25..144.45 mm, height above PCB 35.41
+J7 plug XY 54.17..66.33 / 132.25..144.45 mm, height above PCB 35.41
+J6 plug XY 90.88..108.12 / 132.25..144.45 mm, height above PCB 35.41
+J3 plug XY 38.02..60.34 / 12.55..24.75 mm, height above PCB 35.41
+J4 plug XY 69.50..91.82 / 12.55..24.75 mm, height above PCB 35.41
+J5 plug XY 100.98..123.30 / 12.55..24.75 mm, height above PCB 35.41
+J1/J2 withdrawal gap 4.58 mm
+J1/J3 withdrawal gap 8.86 mm
+J2/J3 withdrawal gap 9.16 mm
+J3/J4 withdrawal gap 9.16 mm
+J4/J5 withdrawal gap 9.16 mm
+J8/J7 withdrawal gap 10.84 mm
+J1/F1 conservative access gap 1.97 mm
+J3/F2 conservative access gap 13.45 mm
+J4/F3 conservative access gap 13.45 mm
+J5/F4 conservative access gap 13.45 mm
+J1/F1 holder XY gap 2.91 mm
+J3/F2 holder XY gap 14.19 mm
+J4/F3 holder XY gap 14.19 mm
+J5/F4 holder XY gap 14.19 mm
+291 board solids checked, 1 conservative substitutes. 13 service corridors clear.

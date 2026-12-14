@@ -1,0 +1,58 @@
+{
+  "revision": "1.5",
+  "kicad": "10.0.8",
+  "sha256": {
+    "PhotoboothHub-1.5.kicad_pcb": "09ee5b8772faeffd068150b9cbe57a4c03687b3693fb770e4dfcf29692034a3b",
+    "PhotoboothHub-1.5.kicad_pro": "8b365a99ecd82b755f161b4d634d6adb3a3487351f77f2133cf0810f6ac44e79",
+    "PhotoboothHub-1.5.kicad_dru": "059becf779b2e74a57399dbb5ee3f17cef2278e5e08bd454e36e171cd3edf8f5",
+    "1_P1.kicad_sch": "cbf87e3758dfdf1220087be8a9230cb30b50c143f9dffa0e70ee80389f7ed749",
+    "2_P2.kicad_sch": "d2d9e67c4eaaa87605e6a34df08dfdba210115b6afef9dbc2fb8b31ca2c86bcd",
+    "PhotoboothHub-1.5.kicad_sch": "8d92b44c2754c447d5a59c56aacc7287b9b750f62e1c1654afc780185c63303b",
+    "JLCPCB-rev1-5/PhotoboothHub-1.5.zip": "d1ae7ee4517f06c7bdee8081424d79e6ad0fb50929be4911356a5a8a0e2edc8e",
+    "JLCPCB-rev1-5/BOM.csv": "4307ea6339454977d9788585a2193328c2fac74f58133351043ec9ab335e1af3",
+    "JLCPCB-rev1-5/CPL.csv": "21de7f5c7eabc47c4f5dcdfe7d9a5d869562663d55ed763f87e4bb8b0bad17d6",
+    "Photobooth.pretty/Weidmueller_SL_5.08HC_04_180B_4.5SN_2496210000.kicad_mod": "4d479a5215612e3278425a9248a03a3ce41ecf79f3730cffd097ca31d06f385e",
+    "Photobooth.pretty/Weidmueller_SL_5.08HC_04_180B_4.5SN_2496210000_Rev14_J4_J5.kicad_mod": "b11b72b92b939af5ef2b809333111f1d0fbf3b6a8a5182d53da3c54fff767bc1"
+  },
+  "compared_files": [
+    "PhotoboothHub-1.5-B_Cu.gbl",
+    "PhotoboothHub-1.5-B_Mask.gbs",
+    "PhotoboothHub-1.5-B_Silkscreen.gbo",
+    "PhotoboothHub-1.5-Edge_Cuts.gm1",
+    "PhotoboothHub-1.5-F_Cu.gtl",
+    "PhotoboothHub-1.5-F_Mask.gts",
+    "PhotoboothHub-1.5-F_Paste.gtp",
+    "PhotoboothHub-1.5-F_Silkscreen.gto",
+    "PhotoboothHub-1.5-NPTH.drl",
+    "PhotoboothHub-1.5-PTH.drl"
+  ],
+  "ignored": "export timestamps, drill header, blank lines, line endings and outer whitespace",
+  "previous_cart": "PhotoboothHub-1.5_Y16",
+  "placements_per_pcb": 53,
+  "quantity": 5,
+  "project": "PhotoboothHub-1.5_Y17",
+  "layers_changed_vs_Y16": [
+    "PhotoboothHub-1.5-B_Cu.gbl",
+    "PhotoboothHub-1.5-B_Mask.gbs",
+    "PhotoboothHub-1.5-B_Silkscreen.gbo",
+    "PhotoboothHub-1.5-F_Cu.gtl",
+    "PhotoboothHub-1.5-F_Mask.gts",
+    "PhotoboothHub-1.5-F_Silkscreen.gto",
+    "PhotoboothHub-1.5-PTH.drl"
+  ],
+  "top_silkscreen": [
+    "J2 FRONT AUX",
+    "J3 FRONT",
+    "J4 PRINTER",
+    "J5 DOWN",
+    "J8  BUTTON"
+  ],
+  "pcb_eur": 49.04,
+  "pcba_eur": 94.26,
+  "parts_confirmed": 23,
+  "pcb_size_mm": [
+    116,
+    129.5
+  ],
+  "connector_row_y_mm": 21.0
+}

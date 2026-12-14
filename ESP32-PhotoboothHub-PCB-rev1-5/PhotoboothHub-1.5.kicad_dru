@@ -1,0 +1,22 @@
+(version 1)
+(rule "DMX isolation to other connected nets"
+  (condition "A.NetName != '' && B.NetName != '' && A.hasNetclass('DMX_Isolated') && !B.hasNetclass('DMX_Isolated')")
+  (constraint clearance (min 3mm)))
+(rule "Protect main 5V bus from foreign routing"
+  (condition "A.existsOnLayer('F.Cu') && A.NetName != '+5V' && A.intersectsArea('Main 5V bus routing guard')")
+  (constraint disallow track via))
+(rule "Photobooth H1 mounting hardware clearance - pads except H1"
+  (condition "A.Type == 'Pad' && !A.memberOfFootprint('H1') && A.intersectsArea('Photobooth H1 mounting hardware clearance')")
+  (constraint disallow pad))
+(rule "Photobooth H2 mounting hardware clearance - pads except H2"
+  (condition "A.Type == 'Pad' && !A.memberOfFootprint('H2') && A.intersectsArea('Photobooth H2 mounting hardware clearance')")
+  (constraint disallow pad))
+(rule "Photobooth H3 mounting hardware clearance - pads except H3"
+  (condition "A.Type == 'Pad' && !A.memberOfFootprint('H3') && A.intersectsArea('Photobooth H3 mounting hardware clearance')")
+  (constraint disallow pad))
+(rule "Photobooth H4 mounting hardware clearance - pads except H4"
+  (condition "A.Type == 'Pad' && !A.memberOfFootprint('H4') && A.intersectsArea('Photobooth H4 mounting hardware clearance')")
+  (constraint disallow pad))
+(rule "Photobooth antenna clearance - pads except H1"
+  (condition "A.Type == 'Pad' && !A.memberOfFootprint('H1') && A.intersectsArea('Photobooth antenna clearance')")
+  (constraint disallow pad))
