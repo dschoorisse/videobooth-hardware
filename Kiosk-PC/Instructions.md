@@ -18,6 +18,13 @@ Make my device hibernate after: Never
 ## Bluetooth & Devices
 Bluetooth: disabled
 
+### Touch
+If guests should not be able to use gestures to return to the desktop or switch to other apps, disable **Three and four-finger touch gestures** under **Settings → Bluetooth & devices → Touch**.
+
+Make sure you are in **Touch**, not **Touchpad**. This setting is separate from the one-finger swipe up from the bottom edge of the screen. Treat it as an additional measure and test the bottom-edge swipe separately.
+
+![Windows Touch settings showing three- and four-finger touch gestures turned off](touch_settings.png)
+
 ## Personalization
 ### Start
 More pins
