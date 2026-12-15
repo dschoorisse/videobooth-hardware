@@ -1,5 +1,9 @@
 # Compact vertical fuse holder
 
+Revision 1.1 uses the Keystone 3568 MINI holder at all four fuse positions. F3 and F4 share a 3 A prototype fuse selection. See the [current review](../REVIEW.md).
+
+## September 2026 record
+
 The selected mechanical option is **OptiFuse CNT-06**, a 15 A rated through-hole holder for the manufacturer's **ANT / APT MICRO2-style blade fuses**. Each fuse remains a separate purchased part; its current rating is **TBD**. The holder rating is not the fuse rating. Do not fit fuses over the holder's 15 A rating even though the compatible fuse families include larger values.
 
 Primary sources, checked 8 September 2026:

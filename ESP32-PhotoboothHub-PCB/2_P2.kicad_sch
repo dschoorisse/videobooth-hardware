@@ -4,11 +4,173 @@
 	(generator_version "10.0")
 	(uuid "99db7fb3-5129-470a-ab1b-da28bf1a881f")
 	(paper "User" 330.2 235)
-	(title_block
-		(title "Photobooth Hub - Isolated DMX and camera reset")
-		(date "2026-09-08")
-	)
+	(title_block (title "Photobooth Hub - Isolated DMX and camera reset") (date "2026-12-12") (rev "1.4"))
 	(lib_symbols
+		(symbol "PhotoboothPower:Phoenix_1818009"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J" (at 0 0 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+			(property "Value" "MCV 1,5/3-GF-3,5-LR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Footprint" "Photobooth:PhoenixContact_MCV_1.5_3-GF-3.5-LR_1818009"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Datasheet" "https://www.phoenixcontact.com/en-pc/products/pcb-header-mcv-15-3-gf-35-lr-1818009"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Description" "3-pole vertical PCB male header, 3.5 mm pitch; matching removable plug mates from above; wires enter from above; release latch before unplugging upward"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Manufacturer Part" "1818009"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Manufacturer" "Phoenix Contact"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Supplier Part" "1818009"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Supplier" "Phoenix Contact"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(symbol "Phoenix_1818009_1_0"
+				(rectangle (start -2.54 5.08) (end 2.54 -5.08) (stroke (width 0.254) (type solid)) (fill (type none)))
+				(circle (center -1.27 3.81) (radius 0.381) (stroke (width 0.254) (type solid)) (fill (type none)))
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 2.54)
+					(name "1" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "2" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 2.54)
+					(name "3" (effects (font (size 1.27 1.27))))
+					(number "3" (effects (font (size 1.27 1.27))))
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "PhotoboothPower:Phoenix_1817990_contact"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J" (at 0 0 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+			(property "Value" "MCV 1,5/2-GF-3,5-LR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Footprint" "Photobooth:PhoenixContact_MCV_1.5_2-GF-3.5-LR_1817990"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Datasheet" "https://www.phoenixcontact.com/en-ca/products/pcb-header-mcv-15-2-gf-35-lr-1817990"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Description" "2-pole vertical PCB male header, 3.5 mm pitch; matching removable plug mates from above; wires enter from above; release latch before unplugging upward"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Manufacturer Part" "1817990"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Manufacturer" "Phoenix Contact"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Supplier Part" "1817990"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Supplier" "Phoenix Contact"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(symbol "Phoenix_1817990_contact_1_0"
+				(rectangle (start 0 5.08) (end 7.62 -5.08) (stroke (width 0.254) (type solid)) (fill (type none)))
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 5.08)
+					(name "1" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 5.08)
+					(name "2" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "DMXFixes:C"
 			(pin_numbers
 				(hide yes)
@@ -3533,200 +3695,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "ProPrj_New-easyedapro:KF250NH-3.5-3P"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "CN"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SPT 1,5/3-V-3,5"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Photobooth:PhoenixContact_SPT_1.5_3-V-3.5_1990863"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.phoenixcontact.com/en-gb/products/pcb-terminal-block-spt-15-3-v-35-1990863"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "3-pole PCB spring terminal; 3.5 mm pitch; bare flexible wire 0.2-1.5 mm2; 17.5 A IEC / 10 A UL; open clamp with screwdriver for stranded wire"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer Part" "1990863"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Phoenix Contact"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier Part" "1990863"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier" "Phoenix Contact"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part Name" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "KF250NH-3.5-3P_1_0"
-				(rectangle
-					(start -2.54 5.08)
-					(end 2.54 -5.08)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -1.27 3.81)
-					(radius 0.381)
-					(stroke
-						(width 0.254)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 2.54)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "ProPrj_New-easyedapro:MAX3485ECN"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -4701,14 +4669,18 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "ProPrj_New-easyedapro:WJ142R-5.08-2P-14-00A"
+
+		(symbol "Isolator:LTV-817S"
+			(pin_names
+				(offset 1.016)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "P"
-				(at 0 0 0)
+			(property "Reference" "U"
+				(at -3.81 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -4717,8 +4689,8 @@
 					)
 				)
 			)
-			(property "Value" "SPT 1,5/2-V-3,5"
-				(at 0 0 0)
+			(property "Value" "LTV-817S"
+				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -4727,7 +4699,29 @@
 					)
 				)
 			)
-			(property "Footprint" "Photobooth:PhoenixContact_SPT_1.5_2-V-3.5_1990850"
+			(property "Footprint" "Package_DIP:SMDIP-4_W9.53mm"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.us.liteon.com/downloads/LTV-817-827-847.PDF"
+				(at -8.89 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "DC Optocoupler, Vce 35V, CTR 50%, SMDIP-4"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4738,7 +4732,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.phoenixcontact.com/en-gb/products/pcb-terminal-block-spt-15-2-v-35-1990850"
+			(property "ki_keywords" "NPN DC Optocoupler"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4749,7 +4743,7 @@
 					)
 				)
 			)
-			(property "Description" "2-pole PCB spring terminal; 3.5 mm pitch; bare flexible wire 0.2-1.5 mm2; 17.5 A IEC / 10 A UL; open clamp with screwdriver for stranded wire"
+			(property "ki_fp_filters" "SMDIP*W9.53mm*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4760,77 +4754,190 @@
 					)
 				)
 			)
-			(property "Manufacturer Part" "1990850"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "Phoenix Contact"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier Part" "1990850"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Supplier" "Phoenix Contact"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part Name" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "WJ142R-5.08-2P-14-00A_1_0"
+			(symbol "LTV-817S_1_1"
 				(rectangle
-					(start 0 5.08)
-					(end 7.62 -5.08)
+					(start -5.08 3.81)
+					(end 5.08 -3.81)
 					(stroke
 						(width 0.254)
-						(type solid)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 2.54)
+						(xy -2.54 2.54)
+						(xy -2.54 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.175 -0.635)
+						(xy -1.905 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -0.635)
+						(xy -2.54 -2.54)
+						(xy -5.08 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -0.635)
+						(xy -3.175 0.635)
+						(xy -1.905 0.635)
+						(xy -2.54 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 0.508)
+						(xy 0.762 0.508)
+						(xy 0.381 0.381)
+						(xy 0.381 0.635)
+						(xy 0.762 0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -0.508)
+						(xy 0.762 -0.508)
+						(xy 0.381 -0.635)
+						(xy 0.381 -0.381)
+						(xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.905)
+						(xy 2.54 -1.905)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0.635)
+						(xy 4.445 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.048 -1.651)
+						(xy 3.556 -1.143)
+						(xy 4.064 -2.159)
+						(xy 3.048 -1.651)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.445 2.54)
+						(xy 5.08 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.445 -2.54)
+						(xy 2.54 -0.635)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.445 -2.54)
+						(xy 5.08 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
 					)
 					(fill
 						(type none)
 					)
 				)
 				(pin passive line
-					(at -5.08 2.54 0)
-					(length 5.08)
-					(name "1"
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4846,9 +4953,9 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 5.08)
-					(name "2"
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name ""
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4856,6 +4963,42 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4902,26 +5045,16 @@
 		)
 		(uuid "29eb28b4-f075-4614-88ce-7db0589a1064")
 	)
-	(text "Primary +5V: 4.75-5.25 V. Keep GND isolated from DMX-GND.\nPlace C10/C11 at U7/U4; C12/C18 at U3 output."
+	(text "Primary +5V_AUX via F5, 4.75-5.25 V. Keep GND isolated from DMX-GND.\nPlace C10/C11 at U7/U4; C12/C18 at U3 output."
 		(exclude_from_sim no)
 		(at 190.5 57.15 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
+		(effects (font (size 1.27 1.27)) (justify left top))
 		(uuid "5fa64752-7fe9-4720-bd70-99dd8b89ad25")
 	)
-	(text "Only place if at\nend of DMX chain"
+	(text "Fit 120 ohm at the last DMX receiver."
 		(exclude_from_sim no)
 		(at 233.68 149.86 0)
-		(effects
-			(font
-				(size 1.5748 1.5748)
-			)
-			(justify left top)
-		)
+		(effects (font (size 1.5748 1.5748)) (justify left top))
 		(uuid "7a5330ae-d69a-46ee-be3c-817bc2650099")
 	)
 	(text "Regulated 5 V / 200 mA isolated supply"
@@ -4958,18 +5091,6 @@
 		(uuid "f8a2467b-eba7-45d1-8d31-338e4ec6228b")
 	)
 	(junction
-		(at 223.52 114.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "010fdfc5-f3e4-4100-9448-167d8c4d9c76")
-	)
-	(junction
-		(at 262.89 125.73)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "08fbea55-c2fd-47c1-8b6d-2d4625228ab9")
-	)
-	(junction
 		(at 120.65 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4992,12 +5113,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "29f685e2-6c1b-4918-9036-3d555d1aa43b")
-	)
-	(junction
-		(at 262.89 120.65)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2cb6c161-ff52-4df1-a389-ac0fa45c9949")
 	)
 	(junction
 		(at 248.92 45.72)
@@ -5028,18 +5143,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "50a92533-2986-4fba-8c3f-73b9bf82618b")
-	)
-	(junction
-		(at 262.89 110.49)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "691ea4be-a11d-4233-af64-f3b761242dbb")
-	)
-	(junction
-		(at 262.89 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "92750c81-10a7-4560-837e-15afbdb847e7")
 	)
 	(junction
 		(at 269.24 45.72)
@@ -5257,26 +5360,6 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 114.3) (xy 223.52 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23eae526-52de-48ad-80bc-29868b9ca346")
-	)
-	(wire
-		(pts
-			(xy 224.79 116.84) (xy 223.52 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c753de3-2e99-4412-991f-5ad2ae972d7f")
-	)
-	(wire
-		(pts
 			(xy 246.38 114.3) (xy 246.38 120.65)
 		)
 		(stroke
@@ -5474,16 +5557,6 @@
 			(type default)
 		)
 		(uuid "5c0f286b-01d2-475b-a3f2-18540f448e42")
-	)
-	(wire
-		(pts
-			(xy 223.52 114.3) (xy 223.52 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5c88288b-7c1d-4202-91ca-43d83e398ab6")
 	)
 	(wire
 		(pts
@@ -5747,16 +5820,6 @@
 	)
 	(wire
 		(pts
-			(xy 262.89 138.43) (xy 262.89 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6405c68-2e44-4002-b4f6-27dc3822b2c4")
-	)
-	(wire
-		(pts
 			(xy 269.24 44.45) (xy 269.24 45.72)
 		)
 		(stroke
@@ -5854,16 +5917,6 @@
 			(type default)
 		)
 		(uuid "bf51bdeb-31f5-4a83-91a0-dcd18518db49")
-	)
-	(wire
-		(pts
-			(xy 262.89 128.27) (xy 262.89 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf7ceea3-fe8d-4854-81de-9c17a5116d57")
 	)
 	(wire
 		(pts
@@ -6025,16 +6078,6 @@
 		)
 		(uuid "fdfeca2b-5a5b-4415-9190-2b4629b2b2d5")
 	)
-	(wire
-		(pts
-			(xy 262.89 107.95) (xy 262.89 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "feec576e-258b-4126-9b85-927581246e7f")
-	)
 	(label "DMX-B"
 		(at 283.21 125.73 0)
 		(effects
@@ -6077,28 +6120,6 @@
 			)
 		)
 	)
-	(global_label "DMX-VCC"
-		(shape output)
-		(at 262.89 97.79 0)
-		(effects
-			(font
-				(size 1.5748 1.5748)
-			)
-			(justify left)
-		)
-		(uuid "03a77158-c466-4427-b1e9-71355d95f6e0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 262.89 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "DMX-GND"
 		(shape passive)
 		(at 297.18 45.72 0)
@@ -6121,27 +6142,11 @@
 			)
 		)
 	)
-	(global_label "+5V"
+	(global_label "+5V_AUX"
 		(shape passive)
-		(at 190.5 29.21 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1730f02f-897a-4c93-bca0-ab52af9e82b7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 190.5 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(at 190.5 29.21 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "91297449-5087-5ba3-a808-02f99b575b47")
 	)
 	(global_label "3.3V"
 		(shape passive)
@@ -6429,28 +6434,6 @@
 			)
 		)
 	)
-	(global_label "DMX-GND"
-		(shape output)
-		(at 262.89 142.24 0)
-		(effects
-			(font
-				(size 1.5748 1.5748)
-			)
-			(justify left)
-		)
-		(uuid "bf9e8f28-dc62-44eb-b9ca-9852e4c8e115")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 262.89 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "485/TX"
 		(shape passive)
 		(at 113.03 132.08 180)
@@ -6495,26 +6478,17 @@
 			)
 		)
 	)
-	(global_label "3.3V"
+	(global_label "+5V_AUX"
 		(shape input)
 		(at 50.8 49.53 180)
-		(effects
-			(font
-				(size 1.5748 1.5748)
-			)
-			(justify right)
-		)
+		(effects (font (size 1.5748 1.5748)) (justify right))
 		(uuid "de638186-f124-48ea-b198-45227602a727")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 50.8 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
 	)
 	(symbol
@@ -6762,7 +6736,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ProPrj_New-easyedapro:0603WAF1001T5E")
+		(lib_id "DMXFixes:R_0603")
 		(at 49.53 81.28 0)
 		(unit 1)
 		(body_style 0)
@@ -6776,118 +6750,72 @@
 			(at 46.99 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.5748 1.5748)
-				)
-				(justify left bottom)
-			)
+			(effects (font (size 1.5748 1.5748)) (justify left bottom))
 		)
-		(property "Value" "1kΩ"
+		(property "Value" "300R"
 			(at 52.07 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.5748 1.5748)
-				)
-				(justify left bottom)
-			)
+			(effects (font (size 1.5748 1.5748)) (justify left bottom))
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 49.53 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
-		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
+		(property "Datasheet" ""
 			(at 49.53 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
-		(property "Description" ""
+		(property "Description" "300R 1% 0603 100 mW"
 			(at 49.53 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
-		(property "Manufacturer Part" "0603WAF1001T5E"
+		(property "Manufacturer Part" "RC0603FR-07300RL"
 			(at 49.53 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
+		(property "Manufacturer" "Yageo"
 			(at 49.53 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier Part" "C21190"
+		(property "Supplier Part" ""
 			(at 49.53 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier" "LCSC"
+		(property "Supplier" "Yageo"
 			(at 49.53 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
-		(property "LCSC Part Name" "1kΩ ±1% 100mW 厚膜电阻"
+		(property "LCSC Part Name" ""
 			(at 49.53 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
-		(pin "2"
-			(uuid "b6e0e00d-61ce-4117-9091-f029ade50b49")
-		)
-		(pin "1"
-			(uuid "62848c8b-a557-4a89-9762-66983f040d70")
-		)
+		(pin "2" (uuid "b6e0e00d-61ce-4117-9091-f029ade50b49"))
+		(pin "1" (uuid "62848c8b-a557-4a89-9762-66983f040d70"))
 		(instances
 			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
@@ -6919,7 +6847,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "MMBT2222A 1P"
+		(property "Value" "MMBT2222ALT1G"
 			(at 68.58 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6941,7 +6869,19 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/MMBT2222A%25201P/9007.html"
+		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/mmbt2222lt1-d.pdf"
+			(at 68.58 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "NPN BJT, 40 V, 600 mA, SOT-23-3; relay driver."
 			(at 68.58 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6952,7 +6892,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Manufacturer Part" "MMBT2222ALT1G"
 			(at 68.58 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6963,7 +6903,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "MMBT2222A 1P"
+		(property "Manufacturer" "onsemi"
 			(at 68.58 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6974,48 +6914,31 @@
 				)
 			)
 		)
-		(property "Manufacturer" "CJ(江苏长电/长晶)"
+		(property "MPN" "MMBT2222ALT1G"
 			(at 68.58 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Supplier Part" "C8512"
+		(property "DigiKey" "MMBT2222ALT1GOSCT-ND"
 			(at 68.58 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(hide yes)
 			)
 		)
-		(property "Supplier" "LCSC"
+		(property "Replacement Note" "Replaces out-of-stock MMBT2222A 1P. Pin-compatible with this footprint: 1=B, 2=E, 3=C."
 			(at 68.58 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-			)
-		)
-		(property "LCSC Part Name" "hFE：100-300 丝印1P"
-			(at 68.58 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+				(hide yes)
 			)
 		)
 		(pin "3"
@@ -7730,143 +7653,6 @@
 		)
 	)
 	(symbol
-		(lib_id "ProPrj_New-easyedapro:RC0603FR-07680RL")
-		(at 262.89 133.35 90)
-		(unit 1)
-		(body_style 0)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "62b6537f-d030-419b-a5e4-58f2457c7b1d")
-		(property "Reference" "R8"
-			(at 265.43 133.35 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.5748 1.5748)
-				)
-				(justify right top)
-			)
-		)
-		(property "Value" "680Ω"
-			(at 265.43 135.89 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.5748 1.5748)
-				)
-				(justify right top)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 262.89 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
-			(at 262.89 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Type:Thick Film Resistors Resistance: Tolerance:±1% Tolerance:±1% Power(Watts): Overload Voltage (Max): Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature Range:-55℃~+155℃ Operating Temperature Range:-55℃~+155℃"
-			(at 262.89 133.35 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.5748 1.5748)
-				)
-				(justify right top)
-			)
-		)
-		(property "Manufacturer Part" "0603WAF6800T5E"
-			(at 262.89 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 262.89 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier Part" "C23228"
-			(at 262.89 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 262.89 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "680Ω ±1% 100mW 厚膜电阻"
-			(at 262.89 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d642a08f-f61a-4de4-bf75-28e42761db05")
-		)
-		(pin "1"
-			(uuid "277682c0-31b8-4aa7-9628-6c1fecfec45c")
-		)
-		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
-				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
-					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "DMXFixes:C")
 		(at 269.24 40.64 0)
 		(unit 1)
@@ -8283,7 +8069,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ProPrj_New-easyedapro:KF250NH-3.5-3P")
+		(lib_id "PhotoboothPower:Phoenix_1818009")
 		(at 299.72 120.65 0)
 		(mirror x)
 		(unit 1)
@@ -8298,160 +8084,118 @@
 			(at 297.18 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.5748 1.5748)
-				)
-				(justify left top)
-			)
+			(effects (font (size 1.5748 1.5748)) (justify left top))
 		)
 		(property "Value" "DMX output"
 			(at 299.72 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Photobooth:PhoenixContact_SPT_1.5_3-V-3.5_1990863"
+		(property "Footprint" "Photobooth:PhoenixContact_MCV_1.5_3-GF-3.5-LR_1818009"
 			(at 299.72 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
-		(property "Datasheet" "https://www.phoenixcontact.com/en-gb/products/pcb-terminal-block-spt-15-3-v-35-1990863"
+		(property "Datasheet" "https://www.phoenixcontact.com/en-pc/products/pcb-header-mcv-15-3-gf-35-lr-1818009"
 			(at 299.72 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
-		(property "Description" "3-pole PCB spring terminal; 3.5 mm pitch; bare flexible wire 0.2-1.5 mm2; 17.5 A IEC / 10 A UL; open clamp with screwdriver for stranded wire"
+		(property "Description" "3-pole vertical PCB male header, 3.5 mm pitch; matching removable plug mates from above; wires enter from above; release latch before unplugging upward"
 			(at 299.72 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.5748 1.5748)
-				)
-				(justify left top)
-			)
+			(effects (font (size 1.5748 1.5748)) (justify left top))
 		)
-		(property "Manufacturer Part" "1990863"
+		(property "Manufacturer Part" "1818009"
 			(at 299.72 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Phoenix Contact"
 			(at 299.72 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier Part" "1990863"
+		(property "Supplier Part" "1818009"
 			(at 299.72 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
 		(property "Supplier" "Phoenix Contact"
 			(at 299.72 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
 		(property "LCSC Part Name" ""
 			(at 299.72 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
-		(property "Model" "SPT 1,5/3-V-3,5"
+		(property "Model" "MCV 1,5/3-GF-3,5-LR"
 			(at 299.72 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Mating Plug Part" "1817246"
+			(at 299.72 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Mating Plug Model" "FK-MCP 1,5/3-ST-3,5-LR"
+			(at 299.72 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Mating Plug Datasheet" "https://www.phoenixcontact.com/en-us/products/pcb-plug-fk-mcp-15-3-st-35-lr-1817246"
+			(at 299.72 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)))
 		)
 		(property "Previous Reference" "CON_DMX1"
 			(at 299.72 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
 		(property "Function" "DMX output"
 			(at 299.72 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
-		(pin "1"
-			(uuid "f0cdf7f6-73ae-4f54-a42c-f6e4e29c83a3")
-		)
-		(pin "2"
-			(uuid "aa7ea805-b7db-46b7-af1b-636565def700")
-		)
-		(pin "3"
-			(uuid "df5c3ddf-a781-45df-8710-5253b7d7dbfa")
-		)
+		(pin "1" (uuid "f0cdf7f6-73ae-4f54-a42c-f6e4e29c83a3"))
+		(pin "2" (uuid "aa7ea805-b7db-46b7-af1b-636565def700"))
+		(pin "3" (uuid "df5c3ddf-a781-45df-8710-5253b7d7dbfa"))
 		(instances
 			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
-				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
-					(reference "J6")
-					(unit 1)
-				)
+				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b" (reference "J6") (unit 1))
 			)
 		)
 	)
@@ -8736,7 +8480,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ProPrj_New-easyedapro:WJ142R-5.08-2P-14-00A")
+		(lib_id "PhotoboothPower:Phoenix_1817990_contact")
 		(at 139.7 62.23 0)
 		(unit 1)
 		(body_style 0)
@@ -8750,157 +8494,117 @@
 			(at 139.7 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.5748 1.5748)
-				)
-				(justify left bottom)
-			)
+			(effects (font (size 1.5748 1.5748)) (justify left bottom))
 		)
 		(property "Value" "Camera power relay"
 			(at 139.7 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.5748 1.5748)
-				)
-				(justify left bottom)
-			)
+			(effects (font (size 1.5748 1.5748)) (justify left bottom))
 		)
-		(property "Footprint" "Photobooth:PhoenixContact_SPT_1.5_2-V-3.5_1990850"
+		(property "Footprint" "Photobooth:PhoenixContact_MCV_1.5_2-GF-3.5-LR_1817990"
 			(at 139.7 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
-		(property "Datasheet" "https://www.phoenixcontact.com/en-gb/products/pcb-terminal-block-spt-15-2-v-35-1990850"
+		(property "Datasheet" "https://www.phoenixcontact.com/en-ca/products/pcb-header-mcv-15-2-gf-35-lr-1817990"
 			(at 139.7 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
-		(property "Description" "2-pole PCB spring terminal; 3.5 mm pitch; bare flexible wire 0.2-1.5 mm2; 17.5 A IEC / 10 A UL; open clamp with screwdriver for stranded wire"
+		(property "Description" "2-pole vertical PCB male header, 3.5 mm pitch; matching removable plug mates from above; wires enter from above; release latch before unplugging upward"
 			(at 139.7 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
-		(property "Manufacturer Part" "1990850"
+		(property "Manufacturer Part" "1817990"
 			(at 139.7 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
 		(property "Manufacturer" "Phoenix Contact"
 			(at 139.7 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier Part" "1990850"
+		(property "Supplier Part" "1817990"
 			(at 139.7 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
 		(property "Supplier" "Phoenix Contact"
 			(at 139.7 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
 		(property "LCSC Part Name" ""
 			(at 139.7 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
-		(property "Model" "SPT 1,5/2-V-3,5"
+		(property "Model" "MCV 1,5/2-GF-3,5-LR"
 			(at 139.7 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Mating Plug Part" "1817233"
+			(at 139.7 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Mating Plug Model" "FK-MCP 1,5/2-ST-3,5-LR"
+			(at 139.7 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Mating Plug Datasheet" "https://www.phoenixcontact.com/en-au/products/pcb-plug-fk-mcp-15-2-st-35-lr-1817233"
+			(at 139.7 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)))
 		)
 		(property "Previous Reference" "P1"
 			(at 139.7 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
 		(property "Function" "Camera power relay"
 			(at 139.7 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.27 1.27)))
 		)
-		(pin "2"
-			(uuid "6ce8cc1e-9407-4bde-9061-4cd3bb429d43")
-		)
-		(pin "1"
-			(uuid "a8a10ad9-aa3e-4e9d-b2ab-e1b01e2bda62")
-		)
+		(pin "2" (uuid "6ce8cc1e-9407-4bde-9061-4cd3bb429d43"))
+		(pin "1" (uuid "a8a10ad9-aa3e-4e9d-b2ab-e1b01e2bda62"))
 		(instances
 			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
-				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
-					(reference "J7")
-					(unit 1)
-				)
+				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b" (reference "J7") (unit 1))
 			)
 		)
 	)
@@ -9193,219 +8897,11 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "ProPrj_New-easyedapro:RC0603FR-07680RL")
-		(at 262.89 102.87 90)
-		(unit 1)
-		(body_style 0)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "caa2f498-edf9-4542-b4d1-20d18bc1dbd9")
-		(property "Reference" "R7"
-			(at 265.43 102.87 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.5748 1.5748)
-				)
-				(justify right top)
-			)
-		)
-		(property "Value" "680Ω"
-			(at 265.43 105.41 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.5748 1.5748)
-				)
-				(justify right top)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 262.89 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
-			(at 262.89 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Type:Thick Film Resistors Resistance: Tolerance:±1% Tolerance:±1% Power(Watts): Overload Voltage (Max): Temperature Coefficient:±100ppm/℃ Temperature Coefficient:±100ppm/℃ Operating Temperature Range:-55℃~+155℃ Operating Temperature Range:-55℃~+155℃"
-			(at 262.89 102.87 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.5748 1.5748)
-				)
-				(justify right top)
-			)
-		)
-		(property "Manufacturer Part" "0603WAF6800T5E"
-			(at 262.89 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "UNI-ROYAL(厚声)"
-			(at 262.89 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier Part" "C23228"
-			(at 262.89 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 262.89 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part Name" "680Ω ±1% 100mW 厚膜电阻"
-			(at 262.89 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f5628cb0-a17b-45e4-8842-4de3d6c1474e")
-		)
-		(pin "2"
-			(uuid "c3087978-7f05-4579-bd8e-3e9d46d0f220")
-		)
-		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
-				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
-					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ProPrj_New-easyedapro:Power-5V")
-		(at 68.58 49.53 0)
-		(unit 1)
-		(body_style 0)
-		(exclude_from_sim yes)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "cbf12a93-3af6-4ba4-83fb-3c74a70be8a3")
-		(property "Reference" "#PWR0019"
-			(at 68.58 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 68.58 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.5748 1.5748)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 68.58 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 68.58 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 68.58 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7646e86e-34e4-4cbe-9136-19b242cbc268")
-		)
-		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
-				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
-					(reference "#PWR0019")
-					(unit 1)
-				)
-			)
-		)
+	(global_label "+5V_AUX"
+		(shape passive)
+		(at 68.58 49.53 90)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "695b0090-4c27-5ded-9a99-77a4e6afccef")
 	)
 	(symbol
 		(lib_id "DMXFixes:R_0603")
@@ -9541,82 +9037,11 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "ProPrj_New-easyedapro:Power-5V")
-		(at 161.29 123.19 0)
-		(unit 1)
-		(body_style 0)
-		(exclude_from_sim yes)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "d44434df-f102-4a49-a90e-119a0ee0479a")
-		(property "Reference" "#PWR0020"
-			(at 161.29 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 161.29 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.5748 1.5748)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 161.29 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 161.29 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 161.29 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cd5a6be2-2d5d-4193-9e74-5e853a5ba6ec")
-		)
-		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
-				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
-					(reference "#PWR0020")
-					(unit 1)
-				)
-			)
-		)
+	(global_label "+5V_AUX"
+		(shape passive)
+		(at 161.29 123.19 90)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "ade3fd03-63d9-5d6a-bb4d-847afd4e83bc")
 	)
 	(symbol
 		(lib_id "ProPrj_New-easyedapro:CL10B104KB8NNNC")
@@ -10110,5 +9535,809 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 223.52 114.3)
+			(xy 224.79 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5488cd0a-5198-4597-a089-872287589e39")
+	)
+	(wire
+		(pts
+			(xy 224.79 116.84)
+			(xy 219.71 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21d60a29-e4ee-4185-a744-81fec6cf32b2")
+	)
+	(label "DMX-DE"
+		(at 219.71 116.84 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "e672a403-00d1-476a-98bd-fac2fd85c6f4")
+	)
+	(symbol
+		(lib_id "Isolator:LTV-817S")
+		(at 185.42 173.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c0e19324-0615-43db-990b-495e93413d9b")
+		(property "Reference" "U14"
+			(at 185.42 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LTV-817S-TA1"
+			(at 185.42 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:SMDIP-4_W9.53mm"
+			(at 185.42 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://optoelectronics.liteon.com/upload/download/DS70-2009-0014/LTV-8X7%20series%20Apr%2019.PDF"
+			(at 185.42 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Phototransistor driver enable; active low on controller side"
+			(at 185.42 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Lite-On"
+			(at 185.42 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "LTV-817S-TA1"
+			(at 185.42 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
+					(reference "U14")
+					(unit 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "73b55e23-1907-4146-8ac9-2a9d140284a4")
+		)
+		(pin "2"
+			(uuid "cc3dcbff-9ab8-4cd0-957d-b71d038fb171")
+		)
+		(pin "3"
+			(uuid "eeb46188-a184-4e08-8be9-5cb63bcf6c24")
+		)
+		(pin "4"
+			(uuid "d332d094-c0a7-4851-8221-247d56c6f244")
+		)
+	)
+	(symbol
+		(lib_id "DMXFixes:R_0603")
+		(at 153.67 171.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dbc4f5f0-69dc-4a39-969d-3cc19a2ef7c4")
+		(property "Reference" "R29"
+			(at 153.67 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "220R 1%"
+			(at 153.67 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 153.67 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "220R 1% 0603 resistor"
+			(at 153.67 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 153.67 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 153.67 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "0603WAF2200T5E"
+			(at 153.67 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 153.67 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part" ""
+			(at 153.67 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1ebcb7e2-b1bb-42df-8c1f-6191a9eb1079")
+		)
+		(pin "2"
+			(uuid "e8ad013c-ac9e-4168-8074-08aa82f28ae6")
+		)
+		(instances
+			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
+					(reference "R29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMXFixes:R_0603")
+		(at 151.13 189.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cf3c90fc-86bf-4fb5-8725-b0f57ac154c5")
+		(property "Reference" "R30"
+			(at 151.13 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k 1%"
+			(at 151.13 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 151.13 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10k 1% 0603 resistor"
+			(at 151.13 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 151.13 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 151.13 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "0603WAF1002T5E"
+			(at 151.13 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 151.13 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part" ""
+			(at 151.13 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "572e5a29-e095-4163-a9ac-d52a5a5c40b0")
+		)
+		(pin "2"
+			(uuid "72469009-a07e-442c-a466-94ccc3d8c4bd")
+		)
+		(instances
+			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
+					(reference "R30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMXFixes:R_0603")
+		(at 218.44 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e528cc0c-5493-4e24-9cd0-4a81980d5bb7")
+		(property "Reference" "R31"
+			(at 218.44 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k 1%"
+			(at 218.44 186.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 218.44 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10k 1% 0603 resistor"
+			(at 218.44 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 218.44 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 218.44 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "0603WAF1002T5E"
+			(at 218.44 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 218.44 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part" ""
+			(at 218.44 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4139a6a1-786c-4038-94e4-8bf2e6a745bd")
+		)
+		(pin "2"
+			(uuid "803aa82a-02b9-426e-9447-efdb8d01d818")
+		)
+		(instances
+			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
+					(reference "R31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 158.75 171.45)
+			(xy 177.8 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ece697f-8ccb-4777-8a4c-1f095825d049")
+	)
+	(wire
+		(pts
+			(xy 148.59 171.45)
+			(xy 146.05 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27da603d-6d21-4e8f-a526-18396141cc23")
+	)
+	(global_label "3.3V"
+		(shape input)
+		(at 146.05 171.45 180)
+		(effects
+			(font
+				(size 1.5748 1.5748)
+			)
+			(justify right)
+		)
+		(uuid "edb77d84-b96c-4511-8d52-64a6639ff3e1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 146.05 171.45 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 177.8 176.53)
+			(xy 175.26 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "677438ac-48dd-4618-aded-47a7493d5b40")
+	)
+	(global_label "DMX_EN_N"
+		(shape input)
+		(at 175.26 176.53 180)
+		(effects
+			(font
+				(size 1.5748 1.5748)
+			)
+			(justify right)
+		)
+		(uuid "c6aab925-1cc4-4859-a9da-abb5ff27dc18")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 175.26 176.53 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 193.04 171.45)
+			(xy 196.85 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a339392-9bcc-4ea1-84a9-0ca75beac2f2")
+	)
+	(global_label "DMX-VCC"
+		(shape input)
+		(at 196.85 171.45 0)
+		(effects
+			(font
+				(size 1.5748 1.5748)
+			)
+			(justify left)
+		)
+		(uuid "7f9d1a5a-2c22-4c5d-b27a-4244823a8fa3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 196.85 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 193.04 176.53)
+			(xy 196.85 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8760df5c-ff6d-437d-81fb-00d320478eff")
+	)
+	(label "DMX-DE"
+		(at 196.85 176.53 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "dc0e3124-5f32-4eb0-a186-19eda4c7a98c")
+	)
+	(wire
+		(pts
+			(xy 146.05 189.23)
+			(xy 140.97 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1073e495-1b80-4bad-bc1b-c100547dcdf3")
+	)
+	(global_label "3.3V"
+		(shape input)
+		(at 140.97 189.23 180)
+		(effects
+			(font
+				(size 1.5748 1.5748)
+			)
+			(justify right)
+		)
+		(uuid "6532d2ad-6a94-427c-8f22-2206b8990f28")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 140.97 189.23 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 156.21 189.23)
+			(xy 161.29 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc000555-5156-47dd-8d2f-901d980b4928")
+	)
+	(global_label "DMX_EN_N"
+		(shape input)
+		(at 161.29 189.23 0)
+		(effects
+			(font
+				(size 1.5748 1.5748)
+			)
+			(justify left)
+		)
+		(uuid "740ef302-b6fb-4e75-af67-7e0238f9213b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 161.29 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 213.36 180.34)
+			(xy 208.28 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26eac19c-5ff3-4f68-a397-7056ca066808")
+	)
+	(label "DMX-DE"
+		(at 208.28 180.34 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right bottom)
+		)
+		(uuid "5b9a33c6-e56e-43a3-a61c-726752d6547f")
+	)
+	(wire
+		(pts
+			(xy 223.52 180.34)
+			(xy 228.6 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8adcda4b-3e08-4bbc-8dd7-7243d8d9d1e1")
+	)
+	(global_label "DMX-GND"
+		(shape input)
+		(at 228.6 180.34 0)
+		(effects
+			(font
+				(size 1.5748 1.5748)
+			)
+			(justify left)
+		)
+		(uuid "6b73bf47-61bd-47c3-b8be-da028f339c61")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(text "J7.1 = NC    J7.2 = COM    Dry contact only"
+		(exclude_from_sim no)
+		(at 105 76.2 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "bf151e03-f6d7-5a81-8c40-7fe6cc255da3")
+	)
+	(text "J6.3 = D+    J6.2 = D-    J6.1 = DMX-GND"
+		(exclude_from_sim no)
+		(at 233.68 154.94 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "903e2fc3-2fe5-5296-80ce-aa43e2b13dfe")
 	)
 )

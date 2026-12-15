@@ -1,64 +1,54 @@
-# Phoenix Contact SPT 1.5 vertical footprint sources
+# Phoenix Contact pluggable connector references
 
-The selected **SPT 1,5/..-V-3,5** terminals have **90° wire entry perpendicular
-to the PCB**. These replace the previously selected horizontal -H variants.
-The spring clamp is opened with a screwdriver when inserting bare stranded
-wire; ferrules are not required. Phoenix specifies flexible conductors from
-0.2 to 1.5 mm², a 10 mm strip length, 17.5 A IEC nominal current and 10 A
-cULus current. Current capability depends on temperature and conductor size.
+This file keeps its historical name because the assembly and review documents
+link here. It now documents the selected mixed-pitch **Lock & Release** system
+that replaces the previously listed fixed SPT terminal blocks. Each PCB header
+is fitted to the board; each mating cable plug is purchased separately and
+holds the field wires when the whole connector is unplugged vertically.
 
-| References | Poles | Part number | Manufacturer designation | Body width |
+| References | PCB THT header | Matching cable plug | Pitch / poles | Published current |
 | --- | --- | --- | --- | --- |
-| J1, J2, J7 | 2 | 1990850 | SPT 1,5/ 2-V-3,5 | 8.4 mm |
-| J6 | 3 | 1990863 | SPT 1,5/ 3-V-3,5 | 11.9 mm |
-| J3, J4, J5 | 4 | 1990876 | SPT 1,5/ 4-V-3,5 | 15.4 mm |
+| J1 | `1809267` MSTBVA 2,5/2-G-5,08-LR | `1792517` FKC 2,5/2-ST-5,08-LR | 5.08 mm / 2 | 12 A IEC; 10 A UL on the FKC plug |
+| J3, J4, J5 | `1809283` MSTBVA 2,5/4-G-5,08-LR | `1792533` FKC 2,5/4-ST-5,08-LR | 5.08 mm / 4 | 12 A IEC; 10 A UL on the FKC plug |
+| J2, J7 | `1817990` MCV 1,5/2-GF-3,5-LR | `1817233` FK-MCP 1,5/2-ST-3,5-LR | 3.5 mm / 2 | 8 A IEC; 8 A UL on the plug |
+| J6 | `1818009` MCV 1,5/3-GF-3,5-LR | `1817246` FK-MCP 1,5/3-ST-3,5-LR | 3.5 mm / 3 | 8 A IEC; 8 A UL on the plug |
 
-## Geometry and orientation
+## Fit and use
 
-Checked on 2026-09-08 against the manufacturer's dimensioned/drilling drawing
-in the 1990876 datasheet, page 5, and current Phoenix product specifications.
-The family drawing applies across these pole counts; the catalog independently
-confirms the three widths and order numbers.
+All listed headers are one-row THT parts with the mating axis normal to the PCB.
+The plugs have an integrated Lock & Release ejector lever that positively
+retains the plug and releases it for vertical removal. The conductor entries
+face upward when mated. Phoenix's product pages classify the large FKC plugs as
+COMBICON MSTB 2,5 and the small FK-MCP plugs as COMBICON MC 1,5, and list their
+exact matching headers under compatible mating parts.
 
-- Terminal pitch is 3.5 mm. Each pole has **two solder pins 8.2 mm apart**;
-  both pads carry the same electrical number.
-- Body depth is **13.5 mm** and installed height is **14.4 mm**. Solder pins
-  project 2.5 mm below the seating plane; overall height including pins is 16.9 mm.
-- With `a = (pole count - 1) × 3.5 mm`, body width is `a + 4.9 mm`.
-- Origin is the first pole's rear pad in the component-side view. Pad centers
-  are `(3.5 × (pole - 1), 0)` and `(3.5 × (pole - 1), 8.2)` mm.
-- The body extends from `x = -1.3` to `a + 3.6 mm`, and from `y = -2.75`
-  to `10.75 mm`. The drawing's 2.75 mm body-edge offset locates the first row.
-- Wire entry and clamp operation are from **above the PCB (+Z)**. The F.Fab
-  label `TOP ENTRY` records this; it is not a dimensioned opening outline.
-- The manufacturer drawing does not assign electrical pole numbers. This
-  project numbers along +X and marks pole 1 with a rectangular rear pad and
-  silkscreen triangle. Follow the schematic wire assignments.
-- Finished plated holes are **1.2 mm**, per the current manufacturer specification.
-  The 2012 drawing's older 1.1 mm recommendation is not used.
-- Copper lands are 2.4 mm, a project choice. Courtyards extend 0.5 mm beyond
-  the body. Allow additional overhead space for wire insertion, bending and
-  screwdriver operation; that space is not represented by the planar courtyard.
+The small wire clamps accept bare flexible 0.14–1.5 mm² wire; this covers the
+specified 0.2–1.5 mm² stranded wire without ferrules. The large plugs accept
+2.5 mm² nominal conductors and also meet the required range. Use the integrated
+push button or the specified operating tool to open the spring clamp as needed.
+Confirm strip lengths from each plug's data sheet when preparing cables.
 
-The three footprints contain 4, 6 and 8 physical pads for 2, 3 and 4 poles.
-The paired-pad positions are retained from the horizontal family, but body,
-height and access information were corrected for the vertical parts. The old
-horizontal footprints were removed from the project library.
+The electrical headline values are not a board-level current qualification.
+The selected 201-LED maximum at 50 mA per pixel is 10.05 A (50.25 W at 5 V)
+before controller load. That exceeds the large plug's 10 A UL rating and the
+previous 8 A / 40 W review assumption. Actual operating current, fuse selection,
+power paths, ambient derating and thermal rise must be qualified before claiming
+that the complete board supports the requested maximum. J7's camera branch is
+also provisional: its expected current must be checked against the 8 A small
+connector rating and the relay contact path.
 
-Project-local STEP models are bundled for all three pole counts. They reproduce
-the verified body envelope, 14.4 mm installed height, 2.5 mm pins, paired-pad
-positions and representative top-entry openings. Cosmetic/internal spring details
-are intentionally simplified; the models are for placement and enclosure review,
-not manufacturing the terminals.
+The changed footprints are installed and routed; native electrical checks and
+header-envelope review are recorded in the [connector change record](connector-change.md).
+The local STEP models cover the headers only. Physical cable-plug fit, vertical
+release access and operating-load qualification remain prototype checks.
 
-## Primary sources
+## Primary manufacturer sources
 
-- [Phoenix 1990850 specifications](https://www.phoenixcontact.com/en-gb/products/pcb-terminal-block-spt-15-2-v-35-1990850): 90° entry, flexible wire range, current ratings, current drill and dimensions.
-- [Phoenix 1990863 product](https://www.phoenixcontact.com/en-gb/products/pcb-terminal-block-spt-15-3-v-35-1990863).
-- [Phoenix 1990876 specifications](https://www.phoenixcontact.com/en-gb/products/pcb-terminal-block-spt-15-4-v-35-1990876): independent 4-pole dimensions, pin spacing and current approvals.
-- [Phoenix manufacturer drawing, distributor mirror](https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/365/1990876.pdf): page 5 dimensioned/drilling views; page 1 instructions for stranded wire without ferrules.
-- [Phoenix 2024 PCB connector catalog](https://www.phoenixcontact.com/assets/2018/interactive_ed/101_977104/epaper/CAT_8_2024_EN_LoRes.pdf): printed page 48, vertical SPT 1.5 family order numbers and widths.
-
-Validation: KiCad footprint loading and geometry checks verify pad count,
-numbering, pitch, row spacing, drills, body and courtyard dimensions. Native
-netlist comparison confirms all circuit connections are unchanged by this swap.
+- [MSTBVA 2-pole header, 1809267](https://www.phoenixcontact.com/en-gb/products/pcb-header-mstbva-25-2-g-508-lr-1809267)
+- [FKC 2-pole plug, 1792517](https://www.phoenixcontact.com/en-us/products/pcb-plug-fkc-25-2-st-508-lr-1792517)
+- [MSTBVA 4-pole header, 1809283](https://www.phoenixcontact.com/en-us/products/pcb-header-mstbva-25-4-g-508-lr-1809283)
+- [FKC 4-pole plug, 1792533](https://www.phoenixcontact.com/en-gb/products/pcb-plug-fkc-25-4-st-508-lr-1792533)
+- [MCV 2-pole header, 1817990](https://www.phoenixcontact.com/en-de/products/pcb-header-mcv-15-2-gf-35-lr-1817990)
+- [FK-MCP 2-pole plug, 1817233](https://www.phoenixcontact.com/en-pc/products/printed-circuit-board-connector-fk-mcp-15-2-st-35-lr-1817233)
+- [MCV 3-pole header, 1818009](https://www.phoenixcontact.com/en-pc/products/pcb-header-mcv-15-3-gf-35-lr-1818009)
+- [FK-MCP 3-pole plug, 1817246](https://www.phoenixcontact.com/en-us/products/pcb-plug-fk-mcp-15-3-st-35-lr-1817246)

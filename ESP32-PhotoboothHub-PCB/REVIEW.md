@@ -1,19 +1,67 @@
 # Schematic changes and release checks
 
-Updated 2026-09-14 against imported baseline commit `b2cbc42` and placement checkpoint `ed387a4`.
+## Hardware revision 1.4 · 12 December 2026
+
+[Wiring, design limits and prototype test](docs/revisie-1-4.md) · [Schematic](docs/PhotoboothHub-rev1-4.pdf) · [Board](docs/pcb-rev1-4-top.png) · [Order list](docs/Bestel-BOM-rev1-4.csv) · [Validation](docs/validation/README.md)
+
+Use both high-current front feeds at full brightness. J3 and J8 now use Weidmüller SL/BLT 5.08HC. The two positive leads and two returns each use 2.5 mm² copper. J8 pin 1 is GND. The design load is 13.30 A for the front and 16.70 A for all LEDs at 50 mA per pixel. F1–F4 are 25/20/3/3 A MINI prototype values. F5 is a 2 A fast SMD fuse on the electronics branch. Check actual strip current, connector fit, voltage and temperature before series production. Earlier revisions below describe their original parts and current limits.
+
+Revision 1.4 uses the same orange Weidmüller 2496210000 header and removable 1502060000 screw plug on J3, J4 and J5. J8 uses the two-pole pair. Keep the front leads on J3 and J8 together. Crossing a front lead with J4 or J5 can connect separately fused branches through the strip. Only J3 and J8 have the high-current front supply. [KiCad 10 assembly variants](docs/assembly-bom.md#ledbuffers-bestellen-in-kicad-10) preserve the onsemi default and record the Y14 TI buffers.
+
+## Hardware revision 1.3
+
+J8, the second front-strip feed, moved 12 mm toward the top edge. The J1 and J8 plug bodies clear each other by 7.65 mm throughout insertion and withdrawal in either order. The PCB is 116 × 129.5 mm and the enclosure is 133 × 145 × 42.6 mm. [Connector detail](docs/j1-j8-spacing.png) · [Print files and assembly](enclosure/README.md) · [Electrical and mechanical checks](docs/validation/README.md)
+
+## Hardware revision 1.2
+
+The carrier is **116 × 123.5 mm**, 10 mm longer at the lower edge. The shutdown button (J2), camera relay (J7) and isolated DMX output (J6) now form a single bottom row. Their contact rows are 8.5 mm inside the new edge and the cable plugs still mate perpendicular to the PCB. The four mounting holes retain their 1.1 coordinates. KiCad reports zero DRC violations, open connections, schematic differences or ERC violations. The matching rectangular enclosure measures **133 × 136 × 42.6 mm**, with a fixed connector frame and a removable two-screw hatch. [PCB view](docs/pcb-rev1-2-top.png) · [DIN enclosure and print files](enclosure/README.md) · [Validation](docs/validation/README.md)
+
+For a full-white prototype at 25 °C, the candidate MINI ratings are **F1 25 A** and **F2 20 A**. Littelfuse's 75% continuous-loading guideline gives 18.75 A and 15 A respectively. At the design loads of 16.7 A for all LEDs and 13.3 A for the front strip, that leaves 2.05 A for electronics on F1. Confirm the actual auxiliary current, temperature correction, cable protection, and fault-clearing capability of the 5 V supply. J3 and J8 are each rated 12 A. If one feed opens, the other can carry the full 13.3 A without opening F2. Both front feeds are required for full output. [Littelfuse automotive fuse selection](https://www.littelfuse.com/assetdocs/automotive-passenger-car-catalog?assetguid=455de39d-b1d0-41f5-bcdc-c08d0451fa9c#page=99)
+
+## Hardware revision 1.1 · 2 December 2026
+
+The 5 V lighting load is **16.7 A (83.5 W)** at the design assumption of 50 mA per pixel. The controller, relay and DMX converter add to the input load. All eight connectors and four removable blade fuses fit the **116 × 113.5 × 1.6 mm** board. The layout specifies 70 µm copper on each face.
+
+| Output | Pixels | Design current | Connector and protection |
+|---|---:|---:|---|
+| Front | 266 | 13.30 A | F2 supplies both J3 and J8. J3 carries +5 V, GND, DATA and CLK. J8 supplies the opposite strip end, pin 1 GND, pin 2 +5 V. Use a separate positive and return conductor from each connector. |
+| Printer | 38 | 1.90 A | J4, F3 |
+| Downlight | 30 | 1.50 A | J5, F4 |
+
+**J1** uses Phoenix 1720576 and mating plug 1718481, rated 32 A. All three solder tails per pole participate. The main positive path from J1 through F1 to the F2 tap has 4.5 mm copper on each face. F2 feeds J3/J8 through 3.3 mm copper on each face. Both faces also carry the front return. J3 and J8 are each rated 12 A. Two equal-resistance feeds would carry 6.65 A apiece at full white. Cable length, conductor size, contact resistance and strip copper affect the split. If one feed opens, the other could carry 13.3 A while F2 still sees normal total current. The two-ended harness is part of the full-load design. Verify the strip-end pigtails, both branch currents and voltage at the farthest pixels under load. [Phoenix input header](https://www.phoenixcontact.com/en-nl/products/pcb-header-pcv-5-2-g-762-1720576) · [Input plug](https://www.phoenixcontact.com/en-gb/products/pcb-plug-spc-5-2-stcl-762-1718481) · [Four-pole output plug](https://www.phoenixcontact.com/en-gb/products/pcb-plug-fkc-25-4-st-508-lr-1792533) · [Two-pole output plug](https://www.phoenixcontact.com/en-us/products/pcb-plug-fkc-25-2-st-508-lr-1792517)
+
+**Fuse holders and cartridges.** F1–F4 use four identical Keystone 3568 through-hole holders and standard Littelfuse 0297 MINI blade fuses. Each holder is rated 30 A. The 0297 series offers 2–30 A. For F3 (printer, 1.90 A) and F4 (downlight, 1.50 A), the prototype target is the same violet 3 A fuse, 0297003. Confirm cable and strip-pigtail ampacity, inrush and the PSU's ability to clear a fault before releasing that value. F1 and F2 require separate sizing for their higher currents and the two-ended front harness. [Keystone catalogue](https://www.keystone-europe.com/wp-content/uploads/2025/08/fuse-clips-contacts-holders.pdf#page=4) · [Littelfuse 0297 ratings](https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1)
+
+All four footprints have four 1.78 mm plated holes on a 9.92 × 3.40 mm pattern. A substitute holder must match the pin dimensions, body envelope and current rating. The AliExpress holder listing covers several blade sizes and has no verified dimensioned variant for this footprint. Select standard MINI cartridges for all four positions. [Holder listing](https://www.aliexpress.com/item/1005006250890759.html) · [Keystone drawing](https://www.keyelco.com/product-pdf.cfm?p=306)
+
+**Open fuse behaviour.** U9, U13 and U10 each drive one strip's DATA and CLK. Each buffer and its local bypass capacitor are powered downstream of that strip's fuse. MC74VHCT125ADR2G tolerates input drive while powered down and provides power-off output protection. Once the branch capacitance discharges, the remaining active controller signals can no longer feed the strip through its output driver. [onsemi datasheet](https://www.onsemi.com/download/data-sheet/pdf/mc74vhct125a-d.pdf)
+
+**DMX.** GPIO1 feeds the fast U11/U7 data channel. UART idle high leaves U7's input LED off, R6 pulls U4.D high, and the THVD1500 drives A above B when enabled. J6 pins 1/2/3 are isolated common, Data− (B) and Data+ (A). For a conventional external DMX connector, map them to pins 1/2/3 in that order. GPIO5 defaults high through R30. Firmware pulls it low to enable U14 through R29 (220 Ω). On the isolated side U14 drives U4.DE and R31 (10 kΩ) pulls DE low during reset. The receiver stays disabled. The firmware uses UART0, 250 kbaud, 8N2, a 120 µs BREAK and 16 µs mark-after-break, and disables serial logging. Terminate the far end of the line with 120 Ω. [ANSI E1.11, §4.9](https://tsp.esta.org/tsp/documents/docs/ANSI%20E1.11%20-%202024.pdf) · [THVD1500](https://www.ti.com/product/THVD1500) · [DMX firmware driver](https://github.com/andyboeh/esphome-dmx512/blob/master/components/dmx512/dmx512.cpp)
+
+**Shutdown and camera.** R27 pulls GPIO39 high when the normally-open button is released. Closing J2.1 to J2.2 pulls it low and starts the existing shutdown timer. J2/J7 accept the same plug. J7 exposes the relay's isolated NC and COM contacts, so label the two harnesses. The camera indicator D3 uses the existing 1 kΩ R15 from the coil's +5 V supply. Q1 switches the shared return and D2 provides the coil flyback path.
+
+**Mechanical fit and validation.** H1 moved 5.4 mm down to (20, 58.4) in board coordinates. The other three M3 holes remain at (120, 53), (24, 131) and (116, 131). The bottom R3 corners now meet the side edges tangentially. J8 occupies the former input position, and J1 sits immediately below it. Confirm the H1 standoff, mated J1 height, wire exit, plug removal and fuse extraction with the enclosure. The PCB render shows the board-mounted components. KiCad 10 reports zero ERC violations, zero DRC violations, zero unconnected items and zero schematic-parity issues with the project settings. The checkout lacks the local ESPHome component `front_spi_overlay`, so a complete firmware build and boot test remain open. On the prototype, measure connector and holder temperature after stabilisation in the closed enclosure, both front currents and strip voltage. Check cold boot and reset with a DMX scope or decoder, then remove each branch fuse and verify the corresponding data/clock outputs with the controller still powered. [Board top view](docs/pcb-rev1-1-top.png) · [Validation](docs/validation/README.md) · [Purchasing list](docs/assembly-bom.md)
+
+## Historical review · September 2026
+
+Connector update: 2026-09-26. Earlier circuit review: 2026-09-14 against imported baseline commit `b2cbc42` and placement checkpoint `ed387a4`.
 
 The fixes are implemented. KiCad 10 ERC reports **zero errors and zero warnings**
-with the existing rule configuration. All 56 physical component instances,
-including DNP R9, have loadable footprints with matching electrical pad numbers.
+with the existing rule configuration. All 53 current schematic component instances have loadable footprints with matching electrical pad numbers.
 The **116 × 113.5 mm PCB is fully routed**, with Ethernet on the right. Native PCB
-DRC after filling and saving all zones reports **zero violations, zero unconnected
-items and zero schematic-parity issues**. The layout and actual filled copper
-have also been visually and independently reviewed. Prototype thermal testing,
+DRC after filling and saving all zones reports **zero violations and zero unconnected
+items**. Sixteen pre-existing schematic/PCB metadata differences remain: fifteen
+BOM-exclusion attributes and Q1's manufacturer-part field. The connector update
+preserves these settings and all 179 electrical pin-net connections; see the
+[connector change record](docs/connector-change.md) and
+[current validation](docs/validation/README.md). Prototype thermal testing,
 mechanical fit and fuse qualification remain before production.
 
-Design inputs: external 5 V supply, 40 W maximum total load (8 A at 5 V),
-bare stranded 1.5 mm² wire without ferrules, and the 98 mm Olimex ESP32-POE-ISO.
-The external DIN rail camera converter is outside this review.
+Original review baseline: external 5 V supply with 40 W / 8 A maximum total
+load, bare stranded 1.5 mm² wire without ferrules, and the 98 mm Olimex
+ESP32-POE-ISO. The newly selected LED maximum adds to 10.05 A / 50.25 W before
+controller load, so that baseline does not qualify the higher load. The external
+DIN rail camera converter is outside this review.
 
 ## Implemented changes
 
@@ -26,7 +74,7 @@ The external DIN rail camera converter is outside this review.
 | Optocoupler drive | U11 SN74LVC1G07DBVR, R26 = 360 Ω, input pull-up and decoupling provide defined ON/OFF behavior. U7 enable is tied high. |
 | Bulk capacitors | C7/C14/C15/C16 are 470 µF, 16 V SMD electrolytics, Honor Elec RVT1C471M0810 / C3341. |
 | Buffer bypass | C8/C9 are 100 nF Yageo CC0603KRX7R9BB104 / C14663 in 0603, with short supply spurs and local ground vias. |
-| Connectors | Seven Phoenix Contact SPT vertical wire-entry terminal blocks with verified project-local footprints. |
+| Connectors | Seven Phoenix Contact THT Lock & Release headers with seven separately purchased, removable cable plugs; two pitch families are used. |
 | Fuses | F1–F4 use compact vertical OptiFuse CNT-06 holders; actual fuse current ratings remain TBD. |
 | Module footprint | Olimex header spacing, pin mapping, outline and mounting guides verified from manufacturer files. |
 | Compact stacked placement | C19/C20 (0603) and U12 (SOT-23-5) moved under the raised U2 carrier; all SMDs remain on F.Cu and no SMD is placed on B.Cu. |
@@ -156,20 +204,35 @@ Additional passive MPNs, catalog codes and footprint dimensions are in
 
 ## Connectors, module and compact fuses
 
-| References | Connection | Phoenix order number / designation |
-| --- | --- | --- |
-| J1, J2, J7 | PSU, command button, camera relay | 1990850 / SPT 1,5/2-V-3,5 |
-| J6 | DMX | 1990863 / SPT 1,5/3-V-3,5 |
-| J3, J4, J5 | Front, printer, down lighting | 1990876 / SPT 1,5/4-V-3,5 |
+| References | PCB header | Matching cable plug | IEC rating |
+| --- | --- | --- | --- |
+| J1 | `1809267` MSTBVA 2,5/2-G-5,08-LR | `1792517` FKC 2,5/2-ST-5,08-LR | 12 A |
+| J3, J4, J5 | `1809283` MSTBVA 2,5/4-G-5,08-LR | `1792533` FKC 2,5/4-ST-5,08-LR | 12 A |
+| J2, J7 | `1817990` MCV 1,5/2-GF-3,5-LR | `1817233` FK-MCP 1,5/2-ST-3,5-LR | 8 A |
+| J6 | `1818009` MCV 1,5/3-GF-3,5-LR | `1817246` FK-MCP 1,5/3-ST-3,5-LR | 8 A |
 
-These **-V terminals have 90° wire entry, perpendicular to the PCB**. They
-accept bare flexible 0.2–1.5 mm² wire. Open the clamp with
-a screwdriver for stranded wire; strip 10 mm. Ratings are 17.5 A IEC / 10 A
-cULus. Each pole has two PCB solder pins, both included in the local footprints.
-Allow overhead wire and screwdriver access during placement. The installed
-connector height is 14.4 mm, before allowing for wire bends and tool access.
-[Phoenix specifications](https://www.phoenixcontact.com/en-gb/products/pcb-terminal-block-spt-15-4-v-35-1990876),
-[footprint documentation](docs/phoenix-spt-footprints.md).
+The seven headers are fitted to the PCB; the seven cable plugs are separate
+assembly items so all field conductors stay in one removable plug. Their
+Lock & Release latches secure the plug and allow vertical removal. All are
+top-entry when mated to the vertical PCB headers. The small plug series accepts
+bare flexible 0.14–1.5 mm² wire, covering the requested 0.2–1.5 mm² without
+ferrules; the larger FKC series also accepts that range. Use the integrated
+actuator or an operating tool to open the spring clamp. Check actual wire strip
+lengths and leave vertical wire-bend and release-lever access.
+
+The small connectors are rated 8 A IEC; the large ones are rated 12 A IEC and
+10 A UL. The user-selected 201 NS107S pixels at a maximum 50 mA each yield
+10.05 A (50.25 W at 5 V), before controller load. This is above the previous
+8 A / 40 W board-review assumption and slightly above the large plug's UL
+rating from the LEDs alone. This connector headline does not qualify the whole
+power path: fuse, power supply, wiring, copper, ambient derating, actual LED
+brightness/current and temperature rise still require review. Do not claim
+10.05 A plus controller as supported until that qualification is complete.
+J7's camera load is not yet confirmed; check it against the 8 A connector and
+the relay contact path before use. The 8 A total design was not automatically
+approved for the greater LED maximum.
+
+[Phoenix part specifications and footprint notes](docs/phoenix-spt-footprints.md).
 
 U2 uses `Photobooth:Olimex_ESP32-POE-ISO`, with **25.40 mm between header
 rows**, replacing the imported 20.42 mm spacing. All 20 pads and the symbol/header
@@ -214,11 +277,11 @@ Validation performed:
 4. Separate assertions verify supply separation, JP1 and ideal-diode connections,
    optocoupler drive, transceiver A/B mapping, capacitor polarity, selected parts,
    DNP termination and intentional unused pins.
-5. All **56 physical instances / 19 unique footprints** load in KiCad, with
+5. All **53 current schematic component instances** have loadable footprints, with
    electrical pad numbers matching their symbols.
 6. Exported drawings and new mechanical footprint geometry were visually checked.
-7. Native PCB DRC after final zone refill: **0 violations, 0 unconnected items,
-   0 schematic-parity issues**. Reports and reproduction commands are in
+7. Native PCB DRC after the connector update and zone refill: **0 violations,
+   0 unconnected items, 16 pre-existing metadata differences**. Reports and reproduction commands are in
    [validation](docs/validation/README.md).
 8. Actual filled copper has a continuous 5 V bus, short back-layer lighting
    crossings, broad ground return, explicit Q1/U11 ground connections, and
@@ -253,5 +316,5 @@ reset relay retains its low-side transistor drive and flyback diode.
 The imported baseline is `b2cbc42`; verified schematic fixes and the decision
 to retain the ideal diode were committed as `f0294b7`. The subsequent PCB
 placement was committed as `ed387a4`. The routed board preserves its connectivity,
-R9's DNP state and the selected JP1 header/shunt; C8/C9 were changed to 100 nF and
+the selected JP1 header/shunt; C8/C9 were changed to 100 nF and
 the purchasing BOM was reconciled. No fabrication output has been released.

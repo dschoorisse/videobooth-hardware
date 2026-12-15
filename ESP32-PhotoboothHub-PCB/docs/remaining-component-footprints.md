@@ -90,7 +90,9 @@ The original EasyEDA footprint had one coil pad displaced by 0.127 mm from the
 other. Both coil pads now align on the manufacturer's 12.2 mm column spacing.
 Copper lands are 2.3 mm for contact pads and 1.8 mm for coil pads. Courtyard
 includes 0.5 mm beyond the stated undimensioned +/-0.4 mm body tolerance.
-The assigned BRD-SS-105L footprint now references a project-local simplified
+The current K3 model uses the catalogue BRD-family solid. [Model data and height allowance](3d-models.md)
+
+The earlier BRD-SS-105L footprint referenced a project-local simplified
 STEP model with the verified 19.0 × 15.4 × 15.5 mm body and all five pin
 positions. It is a mechanical envelope rather than a cosmetic manufacturer CAD
 model. The unused legacy XFCN fuse-holder footprint remains without a 3D model.

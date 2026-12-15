@@ -1,0 +1,49 @@
+﻿Groep;Posities;Fabrikant;Bestelnummer ontwerp;Per print;Nodig voor 5;JLCPCB;Beschikbaarheid bij JLCPCB op 2026-12-12;Montage of inkoop;JLC-offerte aantal incl. toeslagmateriaal;JLC-regelprijs EUR;Opmerking;Bestelbron ontwerp;DigiKey NL op 12-12-2026;DigiKey productpagina
+PCB SMD;C7, C14, C15, C16;Honor Elec;RVT1C471M0810;4;20;C3341;Voldoende voor offerte;Y14 SMD;21;1,2583;;https://www.lcsc.com/product-detail/C3341.html;;
+PCB SMD;C8, C9, C10, C11, C12, C17, C21;Yageo;CC0603KRX7R9BB104;7;35;C14663;Voldoende voor offerte;Y14 SMD;50;0,2362;;https://www.lcsc.com/product-detail/C14663.html;;
+PCB SMD;C13;Samsung;CL10A475KO8NNNC;1;5;C19666;Voldoende voor offerte;Y14 SMD;20;0,2500;;https://www.lcsc.com/product-detail/C19666.html;;
+PCB SMD;C18;Samsung;CL21A106KAYNNNE;1;5;C15850;Voldoende voor offerte;Y14 SMD;20;0,4093;;https://www.lcsc.com/product-detail/C15850.html;;
+PCB SMD;C19, C20;Samsung;CL10A105KB8NNNC;2;10;C15849;Voldoende voor offerte;Y14 SMD;20;0,1611;;https://www.lcsc.com/product-detail/C15849.html;;
+PCB SMD;D1, D3, D4;Nationstar;NCD0805R1;3;15;C84256;Voldoende voor offerte;Y14 SMD;25;0,3079;;https://www.lcsc.com/product-detail/C84256.html;;
+PCB SMD;D2;Guangdong Semtech (ST);1N4148W;1;5;C81598;Voldoende voor offerte;Y14 SMD;19;0,2164;;https://www.lcsc.com/product-detail/C81598.html;;
+PCB SMD;F5;Littelfuse;0470002.DR;1;5;C2760739;705;Y14 SMD;5;10,4844;Officiële opvolgcode 0470002.DRSNP, dezelfde 470-serie. In mandje geselecteerd.;https://www.mouser.nl/c/?q=0470002.DR;0 stuks van de opvolger. Behouden bij JLCPCB.;https://www.digikey.nl/nl/products/detail/littelfuse-inc/0470002-DRSNP/5043951
+PCB THT;F1, F2, F3, F4;Keystone Electronics;3568;4;20;C5249699;0;Zelf monteren;;;JLC-zoekresultaat Blade Clip. Slechts vier stuks Idle Parts, niet meegeteld. Bestel op Keystone-nummer.;https://www.mouser.nl/c/?q=Keystone%203568;130.247 stuks. 20 x EUR 0,893 = EUR 17,86.;https://www.digikey.nl/nl/products/detail/keystone-electronics/3568/2137306
+PCB THT;J1;Phoenix Contact;1720576;1;5;C6391763;47;Zelf monteren;;;;https://www.mouser.nl/c/?q=1720576;;
+PCB THT;J2, J7;Phoenix Contact;1817990;2;10;C5488440;0;Zelf monteren;;;;https://www.mouser.nl/c/?q=1817990;20 stuks;https://www.digikey.nl/nl/products/detail/phoenix-contact/1817990/7558389
+PCB THT;J3, J4, J5;Weidmüller;2496210000;3;15;;Geen exacte treffer;Zelf monteren;;;Drie identieke vierpolige aansluitingen per print. Label FRONT, PRINTER en DOWN. Alleen J3 en J8 samen aan de frontstrip.;https://eshop.weidmueller.com/en/sl-5-08hc04180b-4-5sn-or-bx/p/2496210000;Fabrieksvoorraad 2.000. Eerste prijsregel per 100, EUR 115,72.;https://www.digikey.nl/nl/products/detail/weidm%C3%BCller/2496210000/22130661
+PCB THT;J6;Phoenix Contact;1818009;1;5;C5481823;0;Zelf monteren;;;;https://www.mouser.nl/c/?q=1818009;50 stuks;https://www.digikey.nl/nl/products/detail/phoenix-contact/1818009/6162730
+PCB THT;J8;Weidmüller;2445180000;1;5;;Geen exacte treffer;Zelf monteren;;;;https://eshop.weidmueller.com/en/sl-5-08hc02180b-4-5sn-or-bx/p/2445180000;100 stuks;https://www.digikey.nl/nl/products/detail/weidm%C3%BCller/2445180000/22138525
+PCB THT;JP1;Harwin;M20-9990246;1;5;C3332353;6270;Zelf monteren;;;;https://www.mouser.nl/c/?q=M20-9990246;;
+PCB THT;K3;QLRELAY;BRD-SS-105L;1;5;C22384955;239;Zelf monteren;;;;https://www.lcsc.com/product-detail/C22384955.html;;
+PCB SMD;Q1;onsemi;MMBT2222ALT1G;1;5;C82460;Voldoende voor offerte;Y14 SMD;10;0,1510;;https://www.mouser.nl/c/?q=MMBT2222ALT1G;;
+PCB SMD;R6;UNI-ROYAL;0603WAF4700T5E;1;5;C23179;Voldoende voor offerte;Y14 SMD;20;0,0370;;https://www.lcsc.com/product-detail/C23179.html;;
+PCB SMD;R13, R27, R28, R30, R31, R33, R34, R37;UNI-ROYAL;0603WAF1002T5E;8;40;C25804;Voldoende voor offerte;Y14 SMD;50;0,0787;;https://www.lcsc.com/product-detail/C25804.html;;
+PCB SMD;R14;Yageo;RC0603FR-07300RL;1;5;C114617;Voldoende voor offerte;Y14 SMD;20;0,0796;;https://www.mouser.nl/c/?q=RC0603FR-07300RL;;
+PCB SMD;R35, R36, R38;Yageo;RC0603FR-0747KL;3;15;C105579;Voldoende voor offerte;Y14 SMD;25;0,0486;;https://www.mouser.nl/c/?q=RC0603FR-0747KL;;
+PCB SMD;R15, R16, R32;UNI-ROYAL;0603WAF1001T5E;3;15;C21190;Voldoende voor offerte;Y14 SMD;25;0,0347;;https://www.lcsc.com/product-detail/C21190.html;;
+PCB SMD;R17, R18, R19, R20, R21, R22;UNI-ROYAL;0603WAF1000T5E;6;30;C22775;Voldoende voor offerte;Y14 SMD;40;0,0593;;https://www.lcsc.com/product-detail/C22775.html;;
+PCB SMD;R26;UNI-ROYAL;0603WAF3600T5E;1;5;C25194;Voldoende voor offerte;Y14 SMD;20;0,0296;;https://www.lcsc.com/product-detail/C25194.html;;
+PCB SMD;R29;UNI-ROYAL;0603WAF2200T5E;1;5;C22962;Voldoende voor offerte;Y14 SMD;20;0,0296;;https://www.mouser.nl/c/?q=0603WAF2200T5E;;
+Module;U2;Olimex;ESP32-POE-ISO;1;5;C19104183;0;Zelf monteren;;;;https://www.olimex.com/Products/IoT/ESP32/ESP32-POE-ISO/open-source-hardware;0 stuks;https://www.digikey.nl/nl/products/detail/olimex-ltd/ESP32-POE-ISO/10258716
+PCB THT;U3;TRACO POWER;TMR 1-0511;1;5;C7362907;0;Zelf monteren;;;;https://www.lcsc.com/product-detail/C7362907.html;1 stuk. Onvoldoende voor vijf.;https://www.digikey.nl/nl/products/detail/traco-power/TMR-1-0511/9383368
+PCB SMD;U4;Texas Instruments;THVD1500DR;1;5;C191014;Voldoende voor offerte;Y14 SMD;5;1,8193;;https://www.mouser.nl/c/?q=THVD1500DR;;
+PCB SMD;U7;UMW;6N137S;1;5;C5123515;Voldoende voor offerte;Y14 SMD;5;1,3725;;https://www.lcsc.com/product-detail/C5123515.html;;
+PCB SMD;U9, U10, U13;onsemi;MC74VHCT125ADR2G;3;15;C155176;5850;Y14 SMD;15;5,0162;Y14 gebruikt Texas Instruments SN74AHCT125DR (C155176) als vervanger voor onsemi C904199. SOIC-14, pin 1 linksboven. Geen losse buffers kopen.;https://www.mouser.nl/c/?q=MC74VHCT125ADR2G;Oorspronkelijk onsemi-onderdeel, 2.500 stuks. 15 x EUR 0,242 = EUR 3,63 excl. btw en verzending.;https://www.digikey.nl/nl/products/detail/onsemi/MC74VHCT125ADR2G/1967121
+PCB SMD;U11;Texas Instruments;SN74LVC1G07DBVR;1;5;C7829;Voldoende voor offerte;Y14 SMD;9;0,7493;;https://www.mouser.nl/c/?q=SN74LVC1G07DBVR;;
+PCB SMD;U12;Analog Devices;MAX40200AUK+T;1;5;C2649430;Voldoende voor offerte;Y14 SMD;5;3,2682;;https://www.mouser.nl/c/?q=MAX40200AUK%2BT;;
+PCB SMD;U14;Lite-On;LTV-817S-TA1;1;5;C125121;Voldoende voor offerte;Y14 SMD;9;0,8035;;https://www.mouser.nl/c/?q=LTV-817S-TA1;;
+Kabelstekker;J1;Phoenix Contact;1718481;1;5;C6068324;0;Los kopen;;;;https://www.mouser.nl/c/?q=1718481;537 stuks;https://www.digikey.nl/nl/products/detail/phoenix-contact/1718481/2527227
+Kabelstekker;J3, J4, J5;Weidmüller;1502060000;3;15;C6364966;0;Los kopen;;;Drie identieke vierpolige aansluitingen per print. Label FRONT, PRINTER en DOWN. Alleen J3 en J8 samen aan de frontstrip.;https://eshop.weidmueller.com/en/blt-5-08hc04180b-sn-or-bx/p/1502060000;Standaardvoorraad 0. Alternatieve voorraad 32. Eerste standaardprijs per 78.;https://www.digikey.nl/nl/products/detail/weidm%C3%BCller/1502060000/489566
+Kabelstekker;J8;Weidmüller;1501860000;1;5;C5478423;0;Los kopen;;;;https://eshop.weidmueller.com/en/blt-5-08hc02180b-sn-or-bx/p/1501860000;Geen voorraad. Eerste prijsregel per 150.;https://www.digikey.nl/nl/products/detail/weidm%C3%BCller/1501860000/489541
+Kabelstekker;J2, J7;Phoenix Contact;1817233;2;10;C5488372;0;Los kopen;;;;https://www.mouser.nl/c/?q=1817233;0 stuks. Verwachting 25 januari 2027.;https://www.digikey.nl/nl/products/detail/phoenix-contact/1817233/5188473
+Kabelstekker;J6;Phoenix Contact;1817246;1;5;C5481700;0;Los kopen;;;;https://www.mouser.nl/c/?q=1817246;19 stuks;https://www.digikey.nl/nl/products/detail/phoenix-contact/1817246/5188475
+Steekzekering;F1;Littelfuse;0297025.WXNV;1;5;C151097;7077;Los kopen;;;;https://www.tme.eu/nl/details/0297025.wxnv/;;
+Steekzekering;F2;Littelfuse;0297020.WXNV;1;5;C151096;14271;Los kopen;;;;https://www.tme.eu/nl/details/0297020.wxnv/;;
+Steekzekering;F3, F4;Littelfuse;0297003.WXNV;2;10;C151092;5644;Los kopen;;;;https://www.tme.eu/nl/details/0297003.wxnv/;;
+Jumper;JP1;Harwin;M7566-46;1;5;C6293496;0;Los kopen;;;;https://www.harwin.com/products/M7566-46;1.979 stuks;https://www.digikey.nl/nl/products/detail/harwin-inc/M7566-46/3922846
+Modulesocket;U2 EXT1/EXT2;Harwin;M20-7821046;2;10;C6084382;88;Zelf monteren;;;;https://www.harwin.com/products/M20-7821046;;
+Alleen indien nodig;U2 EXT1/EXT2;Harwin;M20-9991046;2;10;C6897599;1;Optioneel;;;Onvoldoende voor vijf. Controleer eerst of de module al pinnen heeft.;https://www.harwin.com/products/M20-9991046;;
+Behuizing;DIN-rail;Eigen print;DIN-clip.stl;2;10;;Buiten PCB-assemblage;Zelf printen;;;;../enclosure/DIN-clips-A1.3mf;;
+Behuizing;Basis 4, frame 2;ruthex;RX-M3x5.7;6;30;;Buiten PCB-assemblage;Los kopen;;;;https://www.3djake.nl/ruthex/schroefdraadinzetstukken-m3-100-stuks;;
+Behuizing;Frame 4, serviceluik 2;Fabory;07015.030.008;6;30;;Buiten PCB-assemblage;Los kopen;;;;https://www.fabory.com/nl/p/07015030008;;
+Behuizing;H1–H4 en beide DIN-clips;Bossard;3304812;8;40;;Buiten PCB-assemblage;Los kopen;;;;https://www.tme.eu/nl/details/b3x8_bn20173/;;

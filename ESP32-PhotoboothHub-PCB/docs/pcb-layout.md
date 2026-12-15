@@ -1,8 +1,63 @@
-# Routed PCB and layout review
+# PCB layout review
 
-**Routing complete; prototype qualification remains before production.**
-Updated 14 September 2026. Electrical and visual checks below apply to the saved
-board. They do not establish temperature rise, isolation certification or enclosure fit.
+## Revision 1.4
+
+J3 pad 1 is at (41.56, 30.00) mm. J8 pad 1 is at (20.24, 21.00) mm. The outline and mounting points are unchanged. The front path uses 3.6 mm positive tracks on both faces and 3.6 / 3.2 mm return tracks. F5 separates +5V_AUX from the main rail near C7. Keep 70 µm copper on each face. [Layout and service notes](revisie-1-4.md) · [Top view](pcb-rev1-4-top.png)
+
+## Revision 1.3
+
+J8 pad 1 is at (20.24, 22.00) mm. Its 12 mm move toward the top opens a 7.65 mm gap to the J1 plug at nominal dimensions. Both the 3.3 mm fused supply and the 2.8 mm ground return are routed on both copper layers. J8 still shares F2 with J3. The four mounting holes keep their positions. The rectangular R3 outline now runs from (12, 15) to (128, 144.5) mm. [Component side](pcb-rev1-3-top.png) · [J1 and J8 in detail](j1-j8-spacing.png)
+
+## Revision 1.2
+
+The outline centreline runs from (12, 21) to (128, 144.5) mm. Only the lower edge moved, by 10 mm. The three top-mating Phoenix headers below the controls have their contact rows at Y = 136 mm.
+
+| Reference | Pad 1, KiCad XY (mm) | KiCad angle | Contacts from left to right, component side |
+|---|---|---:|---|
+| J2, shutdown | (39, 136) | 180° | GND, BTN |
+| J7, camera relay | (62, 136) | 180° | COM, NC |
+| J6, isolated DMX | (103, 136) | 180° | A (Data+), B (Data−), isolated GND |
+
+The bottom silkscreen follows this physical order. Both relay poles retain their double-sided tracks. The primary and isolated ground fills and DMX isolation keepout extend to the new edge. The enclosure has one upper opening for the power connections and fuses, two openings for the bottom row, and a right-side Ethernet port. [Rectangular DIN enclosure](../enclosure/README.md)
+
+![Revision 1.2 component side](pcb-rev1-2-top.png)
+
+## Revision 1.1 · 2 December 2026
+
+J8 at (20.24, 34) supplies the second end of the front strip behind F2. J1 at (19, 48.5) is the new 32 A input. H1 moved to (20, 58.4). All four Keystone 3568 MINI fuse holders fit between the upper connector row and the logic section. The board is 116 × 113.5 mm with 2 oz copper on each side. The current connector, fuse and load details are in the [revision 1.1 review](../REVIEW.md).
+
+![Revision 1.1 top view](pcb-rev1-1-top.png)
+
+## Historical placement · September 2026
+
+**The seven Phoenix connector pairs and placements are selected.** The new
+headers have one electrical PCB pad per pole; electrical connectivity remains
+unchanged at 179 pin nodes. The intended outline remains **116 × 113.5 mm**.
+Current DRC reports 0 violations and 0 unconnected items; its 16 known metadata
+warnings are verified pre-existing (15 BOM attributes and one Q1 part mismatch).
+ERC reports 0 errors, and the current netlist audit confirms 179 electrical pin
+nodes with unchanged connectivity. See the [current validation summary](validation/README.md)
+and [connector change record](connector-change.md) for the reports, placements
+and mechanical-envelope assumptions. Mechanical clearances use conservative
+project envelopes, not exact mating-plug CAD; sample fit and enclosure-height
+confirmation remain to be done.
+
+The selected 201 NS107S pixels at 50 mA each give a maximum of **10.05 A /
+50.25 W at 5 V**, excluding controller load. The user expects this only during
+short bright pulses, but it remains above the previous 8 A design assumption.
+The historical bus, fuse and thermal review below does not
+qualify that peak; verify real operating current, pulse behavior and the entire
+power path before claiming it is supported.
+
+![Connector-updated PCB top view](pcb-connectors-top.png)
+
+## Historical layout review — 14 September 2026
+
+The measurements, component counts, images and checks below describe the saved
+14 September board with Phoenix SPT terminals. They are retained as prior
+review evidence only and do not establish the state of the connector-updated
+board. See [validation history](validation/README.md). These checks did not
+establish temperature rise, isolation certification or enclosure fit.
 
 ![Top-side assembly, Ethernet on the right](pcb-placement.png)
 

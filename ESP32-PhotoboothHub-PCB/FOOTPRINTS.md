@@ -1,5 +1,11 @@
 # Project footprint sources
 
+## Revision 1.4 · front power and electronics fuse
+
+The project library contains Weidmüller SL 5.08HC headers [2496210000](https://eshop.weidmueller.com/en/sl-5-08hc04180b-4-5sn-or-bx/p/2496210000) and [2445180000](https://eshop.weidmueller.com/en/sl-5-08hc02180b-4-5sn-or-bx/p/2445180000) with 3 mm pads, finished Ø1.40 +0.10/−0.00 mm holes at 5.08 mm pitch and project plug courtyards. Pin 1 has a rounded square pad. F5 uses [Littelfuse 470](https://www.littelfuse.com/assetdocs/littelfuse-fuse-470-datasheet?assetguid=a59253e9-8e02-42b7-aee0-a18872a38843) pads 1.185 × 2.05 mm with a 1.28 mm gap. [Model assumptions](docs/3d-models.md) · [Build notes](docs/revisie-1-4.md)
+
+J4 and J5 take the same 2496210000 header and 1502060000 plug as J3. Their dedicated `_Rev14_J4_J5` footprint keeps the existing 2.8 × 3.6 mm pads, 1.4 mm plated holes, pin-1 marker and larger silkscreen outline. The mechanical outline on F.Fab and both 3D models reflect the SL/BLT combination. The manufacturing layers match Y14. Keep this footprint assignment when updating the PCB from the schematic.
+
 ## Olimex_ESP32-POE-ISO
 
 Carrier footprint for the user's confirmed **ESP32-POE-ISO (98 mm board)**.

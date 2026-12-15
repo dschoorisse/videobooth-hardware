@@ -1,5 +1,103 @@
 # Purchasing BOM and assembly items
 
+## Revision 1.4 prototype
+
+Gebruik [Bestel-BOM-rev1-4.csv](Bestel-BOM-rev1-4.csv). De eerste 33 van de 48 regels groeperen alle 69 onderdelen uit het schema. De overige 15 regels zijn voor kabelstekkers, MINI-zekeringen, jumper, moduleheaders en montage. De controle op artikelnummers omvat de acht kabelstekkers. De 2,5 mm² voedingsaders, markeringen en strips zijn afhankelijk van de installatie en staan buiten deze lijst.
+
+J3, J4 en J5 gebruiken alle drie Weidmüller 2496210000 met uitneembare BLT-schroefstekker 1502060000. J8 heeft hetzelfde systeem met twee polen (2445180000 en 1501860000). Deze vier aansluitingen monteer je zelf. De printdelen en kabelstekkers worden per stuk geteld. F5 is een gesoldeerde zekering. R14 is 300 Ω. Zie [aansluitingen en controlepunten](revisie-1-4.md) voor de overige wijzigingen. De tabellen hieronder horen bij oudere revisies.
+
+### Ledbuffers bestellen in KiCad 10
+
+Open het project en kies in de werkbalk van de schema-editor de gewenste [montagevariant](https://docs.kicad.org/10.0/en/eeschema/eeschema.html#design-variants). De keuze geldt voor U9, U10 en U13 samen.
+
+| Variant | Fabrikant | Bestelnummer | LCSC |
+|---|---|---|---|
+| `<Default>` | onsemi | MC74VHCT125ADR2G | [C904199](https://www.lcsc.com/product-detail/C904199.html) |
+| `TI-buffers` | Texas Instruments | SN74AHCT125DR | [C155176](https://jlcpcb.com/partdetail/TexasInstruments-SN74AHCT125DR/C155176) |
+
+Kies **Tools → Generate Bill of Materials… → Inkoop**. Controleer de kolommen `Manufacturer Part` en `Supplier Part` voor de drie posities. Deze lijst bevat de schemaonderdelen. Voeg de losse kabelstekkers, zekeringen en montageartikelen uit de bestel-BOM toe. Gebruik voor dezelfde JLCPCB-assemblage als Y14 de [geselecteerde SMD-stuklijst en gecorrigeerde plaatsingen](../JLCPCB/README.md). De netlijst in XML kan in KiCad 10.0.8 de standaardwaarde blijven tonen, ook bij selectie van de TI-variant. Gebruik voor inkoop de BOM-export.
+
+De TI-variant is geschikt als strip en buffer dezelfde gezekerde voeding delen en de strip DATA en CLK niet terugvoedt. De pinbezetting, footprint en bedrading zijn gelijk. Bestel per print drie buffers van één uitvoering.
+
+## Revision 1.3 prototype
+
+De [bestel-BOM voor één complete unit](Bestel-BOM-rev1-3.csv) bevat 45 bestelregels. De eerste 30 groeperen alle 60 referenties uit het actuele KiCad-schema op fabrikantonderdeelnummer. De overige 15 dekken de acht kabelstekkers, de zekeringen, de jumper, de Olimex-headers en het montagemateriaal. Importeer bij een distributeur de kolommen **Quantity** en **Manufacturer Part Number**. De aantallen zijn per unit, ook als de leverancier per zak verkoopt. Controleer de aanwezige Olimex-pinnen voordat je de twee optionele pinstrips bestelt.
+
+| Onderdeel | Merkuitvoering | Alternatief en onderbouwing |
+|---|---|---|
+| F1–F4, houder | 4 × Keystone **3568**, 30 A, vier gaten van Ø1,60 op 9,9 × 3,4 mm | Van de gevonden AliExpress-houder ontbreken een bemate pennenindeling en een onderbouwde 30 A-contactrating. Gebruik voor deze print de 3568. [Keystone-catalogus p. 48](https://www.keystone-europe.com/wp-content/uploads/2025/08/fuse-clips-contacts-holders.pdf#page=4) · [AliExpress-kandidaat](https://www.aliexpress.com/item/1005010373896960.html) |
+| F1–F4, patronen | Littelfuse **0297025.WXNV**, **0297020.WXNV** en 2 × **0297003.WXNV** | Eaton Bussmann **ATM-25**, **ATM-20** en **ATM-3** passen volgens de houdercatalogus. Het AliExpress-assortiment vermeldt MINI, maar een smeltcurve en afschakelvermogen voor de geselecteerde variant ontbreken. De prototypewaarden zijn 25, 20, 3 en 3 A. [Eaton ATM](https://www.eaton.com/content/dam/eaton/products/electrical-circuit-protection/fuses/data-sheets/bus-ele-ds-2048-atm-series.pdf) · [AliExpress-kandidaat](https://www.aliexpress.com/item/1005006322045825.html) · [Dimensionering](../REVIEW.md) |
+| J1–J8 | Phoenix Contact, printdeel en bijbehorende kabelstekker afzonderlijk in de CSV | Voor de grote voeding en de vergrendelbare LED-, DMX- en bedieningsstekkers is geen AliExpress-set met bevestigde tegenstekkerpassing, pennenindeling én stroombelastbaarheid gevonden. [Geselecteerde stekkermodellen](3d-models.md) |
+| U2 | 2 × Harwin **M20-7821046**, 10 posities, 2,54 mm steek en 8,5 mm hoog. Zo nodig ook 2 × **M20-9991046** op de module. | De goedkopere vrouwelijke 1×10-variant heeft dezelfde opgegeven steek. Controleer hoogte, contact voor 0,64 mm vierkante pin en soldeerpennen voor Ø1,0 mm printgaten vóór aankoop. [Harwin-bus](https://www.harwin.com/products/M20-7821046) · [Harwin-pinstrip](https://www.harwin.com/products/M20-9991046) · [AliExpress-bus](https://www.aliexpress.com/item/1005006203513690.html) |
+| Weerstanden en 100 nF-ontkoppeling | UNI-ROYAL 0603, Yageo **CC0603KRX7R9BB104** | De aanbiedingen specificeren 0603 (1608 metrisch), 1%, 0,1 W voor de weerstanden en 100 nF, X7R, 50 V, ±10% voor de condensatoren. Kies per regel de juiste weerstandswaarde. [Weerstanden](https://www.aliexpress.com/item/1005002384017954.html) · [Condensatoren](https://www.aliexpress.com/item/1005008132401221.html) |
+| Smeltinserts en M3-schroeven | ruthex **RX-M3x5.7**, Fabory **07015.030.008** | De geselecteerde AliExpress-inserts geven M3 × 5,7 mm en Ø4,6 mm op. Kies voor de schroeven M3 × 8 mm met cilindrische kop. Voor 100 inserts toonde de prijsindex circa €5,05 tegenover €9,09 voor ruthex. Verzendkosten en de prijs voor jouw adres hangen af van de bestelling. [AliExpress-inserts](https://www.aliexpress.com/item/1005007995311296.html) · [Prijsindex](https://uk.pricearchive.org/aliexpress.com/item/1005007995311296) · [ruthex bij 3DJake](https://www.3djake.nl/ruthex/schroefdraadinzetstukken-m3-100-stuks) · [AliExpress-schroeven](https://www.aliexpress.com/item/32959139856.html) |
+
+De vier originele Keystone-houders kosten bij de geraadpleegde DigiKey-stukprijs samen circa €5,36 exclusief btw en verzending. Voor F1 stond het originele 25 A-patroon op €0,33 exclusief btw. [Keystone 3568](https://www.digikey.nl/en/products/detail/keystone-electronics/3568/2137306) · [Littelfuse 25 A](https://www.digikey.nl/nl/products/detail/littelfuse-inc/0297025-WXNV/146602)
+
+De AliExpress-artikelnummers en opties zijn herleid via geïndexeerde aanbiedingen. De selectie is vergeleken met de opgegeven specificaties. Er zijn geen monsters gepast of elektrisch beproefd. Voor de isolatiecomponenten, vermogensconnectoren en overige IC's bevat de CSV de merkonderdelen. De merkkolom dient als standaardbestelling. Bij keuze voor een alternatief vervang je die ene regel.
+
+Voor de montage heb je daarnaast de carrierprint (twee lagen, 1,6 mm, 70 µm koper aan beide zijden), de drie geprinte delen en een soldeer- of assemblageservice nodig. Voor installatie in de kast komen daar de 35 mm DIN-rail, de externe 5 V-voeding, de kabelboom en trekontlasting bij. Gebruik beide voedingen naar de frontstrip bij vol vermogen. De Olimex zit op de twee sockets. De carrier heeft geen afzonderlijke bevestigingsgaten voor de module. Controleer op het prototype de mechanische belasting bij het insteken van een ethernetkabel. [Montage en gereedschap](../enclosure/README.md) · [Voedingsconfiguraties en JP1](../REVIEW.md)
+
+## Revision 1.1 purchasing list · 2 December 2026
+
+The current schematic contains 60 physical references. The following quantities cover one board. Connector plugs, removable fuses, the JP1 shunt and the Olimex mating headers are separate purchases.
+
+| Qty | Board references | Manufacturer | Orderable part |
+|---:|---|---|---|
+| 4 | C7, C14, C15, C16 | Honor Elec | `RVT1C471M0810` |
+| 7 | C8, C9, C10, C11, C12, C17, C21 | Yageo | `CC0603KRX7R9BB104` |
+| 1 | C13 | SAMSUNG(三星) | `CL10A475KO8NNNC` |
+| 1 | C18 | Samsung | `CL21A106KAYNNNE` |
+| 2 | C19, C20 | Samsung | `CL10A105KB8NNNC` |
+| 2 | D1, D3 | 国星光电 | `NCD0805R1` |
+| 1 | D2 | ST(先科) | `1N4148W` |
+| 4 | F1, F2, F3, F4 | Keystone Electronics | `3568` |
+| 1 | J1 | Phoenix Contact | `1720576` |
+| 2 | J2, J7 | Phoenix Contact | `1817990` |
+| 3 | J3, J4, J5 | Phoenix Contact | `1809283` |
+| 1 | J6 | Phoenix Contact | `1818009` |
+| 1 | J8 | Phoenix Contact | `1809267` |
+| 1 | JP1 | Harwin | `M20-9990246` |
+| 1 | K3 | QLRELAY(群力) | `BRD-SS-105L` |
+| 1 | Q1 | onsemi | `MMBT2222ALT1G` |
+| 1 | R6 | UNI-ROYAL(厚声) | `0603WAF4700T5E` |
+| 5 | R13, R27, R28, R30, R31 | UNI-ROYAL | `0603WAF1002T5E` |
+| 3 | R14, R15, R16 | UNI-ROYAL(厚声) | `0603WAF1001T5E` |
+| 6 | R17, R18, R19, R20, R21, R22 | UNI-ROYAL(厚声) | `0603WAF1000T5E` |
+| 1 | R26 | UNI-ROYAL | `0603WAF3600T5E` |
+| 1 | R29 | UNI-ROYAL | `0603WAF2200T5E` |
+| 1 | U2 | Olimex | `ESP32-POE-ISO` |
+| 1 | U3 | TRACO POWER | `TMR 1-0511` |
+| 1 | U4 | Texas Instruments | `THVD1500DR` |
+| 1 | U7 | UMW(友台半导体) | `6N137S` |
+| 3 | U9, U10, U13 | onsemi | `MC74VHCT125ADR2G` |
+| 1 | U11 | Texas Instruments | `SN74LVC1G07DBVR` |
+| 1 | U12 | Analog Devices | `MAX40200AUK+T` |
+| 1 | U14 | Lite-On | `LTV-817S-TA1` |
+
+| Accessory | Qty | Part or selection |
+|---|---:|---|
+| J1 plug | 1 | Phoenix Contact 1718481, 32 A |
+| J3/J4/J5 plugs | 3 | Phoenix Contact 1792533 |
+| J8 plug | 1 | Phoenix Contact 1792517 |
+| J2/J7 plugs | 2 | Phoenix Contact 1817233 |
+| J6 plug | 1 | Phoenix Contact 1817246 |
+| F1/F2 blade fuses | 2 | Littelfuse 0297 MINI, select value for each circuit |
+| F3/F4 blade fuses | 2 | Littelfuse 0297 MINI, violet 3 A (0297003) prototype target for both branches |
+| JP1 shunt | 1 | Harwin M7566-46 |
+| U2 mating headers | 2 | Match Olimex module rows and installed standoff height |
+
+See the [revision 1.1 review](../REVIEW.md) for per-branch load, wiring and fuse selection.
+
+## Historical purchasing list · September 2026
+
+Phoenix connector and mating-plug rows updated 26 September 2026; see the
+[connector change record](connector-change.md). Other purchasing rows retain
+the historical reconciliation below, including R7/R8/R9 which are absent
+from the incoming 53-reference working-copy schematic. Reconcile those
+non-connector rows before purchasing. The existing Q1 part-field discrepancy
+is recorded in the current validation report.
+
 Reconciled 13 September 2026 against the native KiCad 10.0.0
 `current-20260913.xml` netlist, exported at 19:26:37 from the current schematic.
 This includes the C8/C9 100 nF bypass selection and the selected JP1 header/shunt.
@@ -57,16 +155,17 @@ availability at PCBWay/Aisler. Component sources and dimensions are in
 
 ## Fitted through-hole components and module
 
-The first seven rows total **14 THT pieces**. U2 is a separate assembled module,
+The table totals **14 THT pieces**. U2 is a separate assembled module,
 installed after carrier soldering; its two carrier sockets are additional
 purchased items in the accessory table.
 
 | Qty | References | Component | Manufacturer | Exact MPN | Supplier / code | Assembly |
 |---:|---|---|---|---|---|---|
 | 4 | F1, F2, F3, F4 | Vertical MICRO2-style **holder only**, 15 A holder rating | OptiFuse | `CNT-06` | OptiFuse `CNT-06` | Manual THT; insert separate fuse afterward |
-| 3 | J1, J2, J7 | 2-pole vertical spring terminal | Phoenix Contact | `1990850` — SPT 1,5/2-V-3,5 | Phoenix Contact `1990850` | THT |
-| 1 | J6 | 3-pole vertical spring terminal | Phoenix Contact | `1990863` — SPT 1,5/3-V-3,5 | Phoenix Contact `1990863` | THT |
-| 3 | J3, J4, J5 | 4-pole vertical spring terminal | Phoenix Contact | `1990876` — SPT 1,5/4-V-3,5 | Phoenix Contact `1990876` | THT |
+| 1 | J1 | 2-pole vertical PCB header, 5.08 mm pitch, Lock & Release | Phoenix Contact | `1809267` — MSTBVA 2,5/2-G-5,08-LR | Phoenix Contact `1809267` | THT |
+| 3 | J3, J4, J5 | 4-pole vertical PCB header, 5.08 mm pitch, Lock & Release | Phoenix Contact | `1809283` — MSTBVA 2,5/4-G-5,08-LR | Phoenix Contact `1809283` | THT |
+| 2 | J2, J7 | 2-pole vertical PCB header, 3.5 mm pitch, Lock & Release | Phoenix Contact | `1817990` — MCV 1,5/2-GF-3,5-LR | Phoenix Contact `1817990` | THT |
+| 1 | J6 | 3-pole vertical PCB header, 3.5 mm pitch, Lock & Release | Phoenix Contact | `1818009` — MCV 1,5/3-GF-3,5-LR | Phoenix Contact `1818009` | THT |
 | 1 | JP1 | 1×2, 2.54 mm vertical header; shunt separate | Harwin | `M20-9990246` | Distributor not selected | THT |
 | 1 | K3 | 5 V SPDT relay | QLRELAY | `BRD-SS-105L` | LCSC `C22384955` | THT |
 | 1 | U3 | Regulated isolated 5 V / 200 mA converter | TRACO POWER | `TMR 1-0511` | LCSC `C7362907` | THT SIP |
@@ -75,6 +174,13 @@ purchased items in the accessory table.
 The `CNT-06` supplier entry is the manufacturer's order identifier, not an
 LCSC code. The same applies to Phoenix order numbers. Manufacturer availability
 and through-hole assembly must be confirmed with the chosen supplier/assembler.
+
+The selected maximum LED load is 201 NS107S pixels at up to 50 mA each:
+10.05 A / 50.25 W at 5 V, before controller load. The earlier 8 A / 40 W board
+assumption does not qualify this larger load. In particular, the main connector's
+10 A UL rating is below this LED-only maximum; qualify the assembled connector,
+fuse, supply, wiring and copper for the actual operating current, or apply a
+verified current limit. The J7 camera load is still unconfirmed.
 
 ## Do not populate
 
@@ -92,6 +198,10 @@ or duplicate the header/holder/module already counted above.
 
 | Qty per assembly | Associated reference | Item / proposed MPN | Selection and assembly status |
 |---:|---|---|---|
+| 1 | J1 cable | Phoenix Contact `1792517` — FKC 2,5/2-ST-5,08-LR, 2-pole plug | Selected mating cable plug for header `1809267`; wire range/rating and current load require final qualification. |
+| 3 | J3, J4, J5 cables | Phoenix Contact `1792533` — FKC 2,5/4-ST-5,08-LR, 4-pole plug | Selected mating cable plugs for headers `1809283`; lighting branch currents are not allocated yet. |
+| 2 | J2, J7 cables | Phoenix Contact `1817233` — FK-MCP 1,5/2-ST-3,5-LR, 2-pole plug | Selected mating cable plugs for headers `1817990`; J7 camera current must be confirmed against the connector and relay path. |
+| 1 | J6 cable | Phoenix Contact `1817246` — FK-MCP 1,5/3-ST-3,5-LR, 3-pole plug | Selected mating cable plug for header `1818009`. |
 | 1 | JP1 | Harwin **`M7566-46`** red removable shunt | Selected matching accessory; purchase separately from JP1 header. Distributor code not selected. |
 | 1 | F1 | OptiFuse ANT/APT main-supply fuse, exact suffix **TBD** | Select current/time-current behavior from load, inrush, wiring and copper. CNT-06 is only the holder. |
 | 1 | F2 | OptiFuse ANT/APT front-light fuse, exact suffix **TBD** | Branch load/inrush not yet specified. |
@@ -117,11 +227,12 @@ height, module underside clearance, Ethernet-right placement and fastening remai
 mechanical layout decisions. See [FOOTPRINTS.md](../FOOTPRINTS.md) and the
 [Olimex product specification](https://www.olimex.com/Products/IoT/ESP32/ESP32-POE-ISO/open-source-hardware).
 
-Phoenix terminals take stripped wire directly, so no mating cable plugs are
-required. The user specified bare stranded wire without ferrules. External
-PSU, button, lighting, camera supply, DMX cable/interface and enclosure wiring
-belong to the system assembly list; their exact products are not selected by
-this carrier BOM. The external DIN rail camera converter is outside this work.
+The user specified bare stranded wire without ferrules. Fit each wire to its
+matching removable Phoenix cable plug; the loose plugs are separate purchased
+items in the accessory table. External PSU, button, lighting, camera supply,
+DMX cable/interface and enclosure wiring belong to the system assembly list;
+their exact products are not selected by this carrier BOM. The external DIN
+rail camera converter is outside this work.
 
 ## JP1 checked header and shunt
 

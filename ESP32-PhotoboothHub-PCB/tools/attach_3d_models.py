@@ -1,58 +1,63 @@
-"""Attach project-local STEP files to placed custom footprints.
-
-Run with KiCad's bundled Python:
-    "C:/Program Files/KiCad/10.0/bin/python.exe" tools/attach_3d_models.py
-"""
-
+"""Refresh custom footprint models and fitted accessories with KiCad's bundled Python."""
 from pathlib import Path
-
 import pcbnew
 
-
 PROJECT = Path(__file__).resolve().parents[1]
-BOARD = PROJECT / "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08.kicad_pcb"
-
-MODELS = {
-    "Fuseholder_OptiFuse_CNT-06_MICRO2": [
-        ("${KIPRJMOD}/Photobooth.3dshapes/OptiFuse_CNT-06_MICRO2.step", (0.0, 0.0, 0.0)),
-    ],
-    "Olimex_ESP32-POE-ISO": [
-        ("${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x10_P2.54mm_Vertical.step", (0.0, 0.0, 0.0)),
-        ("${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x10_P2.54mm_Vertical.step", (25.4, 0.0, 0.0)),
-        ("${KIPRJMOD}/Photobooth.3dshapes/ESP32-PoE-ISO_Rev_L.step", (-1.29, -64.93, 8.5)),
-    ],
-    "PhoenixContact_SPT_1.5_2-V-3.5_1990850": [
-        ("${KIPRJMOD}/Photobooth.3dshapes/PhoenixContact_SPT_1.5_2-V-3.5_1990850.step", (0.0, 0.0, 0.0)),
-    ],
-    "PhoenixContact_SPT_1.5_3-V-3.5_1990863": [
-        ("${KIPRJMOD}/Photobooth.3dshapes/PhoenixContact_SPT_1.5_3-V-3.5_1990863.step", (0.0, 0.0, 0.0)),
-    ],
-    "PhoenixContact_SPT_1.5_4-V-3.5_1990876": [
-        ("${KIPRJMOD}/Photobooth.3dshapes/PhoenixContact_SPT_1.5_4-V-3.5_1990876.step", (0.0, 0.0, 0.0)),
-    ],
-    "Relay_SPDT_QLRELAY_BRD-SS-105L": [
-        ("${KIPRJMOD}/Photobooth.3dshapes/QLRELAY_BRD-SS-105L.step", (0.0, 0.0, 0.0)),
-    ],
-}
+BOARD = next(PROJECT.glob("*.kicad_pcb"))
+LIBRARY = PROJECT / "Photobooth.pretty"
+MODEL_PATH = "${KIPRJMOD}/Photobooth.3dshapes/"
+FUSES = {"F1": 25, "F2": 20, "F3": 3, "F4": 3}
 
 
-board = pcbnew.LoadBoard(str(BOARD))
-attached = []
-for footprint in board.GetFootprints():
-    item_name = str(footprint.GetFPID().GetLibItemName())
-    if item_name not in MODELS:
-        continue
-    if len(footprint.Models()) != 0:
-        raise RuntimeError(f"{footprint.GetReference()} already has a 3D model")
+def spec(model):
+    def xyz(vector):
+        return vector.x, vector.y, vector.z
+    return (model.m_Filename, xyz(model.m_Offset), xyz(model.m_Rotation),
+            xyz(model.m_Scale), model.m_Show)
 
-    for filename, offset in MODELS[item_name]:
-        model = pcbnew.FP_3DMODEL()
-        model.m_Filename = filename
-        model.m_Offset = pcbnew.VECTOR3D(*offset)
-        model.m_Scale = pcbnew.VECTOR3D(1.0, 1.0, 1.0)
-        model.m_Rotation = pcbnew.VECTOR3D(0.0, 0.0, 0.0)
-        footprint.Add3DModel(model)
-    attached.append(footprint.GetReference())
 
-pcbnew.SaveBoard(str(BOARD), board)
-print(f"Attached project models to {len(attached)} footprints: {', '.join(sorted(attached))}")
+def update():
+    board = pcbnew.LoadBoard(str(BOARD))
+    changed = []
+    for footprint in board.GetFootprints():
+        ref = footprint.GetReference()
+        fp_id = footprint.GetFPID()
+        old = [spec(m) for m in footprint.Models()]
+        if str(fp_id.GetLibNickname()) == "Photobooth":
+            source = pcbnew.FootprintLoad(str(LIBRARY), str(fp_id.GetLibItemName()))
+            if source is None:
+                raise RuntimeError(f"Missing library footprint for {ref}")
+            desired = [spec(m) for m in source.Models()]
+        elif (ref in FUSES and str(fp_id.GetLibItemName()) == "Fuseholder_Blade_Mini_Keystone_3568") or (
+                ref == "JP1" and str(fp_id.GetLibItemName()) == "PinHeader_1x02_P2.54mm_Vertical"):
+            if ref in FUSES:
+                accessory = f"Littelfuse_0297_MINI_{FUSES[ref]}A_Dimensional.step"
+                origin = (4.96, -1.695, 9.0)
+                stem = MODEL_PATH + "Littelfuse_0297_MINI_"
+            else:
+                accessory = "Harwin_M7566-46_Dimensional.step"
+                origin = (0, 0, 2.54)
+                stem = MODEL_PATH + "Harwin_M7566-46"
+            desired = [s for s in old if not s[0].startswith(stem)]
+            desired.append((MODEL_PATH + accessory, origin, (0, 0, 0), (1, 1, 1), True))
+        else:
+            continue
+        if desired == old:
+            continue
+        footprint.Models().clear()
+        for filename, offset, rotation, scale, show in desired:
+            model = pcbnew.FP_3DMODEL()
+            model.m_Filename = filename
+            model.m_Offset = pcbnew.VECTOR3D(*offset)
+            model.m_Rotation = pcbnew.VECTOR3D(*rotation)
+            model.m_Scale = pcbnew.VECTOR3D(*scale)
+            model.m_Show = show
+            footprint.Add3DModel(model)
+        changed.append(ref)
+    if changed:
+        pcbnew.SaveBoard(str(BOARD), board)
+    print("Updated model lists:", ", ".join(sorted(changed)) or "already current")
+
+
+if __name__ == "__main__":
+    update()

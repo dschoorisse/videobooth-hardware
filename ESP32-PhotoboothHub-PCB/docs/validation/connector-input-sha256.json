@@ -1,0 +1,26 @@
+{
+  "description": "SHA-256 of connector-change design inputs; native PCB final save 2026-09-26 18:48:59 local tool timestamp.",
+  "sha256": {
+    "1_P1.kicad_sch": "9d6a292f988a160e21fc82a979827b4b61e9db84552f474c7a0feaa7e9e1db3d",
+    "2_P2.kicad_sch": "6450f006ef7b48ca4acd419a361d39d8705155ae7d97762a1efc4e1927650f6f",
+    "DMXFixes.kicad_sym": "63df391420247495b0e17e216db065cb000b02f91955cb3e1d8b1a48f337c98c",
+    "fp-lib-table": "45ae3ac2c409d55a07d5dd15f088dfa905d5e5664d6bcaa9cf93e3a47f31dfe2",
+    "Photobooth.3dshapes/PhoenixContact_MCV_1.5_2-GF-3.5-LR_1817990_Envelope.step": "38ef9a923a8c04daa5d71509edff7cf8e3ac11758362109f4618d1d569bc4302",
+    "Photobooth.3dshapes/PhoenixContact_MCV_1.5_3-GF-3.5-LR_1818009_Envelope.step": "0e9ab3856c9220a5089dc0a716355d6f570c507b276746473d255f3a0efd7304",
+    "Photobooth.3dshapes/PhoenixContact_MSTBVA_2.5_2-G-5.08-LR_1809267_Envelope.step": "489b4aa81c92f23dd305507a7c55ceabfbc111da96207c94d3728521b7cfce87",
+    "Photobooth.3dshapes/PhoenixContact_MSTBVA_2.5_4-G-5.08-LR_1809283_Envelope.step": "5da44e56ec75d52e72e33e1d6a6863448b8175012af25d92868234b89811f3a3",
+    "Photobooth.pretty/PhoenixContact_MCV_1.5_2-GF-3.5-LR_1817990.kicad_mod": "d78ff89517e721569bc4cdbb7f908768e300f03c60ae04c3a1b4b1e610b9f31d",
+    "Photobooth.pretty/PhoenixContact_MCV_1.5_3-GF-3.5-LR_1818009.kicad_mod": "1e10f39c69c898cec379d83a6fb180dfc8c788f00d27b17d0ef64895541ceed8",
+    "Photobooth.pretty/PhoenixContact_MSTBVA_2.5_2-G-5.08-LR_1809267.kicad_mod": "3d08d2d125b141bb29c59e0840a6cb438806d05eb42cfe095291d7b10f69e5f2",
+    "Photobooth.pretty/PhoenixContact_MSTBVA_2.5_4-G-5.08-LR_1809283.kicad_mod": "d033f20e53eb9211b2c722b7daf4468a434ecd1415520be8ffc2b486d2a62f7d",
+    "PowerFixes.kicad_sym": "b00e16850ca879c9e9d38e29eb9748496b8a3ba332e265f8b4772d129a1fb888",
+    "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08.kicad_dru": "9c4657e484d8c63958f5dff2df69d85e838a12c6841d8aaa1a585e50ee2ad280",
+    "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08.kicad_pcb": "1836f02f7b815bf9a91cf7d12581466a997a2c0512474821696f5c66ebedf4fd",
+    "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08.kicad_pro": "00d24a4c904ee39f4a542003b9943d46bc040f5bb2106573f03027b9de967e9d",
+    "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08.kicad_sch": "c8a7869a0b2fffc18597eabb9b9f36a75633ae8462ce549765282295acdd79f8",
+    "ProPrj_New-easyedapro.kicad_sym": "b61742dddf9d25cecbcbedec87caec5ef3302f6dcec36bcd96d4ccf1717573d9",
+    "sym-lib-table": "7183f05576f3229a633df348c5c1e9fab6d778c4753b4b791190ff6a5eef2248",
+    "tools/generate_phoenix_header_envelopes.FCMacro": "0c0f20b12a60b527ef2213bae0af9b857c5ca1e25261bfef43f10d502acbe06d",
+    "tools/generate_phoenix_vertical_headers.py": "e2f5e40a0d10e4e9b5a90c01cc0da20d45cbfecc953b4d80b1602a483b53e94f"
+  }
+}
