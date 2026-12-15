@@ -25,6 +25,19 @@ def screw(x, y, seat, length, diameter, head, height):
     return cap.fuse(shank).cut(a.fuse(b))
 
 
+def is_article(obj,code):
+    # FreeCAD renumbers purely numeric suffixes for duplicate STEP products.
+    # Check dimensions as well as product family before assigning labels.
+    if not hasattr(obj,'Shape') or not obj.Label.startswith('Weidmueller_'):
+        return False
+    if code not in ('1930600000','1501860000','1502060000'):
+        return code in obj.Label
+    width, length = {'1501860000':(12.16,31.8), '1502060000':(22.32,31.8),
+                      '1930600000':(15.24,31.8)}[code]
+    b=obj.Shape.optimalBoundingBox(False)
+    return abs(b.XLength-width) < .02 and abs(b.ZLength-length) < .02
+
+
 def assemble(step):
     doc = App.openDocument(str(DEST/'Photobooth-DIN.FCStd'))
     existing = {o.Name for o in doc.Objects}
@@ -34,11 +47,15 @@ def assemble(step):
         raise ValueError('The board STEP contains no geometry')
     # STEP import order varies. J3, J4 and J5 run left to right on the board.
     led_outputs = ('J3 FRONT', 'J4 PRINTER', 'J5 DOWN')
-    for number, refs, role in [('2445180000', ('J8 FRONT AUX',), 'printdeel'),
-                               ('1501860000', ('J8 FRONT AUX',), 'stekker'),
+    for number, refs, role in [('2445180000', ('J2 FRONT AUX', 'J8 BUTTON', 'J7 CAMERA'), 'printdeel'),
+                               ('1501860000', ('J2 FRONT AUX', 'J8 BUTTON', 'J7 CAMERA'), 'stekker'),
+                               ('2496200000', ('J6 DMX',), 'printdeel'),
+                               ('1501960000', ('J6 DMX',), 'stekker'),
+                               ('1930600000', ('J1 IN',), 'printdeel'),
+                               ('1929930000', ('J1 IN',), 'stekker'),
                                ('2496210000', led_outputs, 'printdeel'),
                                ('1502060000', led_outputs, 'stekker')]:
-        found = [o for o in doc.Objects if number in o.Label and hasattr(o, 'Shape')]
+        found = [o for o in doc.Objects if is_article(o,number)]
         if len(found) != len(refs):
             raise ValueError(f'Expected {len(refs)} parts for {number}, found {len(found)}')
         for ref, obj in zip(refs, sorted(found, key=lambda o: o.Shape.BoundBox.XMin)):
@@ -67,7 +84,7 @@ def assemble(step):
     group('Inserts', 'M3-inserts', [cylinder(x, y, 4, TOP-2.6-5, TOP-2.6).cut(
           cylinder(x, y, 3.05, TOP-2.6-5.1, TOP-2.5)) for x, y in FRAME_SCREWS + LID_SCREWS])
     doc.recompute()
-    filename = 'Photobooth-DIN-met-PCB-rev1-4.FCStd'
+    filename = 'Photobooth-DIN-met-PCB-rev1-5.FCStd'
     with TemporaryDirectory(dir=DEST) as temp:
         staged = Path(temp)/filename
         try:

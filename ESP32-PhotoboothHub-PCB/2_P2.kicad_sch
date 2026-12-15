@@ -4,71 +4,71 @@
 	(generator_version "10.0")
 	(uuid "99db7fb3-5129-470a-ab1b-da28bf1a881f")
 	(paper "User" 330.2 235)
-	(title_block (title "Photobooth Hub - Isolated DMX and camera reset") (date "2026-12-12") (rev "1.4"))
+	(title_block (title "Photobooth Hub - Isolated DMX and camera reset") (date "2026-12-15") (rev "1.5"))
 	(lib_symbols
-		(symbol "PhotoboothPower:Phoenix_1818009"
+		(symbol "PhotoboothPower:Weidmueller_SL_HC_2496200000"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J" (at 0 0 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
-			(property "Value" "MCV 1,5/3-GF-3,5-LR"
+			(property "Value" "SL 5.08HC/03/180B 4.5SN OR BX"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects (font (size 1.27 1.27)))
 			)
-			(property "Footprint" "Photobooth:PhoenixContact_MCV_1.5_3-GF-3.5-LR_1818009"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects (font (size 1.27 1.27)))
-			)
-			(property "Datasheet" "https://www.phoenixcontact.com/en-pc/products/pcb-header-mcv-15-3-gf-35-lr-1818009"
+			(property "Footprint" "Photobooth:Weidmueller_SL_5.08HC_03_180B_4.5SN_2496200000"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects (font (size 1.27 1.27)))
 			)
-			(property "Description" "3-pole vertical PCB male header, 3.5 mm pitch; matching removable plug mates from above; wires enter from above; release latch before unplugging upward"
+			(property "Datasheet" "https://eshop.weidmueller.com/en/sl-5-08hc03180b-4-5sn-or-bx/p/2496200000"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects (font (size 1.27 1.27)))
 			)
-			(property "Manufacturer Part" "1818009"
+			(property "Description" "5.08 mm, 3 poles, removable screw plug. Isolated DMX."
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects (font (size 1.27 1.27)))
 			)
-			(property "Manufacturer" "Phoenix Contact"
+			(property "Manufacturer Part" "2496200000"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects (font (size 1.27 1.27)))
 			)
-			(property "Supplier Part" "1818009"
+			(property "Manufacturer" "Weidmüller"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects (font (size 1.27 1.27)))
 			)
-			(property "Supplier" "Phoenix Contact"
+			(property "Supplier Part" "2496200000"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects (font (size 1.27 1.27)))
 			)
-			(symbol "Phoenix_1818009_1_0"
+			(property "Supplier" "Weidmüller"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(symbol "Weidmueller_SL_HC_2496200000_1_0"
 				(rectangle (start -2.54 5.08) (end 2.54 -5.08) (stroke (width 0.254) (type solid)) (fill (type none)))
 				(circle (center -1.27 3.81) (radius 0.381) (stroke (width 0.254) (type solid)) (fill (type none)))
 				(pin passive line
@@ -92,69 +92,69 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PhotoboothPower:Phoenix_1817990_contact"
+		(symbol "PhotoboothPower:Weidmueller_SL_HC_2445180000_contact"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J" (at 0 0 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
-			(property "Value" "MCV 1,5/2-GF-3,5-LR"
+			(property "Value" "SL 5.08HC/02/180B 4.5SN OR BX"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects (font (size 1.27 1.27)))
 			)
-			(property "Footprint" "Photobooth:PhoenixContact_MCV_1.5_2-GF-3.5-LR_1817990"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects (font (size 1.27 1.27)))
-			)
-			(property "Datasheet" "https://www.phoenixcontact.com/en-ca/products/pcb-header-mcv-15-2-gf-35-lr-1817990"
+			(property "Footprint" "Photobooth:Weidmueller_SL_5.08HC_02_180B_4.5SN_2445180000"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects (font (size 1.27 1.27)))
 			)
-			(property "Description" "2-pole vertical PCB male header, 3.5 mm pitch; matching removable plug mates from above; wires enter from above; release latch before unplugging upward"
+			(property "Datasheet" "https://eshop.weidmueller.com/en/sl-5-08hc02180b-4-5sn-or-bx/p/2445180000"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects (font (size 1.27 1.27)))
 			)
-			(property "Manufacturer Part" "1817990"
+			(property "Description" "5.08 mm, 2 poles, removable screw plug. Camera NC/COM."
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects (font (size 1.27 1.27)))
 			)
-			(property "Manufacturer" "Phoenix Contact"
+			(property "Manufacturer Part" "2445180000"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects (font (size 1.27 1.27)))
 			)
-			(property "Supplier Part" "1817990"
+			(property "Manufacturer" "Weidmüller"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects (font (size 1.27 1.27)))
 			)
-			(property "Supplier" "Phoenix Contact"
+			(property "Supplier Part" "2445180000"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects (font (size 1.27 1.27)))
 			)
-			(symbol "Phoenix_1817990_contact_1_0"
+			(property "Supplier" "Weidmüller"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27)))
+			)
+			(symbol "Weidmueller_SL_HC_2445180000_contact_1_0"
 				(rectangle (start 0 5.08) (end 7.62 -5.08) (stroke (width 0.254) (type solid)) (fill (type none)))
 				(pin passive line
 					(at -5.08 2.54 0)
@@ -387,6 +387,117 @@
 				)
 			)
 			(symbol "R_0603_1_0"
+				(rectangle
+					(start -2.54 1.27)
+					(end 2.54 -1.27)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DMXFixes:R_2512_HV"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "High-voltage 2512 chip resistor; part specified by instance"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_2512_HV_1_0"
 				(rectangle
 					(start -2.54 1.27)
 					(end 2.54 -1.27)
@@ -5034,6 +5145,816 @@
 		)
 		(uuid "93550fa2-f9f2-4114-bf23-37d48466bc03")
 	)
+	(symbol
+		(lib_id "DMXFixes:R_2512_HV")
+		(at 58.42 203.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "47c86607-f9d3-47d7-a0e8-73d279950f0b")
+		(property "Reference" "R39"
+			(at 58.42 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100M 3kV"
+			(at 58.42 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
+			(at 58.42 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100M 1% 2512 3 kV thick-film resistor, optional static bleeder DMX-GND to GND"
+			(at 58.42 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 58.42 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Vishay"
+			(at 58.42 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "CRHV2512AF100MFKE5"
+			(at 58.42 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 58.42 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part" "C2073729"
+			(at 58.42 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Note" "Not fitted by default (DNP). Optional part across the DMX isolation gap; fit only when ESD or EMC tests call for it."
+			(at 58.42 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cb1aa33e-8ed7-4b53-a30e-1f0cf3358b34")
+		)
+		(pin "2"
+			(uuid "858ddf39-c887-43c1-8c44-eb536b4440ed")
+		)
+		(instances
+			(project "PhotoboothHub-1.5"
+				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
+					(reference "R39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMXFixes:C")
+		(at 58.42 213.36 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "cc2ba887-3d78-4a1f-9144-263234108183")
+		(property "Reference" "C22"
+			(at 58.42 209.55 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7nF / 2kV"
+			(at 58.42 217.17 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_2220_5750Metric"
+			(at 58.42 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4.7 nF 2 kV X7R 2220, optional RF and ESD bypass DMX-GND to GND"
+			(at 58.42 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "10%"
+			(at 58.42 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "PSA (Prosperity Dielectrics)"
+			(at 58.42 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "FV55X472K202EFG"
+			(at 58.42 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 58.42 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part" "C692324"
+			(at 58.42 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Note" "Not fitted by default (DNP). Optional part across the DMX isolation gap; fit only when ESD or EMC tests call for it."
+			(at 58.42 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e0dcb168-ac0d-49e7-ab88-4845e7259855")
+		)
+		(pin "2"
+			(uuid "f3e5bb00-b45c-4d8b-b6b6-96af451be1de")
+		)
+		(instances
+			(project "PhotoboothHub-1.5"
+				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
+					(reference "C22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMXFixes:R_0603")
+		(at 116.84 203.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1e45f74f-e032-42c0-97fb-73e3ed647942")
+		(property "Reference" "R40"
+			(at 116.84 200.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "560R 1%"
+			(at 116.84 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 116.84 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "560R 1% 0603 fail-safe bias, D+ to DMX-VCC"
+			(at 116.84 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 116.84 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 116.84 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "0603WAF5600T5E"
+			(at 116.84 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 116.84 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part" "C23204"
+			(at 116.84 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a07411db-599d-4b8d-b8ee-e860e8945181")
+		)
+		(pin "2"
+			(uuid "27c62b37-60b7-4835-89d3-ec00af93393c")
+		)
+		(instances
+			(project "PhotoboothHub-1.5"
+				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
+					(reference "R40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DMXFixes:R_0603")
+		(at 116.84 213.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8776c0df-d6e7-4033-9048-c897b8929b40")
+		(property "Reference" "R41"
+			(at 116.84 210.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "560R 1%"
+			(at 116.84 215.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 116.84 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "560R 1% 0603 fail-safe bias, D- to DMX-GND"
+			(at 116.84 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "1%"
+			(at 116.84 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 116.84 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "0603WAF5600T5E"
+			(at 116.84 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 116.84 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part" "C23204"
+			(at 116.84 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f75a192e-e7ba-44cc-9c5f-ed0da2b19100")
+		)
+		(pin "2"
+			(uuid "0559e251-b4f4-4629-af61-6a65ce4ec421")
+		)
+		(instances
+			(project "PhotoboothHub-1.5"
+				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
+					(reference "R41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 43.18 203.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "afd3474b-fc8d-4389-a6c0-b0892f322736")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 43.18 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 43.18 203.2) (xy 48.26 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c61362c3-a5d2-4b45-948d-8d3f75bdadb2")
+	)
+	(wire
+		(pts
+			(xy 48.26 203.2) (xy 53.34 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d17a1f5-fbf1-420c-af2e-1a74627c008d")
+	)
+	(wire
+		(pts
+			(xy 48.26 203.2) (xy 48.26 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24880175-4de0-46f9-be01-4cd01653ffd6")
+	)
+	(wire
+		(pts
+			(xy 48.26 213.36) (xy 54.61 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "febae22e-7297-4bac-9467-4f6ae00bc68a")
+	)
+	(junction
+		(at 48.26 203.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fbc89f9d-e305-4423-95c9-bcd46d528c9d")
+	)
+	(wire
+		(pts
+			(xy 63.5 203.2) (xy 68.58 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "321d1051-6010-43b1-9fbc-833d2584b3e2")
+	)
+	(wire
+		(pts
+			(xy 68.58 203.2) (xy 73.66 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e78b3b75-5856-4f8e-9d1f-fb35d1933543")
+	)
+	(wire
+		(pts
+			(xy 68.58 203.2) (xy 68.58 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78890e30-6636-421a-ae0d-2b40d1c1198c")
+	)
+	(wire
+		(pts
+			(xy 62.23 213.36) (xy 68.58 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80cf286f-9c94-4938-9a05-64ac804c1722")
+	)
+	(junction
+		(at 68.58 203.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "869da39f-1c91-4e75-91ab-a8b98a994dfc")
+	)
+	(global_label "DMX-GND"
+		(shape passive)
+		(at 73.66 203.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "84a6d859-92d5-4933-9526-c0a18ebce793")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "DMX-VCC"
+		(shape passive)
+		(at 106.68 203.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d223157c-2c3b-45fc-a47a-de9e1b53b399")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 106.68 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 106.68 203.2) (xy 111.76 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c553b8e6-20cc-48cb-bd27-dbf6f71ec165")
+	)
+	(wire
+		(pts
+			(xy 121.92 203.2) (xy 127 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d0d4358-996e-4eeb-8d35-6c7b6165d829")
+	)
+	(label "DMX-A"
+		(at 127 203.2 0)
+		(effects
+			(font
+				(size 1.5748 1.5748)
+			)
+			(justify left bottom)
+		)
+		(uuid "833144a4-e40c-48a8-9fc2-e96898a12f4a")
+	)
+	(label "DMX-B"
+		(at 106.68 213.36 180)
+		(effects
+			(font
+				(size 1.5748 1.5748)
+			)
+			(justify right bottom)
+		)
+		(uuid "dafd91b1-09ae-4823-8413-23c9cfcfede0")
+	)
+	(wire
+		(pts
+			(xy 106.68 213.36) (xy 111.76 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "834d2050-4695-410b-92a1-d0bcadee92ea")
+	)
+	(wire
+		(pts
+			(xy 121.92 213.36) (xy 127 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2567aead-7f10-4539-9fb6-b055489e13de")
+	)
+	(global_label "DMX-GND"
+		(shape passive)
+		(at 127 213.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "db0bb5da-04a7-40d5-8b7e-41efcbfce65c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 127 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(text "Optional DMX-GND reference across the isolation gap.\nR39/C22 are NOT FITTED by default (DNP); fit only when\nESD/EMC tests call for it. Parts >= 2 kV, pad gap >= 3 mm."
+		(exclude_from_sim no)
+		(at 33.02 190.5 0)
+		(effects (font (size 1.27 1.27)) (justify left top))
+		(uuid "8537b637-ad05-4bc9-854c-69c4a73dde01")
+	)
+	(text "Fail-safe bias: idle = mark (D+ > D-) while the\ndriver is disabled (DE low). 560R + 560R gives about\n0.48 V across one 120R terminator."
+		(exclude_from_sim no)
+		(at 143.51 199.39 0)
+		(effects (font (size 1.27 1.27)) (justify left top))
+		(uuid "3e9aabbe-8ba9-4e49-bf89-c5e5819eafa9")
+	)
 	(text "DMX Output"
 		(exclude_from_sim no)
 		(at 231.14 76.2 0)
@@ -6577,6 +7498,28 @@
 				)
 			)
 		)
+		(property "Supplier" "LCSC"
+			(at 140.97 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part" "C7829"
+			(at 140.97 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f72fb9a5-b0b3-47f2-bde9-240469a8479d")
 		)
@@ -6593,7 +7536,7 @@
 			(uuid "3cf10415-2f8e-483f-b1ce-f00318c80b74")
 		)
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
 					(reference "U11")
 					(unit 1)
@@ -6727,7 +7670,7 @@
 			(uuid "5d8c18d5-17cd-41b4-a5bb-093f38f9fe20")
 		)
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
 					(reference "R26")
 					(unit 1)
@@ -6793,14 +7736,14 @@
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier Part" ""
+		(property "Supplier Part" "C114617"
 			(at 49.53 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier" "Yageo"
+		(property "Supplier" "LCSC"
 			(at 49.53 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6817,7 +7760,7 @@
 		(pin "2" (uuid "b6e0e00d-61ce-4117-9091-f029ade50b49"))
 		(pin "1" (uuid "62848c8b-a557-4a89-9762-66983f040d70"))
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
 					(reference "R14")
 					(unit 1)
@@ -6941,6 +7884,28 @@
 				(hide yes)
 			)
 		)
+		(property "Supplier" "LCSC"
+			(at 68.58 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part" "C82460"
+			(at 68.58 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "7ebc9f2f-c4e4-4331-9757-16e759e9bdc2")
 		)
@@ -6951,7 +7916,7 @@
 			(uuid "3e8e082b-8676-4c2c-ba95-127d7c6efdfd")
 		)
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
 					(reference "Q1")
 					(unit 1)
@@ -7105,7 +8070,7 @@
 			(uuid "addbc274-dd48-4d51-8ced-a980734a96cb")
 		)
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
 					(reference "U7")
 					(unit 1)
@@ -7241,7 +8206,7 @@
 			(uuid "098bbd6f-d145-42ea-9641-b7876dc7bb12")
 		)
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
 					(reference "D2")
 					(unit 1)
@@ -7378,7 +8343,7 @@
 			(uuid "116b21d2-7df9-45ea-baab-0b8f6f5dc053")
 		)
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
 					(reference "R6")
 					(unit 1)
@@ -7515,7 +8480,7 @@
 			(uuid "bc875d93-7e86-473b-8e4b-a0ad9a0033e6")
 		)
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
 					(reference "R13")
 					(unit 1)
@@ -7644,7 +8609,7 @@
 			(uuid "d2d2b676-8781-47f8-9bfb-1dd863081757")
 		)
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
 					(reference "U3")
 					(unit 1)
@@ -7789,7 +8754,7 @@
 			(uuid "5ed04c48-0e18-42a6-83d3-e836ec6bc275")
 		)
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
 					(reference "C18")
 					(unit 1)
@@ -7924,7 +8889,7 @@
 			(uuid "bb00a96d-d9db-4c4a-8c8e-c716f456beb6")
 		)
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
 					(reference "C11")
 					(unit 1)
@@ -8060,7 +9025,7 @@
 			(uuid "403b7506-a9dc-46aa-9536-6bfd8bcaf1e4")
 		)
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
 					(reference "R15")
 					(unit 1)
@@ -8069,7 +9034,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PhotoboothPower:Phoenix_1818009")
+		(lib_id "PhotoboothPower:Weidmueller_SL_HC_2496200000")
 		(at 299.72 120.65 0)
 		(mirror x)
 		(unit 1)
@@ -8092,49 +9057,49 @@
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Photobooth:PhoenixContact_MCV_1.5_3-GF-3.5-LR_1818009"
+		(property "Footprint" "Photobooth:Weidmueller_SL_5.08HC_03_180B_4.5SN_2496200000"
 			(at 299.72 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Datasheet" "https://www.phoenixcontact.com/en-pc/products/pcb-header-mcv-15-3-gf-35-lr-1818009"
+		(property "Datasheet" "https://eshop.weidmueller.com/en/sl-5-08hc03180b-4-5sn-or-bx/p/2496200000"
 			(at 299.72 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Description" "3-pole vertical PCB male header, 3.5 mm pitch; matching removable plug mates from above; wires enter from above; release latch before unplugging upward"
+		(property "Description" "5.08 mm, 3 poles, removable screw plug. Isolated DMX."
 			(at 299.72 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.5748 1.5748)) (justify left top))
 		)
-		(property "Manufacturer Part" "1818009"
+		(property "Manufacturer Part" "2496200000"
 			(at 299.72 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Manufacturer" "Phoenix Contact"
+		(property "Manufacturer" "Weidmüller"
 			(at 299.72 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier Part" "1818009"
+		(property "Supplier Part" "2496200000"
 			(at 299.72 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier" "Phoenix Contact"
+		(property "Supplier" "Weidmüller"
 			(at 299.72 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -8148,28 +9113,28 @@
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Model" "MCV 1,5/3-GF-3,5-LR"
+		(property "Model" "SL 5.08HC/03/180B 4.5SN OR BX"
 			(at 299.72 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Mating Plug Part" "1817246"
+		(property "Mating Plug Part" "1501960000"
 			(at 299.72 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Mating Plug Model" "FK-MCP 1,5/3-ST-3,5-LR"
+		(property "Mating Plug Model" "BLT 5.08HC/03/180B SN OR BX"
 			(at 299.72 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Mating Plug Datasheet" "https://www.phoenixcontact.com/en-us/products/pcb-plug-fk-mcp-15-3-st-35-lr-1817246"
+		(property "Mating Plug Datasheet" "https://eshop.weidmueller.com/en/blt-5-08hc03180b-sn-or-bx/p/1501960000"
 			(at 299.72 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -8194,7 +9159,7 @@
 		(pin "2" (uuid "aa7ea805-b7db-46b7-af1b-636565def700"))
 		(pin "3" (uuid "df5c3ddf-a781-45df-8710-5253b7d7dbfa"))
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b" (reference "J6") (unit 1))
 			)
 		)
@@ -8336,7 +9301,7 @@
 			(uuid "3872d86c-a9c8-41bc-8108-22c665caf954")
 		)
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
 					(reference "C17")
 					(unit 1)
@@ -8471,7 +9436,7 @@
 			(uuid "31b678a4-1d0d-4499-b088-3879fb4ceace")
 		)
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
 					(reference "C10")
 					(unit 1)
@@ -8480,7 +9445,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PhotoboothPower:Phoenix_1817990_contact")
+		(lib_id "PhotoboothPower:Weidmueller_SL_HC_2445180000_contact")
 		(at 139.7 62.23 0)
 		(unit 1)
 		(body_style 0)
@@ -8502,49 +9467,49 @@
 			(do_not_autoplace no)
 			(effects (font (size 1.5748 1.5748)) (justify left bottom))
 		)
-		(property "Footprint" "Photobooth:PhoenixContact_MCV_1.5_2-GF-3.5-LR_1817990"
+		(property "Footprint" "Photobooth:Weidmueller_SL_5.08HC_02_180B_4.5SN_2445180000"
 			(at 139.7 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Datasheet" "https://www.phoenixcontact.com/en-ca/products/pcb-header-mcv-15-2-gf-35-lr-1817990"
+		(property "Datasheet" "https://eshop.weidmueller.com/en/sl-5-08hc02180b-4-5sn-or-bx/p/2445180000"
 			(at 139.7 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Description" "2-pole vertical PCB male header, 3.5 mm pitch; matching removable plug mates from above; wires enter from above; release latch before unplugging upward"
+		(property "Description" "5.08 mm, 2 poles, removable screw plug. Camera NC/COM."
 			(at 139.7 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Manufacturer Part" "1817990"
+		(property "Manufacturer Part" "2445180000"
 			(at 139.7 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Manufacturer" "Phoenix Contact"
+		(property "Manufacturer" "Weidmüller"
 			(at 139.7 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier Part" "1817990"
+		(property "Supplier Part" "2445180000"
 			(at 139.7 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier" "Phoenix Contact"
+		(property "Supplier" "Weidmüller"
 			(at 139.7 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -8558,28 +9523,28 @@
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Model" "MCV 1,5/2-GF-3,5-LR"
+		(property "Model" "SL 5.08HC/02/180B 4.5SN OR BX"
 			(at 139.7 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Mating Plug Part" "1817233"
+		(property "Mating Plug Part" "1501860000"
 			(at 139.7 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Mating Plug Model" "FK-MCP 1,5/2-ST-3,5-LR"
+		(property "Mating Plug Model" "BLT 5.08HC/02/180B SN OR BX"
 			(at 139.7 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Mating Plug Datasheet" "https://www.phoenixcontact.com/en-au/products/pcb-plug-fk-mcp-15-2-st-35-lr-1817233"
+		(property "Mating Plug Datasheet" "https://eshop.weidmueller.com/en/blt-5-08hc02180b-sn-or-bx/p/1501860000"
 			(at 139.7 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -8603,7 +9568,7 @@
 		(pin "2" (uuid "6ce8cc1e-9407-4bde-9061-4cd3bb429d43"))
 		(pin "1" (uuid "a8a10ad9-aa3e-4e9d-b2ab-e1b01e2bda62"))
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b" (reference "J7") (unit 1))
 			)
 		)
@@ -8694,6 +9659,28 @@
 				)
 			)
 		)
+		(property "Supplier" "LCSC"
+			(at 233.68 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part" "C191014"
+			(at 233.68 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5c812e3e-1422-4350-bdce-ac52859c2005")
 		)
@@ -8719,7 +9706,7 @@
 			(uuid "98189eb2-9494-4e7c-997c-05ebfe7b4b3b")
 		)
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
 					(reference "U4")
 					(unit 1)
@@ -8889,7 +9876,7 @@
 			(uuid "4c7d004e-88f9-492c-80f5-6fc5d2656b73")
 		)
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
 					(reference "D3")
 					(unit 1)
@@ -9029,7 +10016,7 @@
 			(uuid "4d7ce9b1-91f2-4988-9cfd-707fe51c043e")
 		)
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
 					(reference "R28")
 					(unit 1)
@@ -9170,7 +10157,7 @@
 			(uuid "25b1aa7e-801a-4139-a295-fc560d42e74b")
 		)
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
 					(reference "C12")
 					(unit 1)
@@ -9305,7 +10292,7 @@
 			(uuid "87d7f23f-3a99-46f2-9cde-3cf3ef98800a")
 		)
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
 					(reference "C13")
 					(unit 1)
@@ -9382,7 +10369,7 @@
 			(uuid "98c00459-327d-41da-a29e-fbe9470b906a")
 		)
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
 					(reference "#PWR0021")
 					(unit 1)
@@ -9528,7 +10515,7 @@
 			(uuid "ca93e6ef-f4f0-4d06-af0c-3ecf5ed819e0")
 		)
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
 					(reference "K3")
 					(unit 1)
@@ -9655,10 +10642,32 @@
 			)
 		)
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
 					(reference "U14")
 					(unit 1)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 185.42 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part" "C125121"
+			(at 185.42 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -9783,7 +10792,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" ""
+		(property "Supplier Part" "C22962"
 			(at 153.67 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -9801,7 +10810,7 @@
 			(uuid "e8ad013c-ac9e-4168-8074-08aa82f28ae6")
 		)
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
 					(reference "R29")
 					(unit 1)
@@ -9917,7 +10926,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" ""
+		(property "Supplier Part" "C25804"
 			(at 151.13 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -9935,7 +10944,7 @@
 			(uuid "72469009-a07e-442c-a466-94ccc3d8c4bd")
 		)
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
 					(reference "R30")
 					(unit 1)
@@ -10051,7 +11060,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" ""
+		(property "Supplier Part" "C25804"
 			(at 218.44 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -10069,7 +11078,7 @@
 			(uuid "803aa82a-02b9-426e-9447-efdb8d01d818")
 		)
 		(instances
-			(project "ProPrj_New Project_2025-09-22_16-04-54_2026-09-08"
+			(project "PhotoboothHub-1.5"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/32384adc-3785-4c3c-b068-de881dc2670b"
 					(reference "R31")
 					(unit 1)

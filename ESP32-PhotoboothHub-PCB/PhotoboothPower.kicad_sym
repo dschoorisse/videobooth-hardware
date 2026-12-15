@@ -166,161 +166,69 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "Phoenix_1809283"
+	(symbol "Weidmueller_SL_HC_2445180000_button"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J" (at 0 0 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
-		(property "Value" "MSTBVA 2,5/4-G-5,08-LR"
+		(property "Value" "SL 5.08HC/02/180B 4.5SN OR BX"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Photobooth:PhoenixContact_MSTBVA_2.5_4-G-5.08-LR_1809283"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Datasheet" "https://www.phoenixcontact.com/en-us/products/pcb-header-mstbva-25-4-g-508-lr-1809283"
+		(property "Footprint" "Photobooth:Weidmueller_SL_5.08HC_02_180B_4.5SN_2445180000"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Description" "4-pole vertical PCB male header, 5.08 mm pitch; matching removable plug mates from above; wires enter from above; release latch before unplugging upward"
+		(property "Datasheet" "https://eshop.weidmueller.com/en/sl-5-08hc02180b-4-5sn-or-bx/p/2445180000"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Manufacturer Part" "1809283"
+		(property "Description" "5.08 mm, 2 poles, removable screw plug. Dry contact only."
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Manufacturer" "Phoenix Contact"
+		(property "Manufacturer Part" "2445180000"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier Part" "1809283"
+		(property "Manufacturer" "Weidmüller"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier" "Phoenix Contact"
+		(property "Supplier Part" "2445180000"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(symbol "Phoenix_1809283_1_0"
-			(rectangle (start -2.54 6.35) (end 2.54 -6.35) (stroke (width 0.254) (type solid)) (fill (type none)))
-			(circle (center -1.27 5.08) (radius 0.381) (stroke (width 0.254) (type solid)) (fill (type none)))
-			(pin passive line
-				(at -5.08 3.81 0)
-				(length 2.54)
-				(name "1" (effects (font (size 1.27 1.27))))
-				(number "1" (effects (font (size 1.27 1.27))))
-			)
-			(pin passive line
-				(at -5.08 1.27 0)
-				(length 2.54)
-				(name "2" (effects (font (size 1.27 1.27))))
-				(number "2" (effects (font (size 1.27 1.27))))
-			)
-			(pin passive line
-				(at -5.08 -1.27 0)
-				(length 2.54)
-				(name "3" (effects (font (size 1.27 1.27))))
-				(number "3" (effects (font (size 1.27 1.27))))
-			)
-			(pin passive line
-				(at -5.08 -3.81 0)
-				(length 2.54)
-				(name "4" (effects (font (size 1.27 1.27))))
-				(number "4" (effects (font (size 1.27 1.27))))
-			)
-		)
-		(embedded_fonts no)
-	)
-	(symbol "Phoenix_1817990"
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "J" (at 0 0 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
-		(property "Value" "MCV 1,5/2-GF-3,5-LR"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Footprint" "Photobooth:PhoenixContact_MCV_1.5_2-GF-3.5-LR_1817990"
+		(property "Supplier" "Weidmüller"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Datasheet" "https://www.phoenixcontact.com/en-ca/products/pcb-header-mcv-15-2-gf-35-lr-1817990"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Description" "2-pole vertical PCB male header, 3.5 mm pitch; matching removable plug mates from above; wires enter from above; release latch before unplugging upward"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Manufacturer Part" "1817990"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Manufacturer" "Phoenix Contact"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Supplier Part" "1817990"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Supplier" "Phoenix Contact"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(symbol "Phoenix_1817990_1_0"
+		(symbol "Weidmueller_SL_HC_2445180000_button_1_0"
 			(rectangle (start -2.54 3.81) (end 2.54 -3.81) (stroke (width 0.254) (type solid)) (fill (type none)))
 			(circle (center -1.27 2.54) (radius 0.381) (stroke (width 0.254) (type solid)) (fill (type none)))
 			(pin passive line
@@ -338,69 +246,69 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "Phoenix_1720576"
+	(symbol "Weidmueller_SV_HP_1930600000"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J" (at 0 0 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
-		(property "Value" "PCV 5/2-G-7,62"
+		(property "Value" "SV 7.62HP/02/180G 3.5SN BK BX"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Photobooth:PhoenixContact_PCV_5_2-G-7.62_1720576"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Datasheet" "https://www.phoenixcontact.com/us/products/1720576/pdf"
+		(property "Footprint" "Photobooth:Weidmueller_SV_7.62HP_02_180G_1930600000"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Description" "32 A vertical PCB header; three solder tails per pole"
+		(property "Datasheet" "https://eshop.weidmueller.com/en/sv-7-62hp02180g-3-5sn-bk-bx/p/1930600000"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Manufacturer Part" "1720576"
+		(property "Description" "7.62 mm, 2 solder pins per pole, 1 locating pin. BVZ removable screw plug."
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Manufacturer" "Phoenix Contact"
+		(property "Manufacturer Part" "1930600000"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier Part" "1720576"
+		(property "Manufacturer" "Weidmüller"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier" "Phoenix Contact"
+		(property "Supplier Part" "1930600000"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(symbol "Phoenix_1720576_1_0"
+		(property "Supplier" "Weidmüller"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(symbol "Weidmueller_SV_HP_1930600000_1_0"
 			(rectangle (start -2.54 3.81) (end 2.54 -3.81) (stroke (width 0.254) (type solid)) (fill (type none)))
 			(circle (center -1.27 2.54) (radius 0.381) (stroke (width 0.254) (type solid)) (fill (type none)))
 			(pin passive line
@@ -578,69 +486,69 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "Phoenix_1818009"
+	(symbol "Weidmueller_SL_HC_2496200000"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J" (at 0 0 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
-		(property "Value" "MCV 1,5/3-GF-3,5-LR"
+		(property "Value" "SL 5.08HC/03/180B 4.5SN OR BX"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Photobooth:PhoenixContact_MCV_1.5_3-GF-3.5-LR_1818009"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Datasheet" "https://www.phoenixcontact.com/en-pc/products/pcb-header-mcv-15-3-gf-35-lr-1818009"
+		(property "Footprint" "Photobooth:Weidmueller_SL_5.08HC_03_180B_4.5SN_2496200000"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Description" "3-pole vertical PCB male header, 3.5 mm pitch; matching removable plug mates from above; wires enter from above; release latch before unplugging upward"
+		(property "Datasheet" "https://eshop.weidmueller.com/en/sl-5-08hc03180b-4-5sn-or-bx/p/2496200000"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Manufacturer Part" "1818009"
+		(property "Description" "5.08 mm, 3 poles, removable screw plug. Isolated DMX."
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Manufacturer" "Phoenix Contact"
+		(property "Manufacturer Part" "2496200000"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier Part" "1818009"
+		(property "Manufacturer" "Weidmüller"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier" "Phoenix Contact"
+		(property "Supplier Part" "2496200000"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(symbol "Phoenix_1818009_1_0"
+		(property "Supplier" "Weidmüller"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(symbol "Weidmueller_SL_HC_2496200000_1_0"
 			(rectangle (start -2.54 5.08) (end 2.54 -5.08) (stroke (width 0.254) (type solid)) (fill (type none)))
 			(circle (center -1.27 3.81) (radius 0.381) (stroke (width 0.254) (type solid)) (fill (type none)))
 			(pin passive line
@@ -664,69 +572,69 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "Phoenix_1817990_contact"
+	(symbol "Weidmueller_SL_HC_2445180000_contact"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "J" (at 0 0 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
-		(property "Value" "MCV 1,5/2-GF-3,5-LR"
+		(property "Value" "SL 5.08HC/02/180B 4.5SN OR BX"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Footprint" "Photobooth:PhoenixContact_MCV_1.5_2-GF-3.5-LR_1817990"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects (font (size 1.27 1.27)))
-		)
-		(property "Datasheet" "https://www.phoenixcontact.com/en-ca/products/pcb-header-mcv-15-2-gf-35-lr-1817990"
+		(property "Footprint" "Photobooth:Weidmueller_SL_5.08HC_02_180B_4.5SN_2445180000"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Description" "2-pole vertical PCB male header, 3.5 mm pitch; matching removable plug mates from above; wires enter from above; release latch before unplugging upward"
+		(property "Datasheet" "https://eshop.weidmueller.com/en/sl-5-08hc02180b-4-5sn-or-bx/p/2445180000"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Manufacturer Part" "1817990"
+		(property "Description" "5.08 mm, 2 poles, removable screw plug. Camera NC/COM."
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Manufacturer" "Phoenix Contact"
+		(property "Manufacturer Part" "2445180000"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier Part" "1817990"
+		(property "Manufacturer" "Weidmüller"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier" "Phoenix Contact"
+		(property "Supplier Part" "2445180000"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(symbol "Phoenix_1817990_contact_1_0"
+		(property "Supplier" "Weidmüller"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(symbol "Weidmueller_SL_HC_2445180000_contact_1_0"
 			(rectangle (start 0 5.08) (end 7.62 -5.08) (stroke (width 0.254) (type solid)) (fill (type none)))
 			(pin passive line
 				(at -5.08 2.54 0)

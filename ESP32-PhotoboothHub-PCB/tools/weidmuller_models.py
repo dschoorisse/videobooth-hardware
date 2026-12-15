@@ -85,39 +85,7 @@ def header(n,article):
     shell=shell.cut(block(-.46,4.35,1.5,.92,.35,11))
     return write(article,[(shell,ORANGE)]+pins)
 
-def plug(n,article):
-    span=(n-1)*5.08
-    # 31.8 total length, 8.4 insertion. 12.2 in Y with the contact row
-    # 3.8 mm from the cable side. The screw heads face +Y in top view.
-    body=prism(-2.54,span+2.54,[(-3.8,12),(-3.8,30.05),(-3.25,30.8),(-1.9,30.8),
-                                      (-1.4,34.4),(0,35.4),(5.5,35.4),(6.45,34.75),
-                                      (7.7,30.8),(8.4,30.8),(8.4,12)])
-    metal=[]
-    for i in range(n):
-        x=i*5.08
-        tongue=soften(block(x-2.37,-2.60,3.6,4.74,5.2,8.41),.85)
-        tongue=tongue.fuse(block(x-.86,2.4,3.61,1.72,.97,8.41))
-        tongue=tongue.cut(bar(x,0,3.4,1.15,8.25))
-        body=body.fuse(tongue)
-        body=body.fuse(bar(x,0,27,2.28,8.4))
-        body=body.cut(bar(x,0,24,1.67,12)).cut(Part.makeCone(1.67,2.04,.8,V(x,0,34.6)))
-        body=body.cut(bar(x,4.98,30.5,1.83,6.2))
-        body=body.cut(block(x-1.55,7.98,15,3.1,.56,6.2))
-        screw=bar(x,4.98,32.2,1.59,2.25)
-        slot=block(x-2,4.65,33.78,4,.65,1)
-        slot.rotate(V(x,4.98,0),V(0,0,1),24)
-        metal.extend([(screw.cut(slot),METAL),(bar(x,4.98,30.55,1.66,1.64),DARK),
-                      (bar(x,0,25.4,1.51,5.5).cut(bar(x,0,25.85,1.25,5.15)),CONTACT),
-                      (bar(x,0,3.88,1.09,7.45).cut(bar(x,0,3.72,.77,7.71)),METAL)])
-    for end in (-3.55,span+2.53):
-        for yy in (-3.2,2.5):
-            body=body.fuse(block(end,yy,12.5,1.02,1.3,17))
-    body=body.removeSplitter()
-    return write(article,[(body,ORANGE)]+metal)
 
 if __name__=='__main__':
-    for n,h,f in [(2,'2445180000','1501860000'),(4,'2496210000','1502060000')]:
-        male=header(n,h)
-        female=plug(n,f)
-        assert male.common(female).Volume<.001
-
+    for n,h in [(2,'2445180000'),(3,'2496200000'),(4,'2496210000')]:
+        header(n,h)

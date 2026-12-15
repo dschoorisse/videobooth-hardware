@@ -20,7 +20,7 @@ def read_profile(directory, name):
     return settings
 
 
-def export(source, output, studio, clips=False):
+def export(source, output, studio, clips=False, blzp=False):
     profiles = studio.parent/'resources'/'profiles'/'BBL'
     with TemporaryDirectory(dir=output.parent) as temp:
         work = Path(temp)
@@ -36,6 +36,10 @@ def export(source, output, studio, clips=False):
             finally:
                 App.closeDocument(document.Name)
 
+        if blzp:
+            if clips:
+                raise ValueError("Choose clips or the BLZP assembly")
+            copyfile(DEST/'BLZP'/'Aansluitframe-BLZP.stl', work/'Aansluitframe.stl')
         machine = read_profile(profiles/'machine', 'Bambu Lab A1 0.4 nozzle')
         process = read_profile(profiles/'process', '0.20mm Standard @BBL A1')
         filament = read_profile(profiles/'filament', 'Generic PETG @BBL A1')
@@ -69,7 +73,10 @@ if __name__ == '__main__':
     parser.add_argument('--clips', action='store_true', help='Two side-laid clips on their own plate')
     parser.add_argument('--studio', type=Path,
                         default=Path('C:/Program Files/Bambu Studio/bambu-studio.exe'))
+    parser.add_argument('--blzp', action='store_true', help='Use the wider BLZP access openings')
     args = parser.parse_args()
     output = args.output or DEST/('DIN-clips-A1.3mf' if args.clips else 'Photobooth-DIN-A1.3mf')
-    export(args.source.resolve(), output.resolve(), args.studio.resolve(), args.clips)
+    if args.blzp and not args.output:
+        output = DEST/'BLZP'/'Photobooth-DIN-BLZP-A1.3mf'
+    export(args.source.resolve(), output.resolve(), args.studio.resolve(), args.clips, args.blzp)
 

@@ -1,0 +1,3 @@
+# De productiebestanden en de SHA-256-controle vragen om exacte bytes.
+# Git past in deze map daarom geen regeleinden aan.
+* -text

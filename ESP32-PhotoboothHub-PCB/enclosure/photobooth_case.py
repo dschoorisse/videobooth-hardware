@@ -1,4 +1,4 @@
-"""Rectangular DIN enclosure for the PhotoboothHub rev. 1.3. Run with FreeCAD Python."""
+"""Rectangular DIN enclosure for the PhotoboothHub rev. 1.5. Run with FreeCAD Python."""
 import FreeCAD as App
 from itertools import combinations
 from pathlib import Path
@@ -38,7 +38,7 @@ def editable_document():
         ('Schroefboring in PCB-steun', 'SteunBoring', 2.5),
         ('Vrijgat voor M3-schroeven', 'M3Vrijgat', 3.4),
         ('Boorgat DIN-clip', 'ClipBoring', 3.8),
-        ('Breedte extra opening J8', 'J8Breedte', 25.8),
+        ('Breedte opening J2 t/m J5', 'RijBreedte', 111.8),
         ('Breedte ventilatiesleuven', 'VentilatieBreedte', 2.5),
     ], 1):
         sizes.set(f'A{row}', title)
@@ -110,12 +110,12 @@ def editable_document():
 
     frame=shell('Aansluitframe buitenrand',SEAM,TOP,SEAM-1,ROOF_BOTTOM)
     for label,x1,x2,y1,y2 in [('Voeding, LEDs en zekeringen',10.2,130.2,19.5,57.7),
-                               ('Stekkerruimte J8',10.2,36,9.4,25),
+                               ('Stekkerruimte J2 t/m J5',14.1,125.9,9.4,25),
                                ('Shutdown en camerarelais',22,75.5,128.35,148.7),
                                ('DMX',83,117,128.35,148.7),('Serviceluik',9,131,60.6,127.3)]:
         opening=rounded(label,x1,x2,y1,y2,ROOF_BOTTOM-1,TOP+1,2.5 if label=='Serviceluik' else 2)
-        if label=='Stekkerruimte J8':
-            opening.Base.setExpression('Length','Maten.J8Breedte')
+        if label=='Stekkerruimte J2 t/m J5':
+            opening.Base.setExpression('Length','Maten.RijBreedte')
         frame=cut('Opening '+label,frame,opening)
     for x,y in FRAME_SCREWS:
         frame=cut('Vrijloop hoekpaal',frame,post('Uitsparing voor hoekpaal',x,y,8.4,SEAM-1,ROOF_BOTTOM))
