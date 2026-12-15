@@ -1,36 +1,47 @@
 # PhotoboothHub 1.5 bij JLCPCB
 
-Op 12 december 2026 is **PhotoboothHub-1.5_Y17** opgeslagen in het [winkelmandje](https://cart.jlcpcb.com/shopcart/cart). De offerte vervangt Y16 met de verspringende connectorrij. Y16 is na controle van Y17 verwijderd. De vier overige projecten zijn ongewijzigd. Er is niets besteld of betaald. De offerte is een momentopname en de voorraad is niet gereserveerd.
+**De bestanden in deze map zijn PhotoboothHub-1.5_Y18 van 15 december 2026. Y18 staat sinds 15 december 2026 in het winkelmandje van JLCPCB. JLCPCB noemt de regel daar PhotoboothHub-1.5_Y20 (Y20-2515444A). Er is niets besteld.** JLCPCB kent dat volgnummer zelf toe. Het wijkt daarom af van de naam Y18 in deze documentatie. Y17 is op 15 december 2026 uit het mandje verwijderd. De onderdelen en de plaatsingspreview van Y18 zijn gecontroleerd. Zie Productievrijgave. Gebruik bij een nieuwe upload de [productie-zip](PhotoboothHub-1.5.zip), [BOM.csv](BOM.csv) en [CPL.csv](CPL.csv) en loop die lijst opnieuw na.
 
-**Controleer de rij van J2 t/m J5.** De nieuwe versie is in de JLCPCB-preview herkenbaar aan veertien gaten op één lijn, 6,00 mm vanaf de bovenrand. De opdruk zit onder de stekkers. Van links naar rechts staat er J2 FRONT AUX, J3 FRONT, J4 PRINTER en J5 DOWN. J8 BUTTON zit linksonder. Ten opzichte van Y16 zijn de twaalf aansluitgaten van J3, J4 en J5 verplaatst. Koper, soldeermasker en opdruk zijn aangepast. De printcontour, montagegaten, soldeerpasta, BOM en CPL zijn gelijk gebleven. Gebruik de [actuele montagetekening](../enclosure/Pascontrole-PhotoboothHub-1-5.pdf) en het [nieuwe frame](../enclosure/README.md).
+**Wat Y18 wijzigt ten opzichte van Y17.** De 25 soldeergaten van J1 t/m J8 zijn nominaal 1,50 mm. R40 en R41 (560 Ω, C23204) zijn toegevoegd voor de DMX-rustinstelling. R39 en C22 zijn lege plaatsen en staan daarom niet in BOM en CPL. De opdruk is groter en bij U2 staat **ESP32-POE-ISO: WROOM ONLY, NO WROVER**. De printcontour, de connectorposities en de 53 bestaande plaatsingen zijn gelijk gebleven.
 
-De [productie-zip](PhotoboothHub-1.5.zip) bevat acht Gerberlagen en aparte PTH- en NPTH-boorbestanden. [BOM.csv](BOM.csv) en [CPL.csv](CPL.csv) zijn de geüploade bestanden voor de TI-uitvoering. JLCPCB herkende **23 van de 23 codes voor 53 SMD-posities** per print en gaf geen tekortmelding voor dit project. Alle vijf de printen worden aan de bovenkant geassembleerd. [Voorraad en inkoop](Voorraad-en-inkoop.csv) bevat aantallen inclusief door JLCPCB gerekend toeslagmateriaal, prijzen en de apart te bestellen onderdelen van de BLT-uitvoering.
+**Stand van het winkelmandje op 12 december 2026.** Toen is **PhotoboothHub-1.5_Y17** opgeslagen in het [winkelmandje](https://cart.jlcpcb.com/shopcart/cart). Die offerte verving Y16 met de verspringende connectorrij. Y16 is na controle van Y17 verwijderd. De vier overige projecten zijn ongewijzigd. Er is niets besteld of betaald. De offerte is een momentopname en de voorraad is niet gereserveerd.
 
-Voor de **doorsteekcomponenten** kun je kiezen tussen de twee [inkoopopties](../README.md). De connectoren, kabelstekkers, losse zekeringen, sockets en Olimex-module zijn niet inbegrepen. Voor de [alternatieve BLZP-bestelstuklijst](../docs/Bestel-BOM-rev1-5-BLZP.csv) geldt exact dezelfde JLCPCB-offerte.
+**Stand van het winkelmandje op 15 december 2026.** Y18 is opgeslagen als **PhotoboothHub-1.5_Y20**, met vijf printen voor €49,23 en Standard PCBA voor €96,17. Y17 is daarna uit het mandje verwijderd. De vier overige projecten zijn ongewijzigd. Het mandje telt nu vijf projecten. Er is niets besteld of betaald.
 
-## Offerte voor vijf stuks
+**Controleer de rij van J2 t/m J5.** De nieuwe versie is in de JLCPCB-preview herkenbaar aan veertien gaten op één lijn, 6,00 mm vanaf de bovenrand. De opdruk zit onder de stekkers. Van links naar rechts staat er J2 FRONT AUX, J3 FRONT, J4 PRINTER en J5 DOWN. J8 BUTTON zit linksonder. Ten opzichte van Y16 zijn in Y17 de twaalf aansluitgaten van J3, J4 en J5 verplaatst. Y18 houdt die posities aan. Gebruik de [actuele montagetekening](../enclosure/Pascontrole-PhotoboothHub-1-5.pdf) en het [nieuwe frame](../enclosure/README.md).
+
+De [productie-zip](PhotoboothHub-1.5.zip) bevat acht Gerberlagen en aparte PTH- en NPTH-boorbestanden. [BOM.csv](BOM.csv) en [CPL.csv](CPL.csv) zijn de bestanden voor de TI-uitvoering. Y18 heeft **24 codes voor 55 SMD-posities** per print. Bij het uploaden op 15 december 2026 herkende JLCPCB 24 van de 24 codes en bevestigde het alle 24 uit eigen voorraad, zonder tekortmelding. Twaalf codes zijn basisonderdelen en twaalf zijn Extended. De 24e code ten opzichte van Y17 is C23204 voor R40 en R41, een basisonderdeel. Alle vijf de printen worden aan de bovenkant geassembleerd. [Voorraad en inkoop](Voorraad-en-inkoop.csv) bevat de aantallen en prijzen uit de Y18-offerte inclusief door JLCPCB gerekend toeslagmateriaal, en de apart te bestellen onderdelen van de BLT-uitvoering.
+
+Voor de **doorsteekcomponenten** kun je kiezen tussen de twee [inkoopopties](../README.md). De connectoren, kabelstekkers, losse zekeringen, sockets en Olimex-module zijn niet inbegrepen. Voor de [alternatieve BLZP-bestelstuklijst](../docs/Bestel-BOM-rev1-5-BLZP.csv) geldt exact dezelfde JLCPCB-opdracht.
+
+**Olimex-module: uitsluitend WROOM.** Koop ESP32-POE-ISO, -IND, -EA, -EA-IND, -16MB, -16MB-IND of -EA-16MB. Koop nooit ESP32-POE-ISO-WROVER of -WROVER-EA. Daar bezet het PSRAM GPIO16 en GPIO17, zodat de printerstrip en Ethernet niet werken. Zie de [uitleg in de hoofd-README](../README.md).
+
+## Offerte voor vijf stuks (Y18, 15 december 2026)
 
 | Post | EUR |
 |---|---:|
-| Vijf printen inclusief 2 oz en productiecontrole | 49,04 |
-| Instellen en stencil | 31,51 |
-| Aanvoer van 23 verschillende onderdelen | 33,02 |
-| Componenten inclusief toeslagmateriaal | 26,90 |
-| SMT, plaatsingscontrole en verpakking | 2,83 |
-| **Totaal** | **143,30** |
-| Per print | 28,66 |
+| Vijf printen inclusief 2 oz en productiecontrole | 49,23 |
+| Instellen en stencil | 31,63 |
+| Aanvoer van 24 verschillende onderdelen | 34,59 |
+| Componenten inclusief toeslagmateriaal | 27,05 |
+| SMT, plaatsingscontrole en verpakking | 2,90 |
+| **Totaal** | **145,40** |
+| Per print | 29,08 |
 
-Exclusief verzending, eventuele belastingen en alles wat je apart monteert. De configuratie is FR-4, twee lagen, 1,6 mm, 116 × 129,5 mm, groen, witte opdruk, loodvrije HASL, 2 oz buitenkoper en Standard PCBA op de bovenzijde. Voor de assemblage voegt JLCPCB twee afbreekranden van 5 mm toe. De breedte inclusief randen is 126 mm. Verwijder die vóór montage in de behuizing. De productcategorie is Circuit Control. Bevestiging van productiebestand (€0,97) en plaatsing (€0,42) staan aan. Voor beide is automatische goedkeuring uitgeschakeld. De webprijs is gelijk aan Y16.
+Y17 kwam op 12 december 2026 op €143,30, ofwel €28,66 per print.
+
+Exclusief verzending, eventuele belastingen en alles wat je apart monteert. De configuratie is FR-4, twee lagen, 1,6 mm, 116 × 129,5 mm, groen, witte opdruk, loodvrije HASL, 2 oz buitenkoper en Standard PCBA op de bovenzijde. Voor de assemblage voegt JLCPCB twee afbreekranden van 5 mm toe. De breedte inclusief randen is 126 mm. Verwijder die vóór montage in de behuizing. De productcategorie is, net als bij Y17, Sensor\Controller\Precision Instrument / Circuit Control (HS-code 853890). JLCPCB verwijdert de afbreekranden niet vóór levering. Bevestiging van productiebestand (€0,98) en plaatsing (€0,42) staan aan. Voor beide is automatische goedkeuring uitgeschakeld. De offerte rekent met 24 uur voor de print en 3 tot 4 dagen voor de assemblage. De offerte is een momentopname en de voorraad is niet gereserveerd.
 
 ## Productievrijgave
 
-- Vergelijk de opdruk **HW Rev 1.5**, **J2 FRONT AUX**, **J8 BUTTON**, J1 met vier soldeergaten en één centreergat, en de onderste rij met 2, 2 en 3 contacten. Controleer de [afgewerkte boormaten](../README.md) met de fabrikant. De standaard gatentolerantie is ruimer dan de maattekening.
-- De 53 plaatsen, footprints, rotaties en onderdeelkeuzes zijn overgenomen uit de gecorrigeerde Y14-bestanden. De soldeerpasta en de printcontour zijn gelijk gebleven. In het nieuwe plaatsingsvoorbeeld is de verdeling op boven- en onderhelft nagelopen. De hoekcorrecties uit Y14 zitten al in de CPL. Pas ze niet nogmaals toe.
-- Controleer bij de definitieve plaatsingsvrijgave in componentaanzicht met Ethernet rechts de pin 1-markering van U4 linksonder en van U7, U9, U10, U12, U13, U14, Q1 en U11 linksboven. Controleer bij D1, D3 en D4 de anode rechts, bij D2 de kathode onder en bij C7 en C14–C16 de plus links. De fabrikantpreview toont kleine polariteitsmarkeringen beperkt. Gebruik de uiteindelijke plaatsingstekening en het [schema](../docs/PhotoboothHub-rev1-5.pdf).
+- Vergelijk de opdruk **HW Rev 1.5**, **J2 FRONT AUX**, **J8 BUTTON**, J1 met vier soldeergaten en één centreergat, en de onderste rij met 2, 2 en 3 contacten. De 25 connectorgaten zijn in Y18 nominaal 1,50 mm. Met de standaardtolerantie wordt het afgewerkte gat 1,42 tot 1,63 mm. Zie de [toelichting bij de boormaten](../README.md).
+- De 53 bestaande plaatsen, footprints, rotaties en onderdeelkeuzes zijn in Y18 regel voor regel gelijk aan Y17 en daarmee aan de gecorrigeerde Y14-bestanden. Nieuw zijn R40 op 103,0 / 118,0 mm en R41 op 105,6 / 126,9 mm, beide 0603 zonder polariteit en met hoek 0. De hoekcorrecties uit Y14 zitten al in de CPL. Pas ze niet nogmaals toe. De printcontour is gelijk gebleven. De pastalaag heeft openingen voor R40 en R41 en ook voor de lege plaatsen R39 en C22.
+- **R39 en C22 moeten in de preview leeg blijven.** R39 ligt links van J6 en C22 rechts naast U4. Ze staan niet in BOM en CPL. Er komt wel soldeerpasta op hun pads. Dat is onschadelijk. In de Y18-preview van 15 december 2026 zijn beide plaatsen leeg.
+- **Polariteit in de Y18-preview gecontroleerd op 15 december 2026.** In de plaatsingspreview van JLCPCB, in componentaanzicht met Ethernet rechts, staat de pin 1-markering van U4 linksonder en van U7, U9, U10, U11, U12, U13, U14 en Q1 linksboven. D1, D3 en D4 hebben de plus rechts. D2 heeft de plus boven en de kathodestreep onder. C7 en C14–C16 hebben de plus links en de zwarte minstreep rechts. Dat is gelijk aan de print. R40 en R41 liggen op hun pads. In de viewer is niets verschoven of gedraaid. JLCPCB noemt deze preview alleen ter referentie. Loop dezelfde lijst nog één keer na in de definitieve plaatsingstekening die JLCPCB na het bestellen ter goedkeuring voorlegt, samen met het [schema](../docs/PhotoboothHub-rev1-5.pdf).
 
 ### Exportcontrole herhalen
 
-De [controlelijst met SHA-256](../docs/validation/rev1-5-production.json) hoort bij deze upload. Voer de volgende opdrachten uit in de projectmap met KiCad 10.0.8 en een lege vergelijkingsmap.
+De [controlelijst met SHA-256](../docs/validation/rev1-5-production.json) hoort bij de Y18-bestanden. Voer de volgende opdrachten uit in de projectmap met KiCad 10.0.8 en een lege vergelijkingsmap.
 
 ```powershell
 kicad-cli pcb export gerbers --no-x2 --subtract-soldermask -o vergelijking/ -l F.Cu,B.Cu,F.Paste,F.Silkscreen,B.Silkscreen,F.Mask,B.Mask,Edge.Cuts PhotoboothHub-1.5.kicad_pcb
@@ -41,7 +52,7 @@ Vergelijk de acht Gerbers en de twee boorbestanden met de inhoud van de zip. De 
 
 ## Kosten en keuze
 
-F5 kost €10,48 voor vijf printen, ongeveer 39% van het componentenbedrag. De [wijzigingsbrief van Littelfuse](https://www.allelcoelec.es/datasheets.7f/0470.500drsnp.pdf#page=1) koppelt 0470002.DR aan 0470002.DRSNP. De bestelling gebruikt C2760739. Behoud de zekering totdat de tijd-stroomcurve, spanningsval, temperatuur en het afschakelvermogen van een vervanger gecontroleerd zijn. R14 en R35/R36/R38 kosten samen €0,1282 voor vijf printen. Vervanging door generieke weerstanden heeft hier weinig zin. De drie TI-buffers per print kosten €5,0162 voor alle vijftien samen.
+F5 kost €10,51 voor vijf printen, ongeveer 39% van het componentenbedrag. De [wijzigingsbrief van Littelfuse](https://www.allelcoelec.es/datasheets.7f/0470.500drsnp.pdf#page=1) koppelt 0470002.DR aan 0470002.DRSNP. De bestelling gebruikt C2760739. Behoud de zekering totdat de tijd-stroomcurve, spanningsval, temperatuur en het afschakelvermogen van een vervanger gecontroleerd zijn. R14 en R35/R36/R38 kosten samen €0,1288 voor vijf printen. Vervanging door generieke weerstanden heeft hier weinig zin. De drie TI-buffers per print kosten €5,0265 voor alle vijftien samen.
 
 ## Elektrische controle van de TI-buffers
 
@@ -68,6 +79,6 @@ Voor de onderdelen die JLCPCB niet monteert zijn de volgende leveranciers gevond
 
 - De BLT-kabelstekkers zijn de grootste onzekerheid. Zie de [besteloptie met bijpassende BLZP-connectoren en aangepast frame](../enclosure/BLZP/README.md). De zware J1 blijft in beide gevallen gelijk.
 - Voor twintig houders [Keystone 3568](https://www.digikey.com/en/products/detail/keystone-electronics/3568/2137306) bood DigiKey een optie waar LCSC geen voorraad liet zien. Bestel vijf [25 A](https://www.digikey.com/en/products/detail/littelfuse-inc/0297025-WXNV/146602), vijf [20 A](https://www.digikey.com/en/products/detail/littelfuse-inc/0297020-WXNV/146599) en tien [3 A](https://www.digikey.com/en/products/detail/littelfuse-inc/0297003-WXNV/146575) voor de prototypes. Reserve-exemplaren komen daar nog bij.
-- Vijf per type voor [relais K3](https://www.lcsc.com/product-image/C22384955.html), [TMR 1-0511](https://www.digikey.com/en/products/detail/traco-power/TMR-1-0511/9383368), [Olimex ESP32-POE-ISO](https://www.digikey.com/en/products/detail/olimex-ltd/ESP32-POE-ISO/10258716), [JP1](https://www.lcsc.com/product-image/C3332353.html) en [losse jumper](https://www.mouser.com/ProductDetail/Harwin/M7566-46?qs=7s%252BXa3YB%252ByqK6ajgLQXpUQ%3D%3D).
+- Vijf per type voor [relais K3](https://www.lcsc.com/product-image/C22384955.html), [TMR 1-0511](https://www.digikey.com/en/products/detail/traco-power/TMR-1-0511/9383368), [Olimex ESP32-POE-ISO](https://www.digikey.com/en/products/detail/olimex-ltd/ESP32-POE-ISO/10258716) (uitsluitend een WROOM-uitvoering, nooit WROVER), [JP1](https://www.lcsc.com/product-image/C3332353.html) en [losse jumper](https://www.mouser.com/ProductDetail/Harwin/M7566-46?qs=7s%252BXa3YB%252ByqK6ajgLQXpUQ%3D%3D).
 - Tien [Harwin-sockets](https://www.mouser.com/en/ProductDetail/Harwin/M20-7821046?qs=Jph8NoUxIfXTsFl0wvOA6g%3D%3D) en alleen bij ontbrekende geschikte tegenpinnen op de module tien [pennenstrips](https://www.digikey.com/en/products/detail/harwin-inc/M20-9991046/3727810). Controleer de moduleversie en de resulterende montagehoogte vóór de serie.
 - De schroeven, inserts en zelf te printen onderdelen staan in de [montagehandleiding](../enclosure/README.md).

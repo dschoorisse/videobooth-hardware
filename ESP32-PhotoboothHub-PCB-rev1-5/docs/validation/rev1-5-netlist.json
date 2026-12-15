@@ -1,12 +1,12 @@
 {
   "revision": "1.5",
   "baseline": "1.4",
-  "electrical_pin_nodes": 225,
+  "electrical_pin_nodes": 233,
   "nets": 67,
   "changed_existing_pins": [],
-  "matched_BOM_components": 69,
-  "placements": 53,
-  "LCSC": 23,
+  "matched_BOM_components": 73,
+  "placements": 55,
+  "LCSC": 24,
   "TI_buffers": [
     "U9",
     "U10",
@@ -114,6 +114,10 @@
       21.0
     ]
   ],
+  "connector_PTH_drill_mm": [
+    1.5
+  ],
+  "connector_PTH_count": 25,
   "mating_plugs": {
     "J1": "1929930000",
     "J2": "1501860000",
@@ -205,5 +209,25 @@
     "NPTH",
     "solder paste",
     "nominal track widths"
+  ],
+  "production_set": "PhotoboothHub-1.5_Y18",
+  "schematic_components": 73,
+  "not_fitted_by_default": [
+    "C22",
+    "R39"
+  ],
+  "added_in_Y18": {
+    "R40": "560R 1% 0603, DMX-VCC to DMX-A (fail-safe bias), assembled",
+    "R41": "560R 1% 0603, DMX-B to DMX-GND (fail-safe bias), assembled",
+    "R39": "100M 3 kV 2512 footprint, GND to DMX-GND, not fitted",
+    "C22": "4.7 nF 2 kV 2220 footprint, GND to DMX-GND, not fitted"
+  },
+  "unchanged_in_Y18": [
+    "connector positions",
+    "pinout",
+    "nets of all existing pins",
+    "positions and angles of the 53 existing SMD placements",
+    "outline",
+    "NPTH"
   ]
 }

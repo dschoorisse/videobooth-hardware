@@ -1,18 +1,24 @@
 {
   "revision": "1.5",
   "kicad": "10.0.8",
+  "date": "2026-12-15",
   "sha256": {
-    "PhotoboothHub-1.5.kicad_pcb": "09ee5b8772faeffd068150b9cbe57a4c03687b3693fb770e4dfcf29692034a3b",
-    "PhotoboothHub-1.5.kicad_pro": "8b365a99ecd82b755f161b4d634d6adb3a3487351f77f2133cf0810f6ac44e79",
+    "PhotoboothHub-1.5.kicad_pcb": "cb54d24f4d2ec9efaeaf1e49692f2921e9f215fbebbecda7c490a672a65a95ce",
+    "PhotoboothHub-1.5.kicad_pro": "2fc079a60f2e22ebf6c3363ff56fb800b486497af8660c9d9309917bd630f99c",
     "PhotoboothHub-1.5.kicad_dru": "059becf779b2e74a57399dbb5ee3f17cef2278e5e08bd454e36e171cd3edf8f5",
-    "1_P1.kicad_sch": "cbf87e3758dfdf1220087be8a9230cb30b50c143f9dffa0e70ee80389f7ed749",
-    "2_P2.kicad_sch": "d2d9e67c4eaaa87605e6a34df08dfdba210115b6afef9dbc2fb8b31ca2c86bcd",
-    "PhotoboothHub-1.5.kicad_sch": "8d92b44c2754c447d5a59c56aacc7287b9b750f62e1c1654afc780185c63303b",
-    "JLCPCB-rev1-5/PhotoboothHub-1.5.zip": "d1ae7ee4517f06c7bdee8081424d79e6ad0fb50929be4911356a5a8a0e2edc8e",
-    "JLCPCB-rev1-5/BOM.csv": "4307ea6339454977d9788585a2193328c2fac74f58133351043ec9ab335e1af3",
-    "JLCPCB-rev1-5/CPL.csv": "21de7f5c7eabc47c4f5dcdfe7d9a5d869562663d55ed763f87e4bb8b0bad17d6",
-    "Photobooth.pretty/Weidmueller_SL_5.08HC_04_180B_4.5SN_2496210000.kicad_mod": "4d479a5215612e3278425a9248a03a3ce41ecf79f3730cffd097ca31d06f385e",
-    "Photobooth.pretty/Weidmueller_SL_5.08HC_04_180B_4.5SN_2496210000_Rev14_J4_J5.kicad_mod": "b11b72b92b939af5ef2b809333111f1d0fbf3b6a8a5182d53da3c54fff767bc1"
+    "1_P1.kicad_sch": "790f854cb04124619affcaba7df5918e1a181f16f723048cf48a40d93c5ee72f",
+    "2_P2.kicad_sch": "3131efb6d2e72dba27a483000e5444ea1c9095fba052c87c1dfef19b5d1e851b",
+    "PhotoboothHub-1.5.kicad_sch": "74b566f1f7cc5638f1b989ecfd1013d0f2bd21735d72ef18b703ad223722fc8c",
+    "DMXFixes.kicad_sym": "9555bfe14618ec193439df1745877c6724cf0c4b0425dd38c57afe06012f85a3",
+    "JLCPCB-rev1-5/PhotoboothHub-1.5.zip": "3598fa60f0ccef5f636f9d870462f15fd1012850b6a8dc60597a504315b17c60",
+    "JLCPCB-rev1-5/BOM.csv": "3d26b6fd616baece23ac4a669679fbce55bc8a21e6c0ebb673ce6fa6ad5c9286",
+    "JLCPCB-rev1-5/CPL.csv": "f8a8fa17d18da603a7b2935afbb4e10a08dcda6c39174f50f2f747aac7899ee7",
+    "Photobooth.pretty/Fuse_0470_1206.kicad_mod": "068714fc5ba0982746615deedc1702c8e46754f2bae8036385af12eead1e1616",
+    "Photobooth.pretty/Weidmueller_SL_5.08HC_02_180B_4.5SN_2445180000.kicad_mod": "540177fb0a0663c20e18992b45523c9d36c67933d148fc79ea949a297af21918",
+    "Photobooth.pretty/Weidmueller_SL_5.08HC_03_180B_4.5SN_2496200000.kicad_mod": "43f4fee49c604a3ae28c785e9a157a4bfd672536560b832af32ab0a99366eb15",
+    "Photobooth.pretty/Weidmueller_SL_5.08HC_04_180B_4.5SN_2496210000.kicad_mod": "6f041a094dbe59409da773458364aa0c66eecae62dad3827c1bd3b1b15b45546",
+    "Photobooth.pretty/Weidmueller_SL_5.08HC_04_180B_4.5SN_2496210000_Rev14_J4_J5.kicad_mod": "d7b787c339fa02b02323933ad552fb68763dae4d76af0299fd3429070e9ef8a8",
+    "Photobooth.pretty/Weidmueller_SV_7.62HP_02_180G_1930600000.kicad_mod": "bc83b63074053e83f2fa2fc39f3db65630943fd93ee9aec9d333cfb0405cdccc"
   },
   "compared_files": [
     "PhotoboothHub-1.5-B_Cu.gbl",
@@ -27,29 +33,107 @@
     "PhotoboothHub-1.5-PTH.drl"
   ],
   "ignored": "export timestamps, drill header, blank lines, line endings and outer whitespace",
-  "previous_cart": "PhotoboothHub-1.5_Y16",
-  "placements_per_pcb": 53,
+  "second_export": "identical for all ten files after a fresh zone refill on a copy",
+  "previous_cart": "PhotoboothHub-1.5_Y17",
+  "project": "PhotoboothHub-1.5_Y18",
+  "upload_status": "Y18 was uploaded to JLCPCB on 2026-12-15 and saved to the cart. JLCPCB named the cart item PhotoboothHub-1.5_Y20 (Y20-2515444A); JLCPCB assigns that number itself. Nothing was ordered. Y17 was removed from the cart by the owner on 2026-12-15.",
+  "jlcpcb_cart_item": "PhotoboothHub-1.5_Y20",
+  "Y18_upload": {
+    "date": "2026-12-15",
+    "uploaded_files": [
+      "JLCPCB-rev1-5/PhotoboothHub-1.5.zip",
+      "JLCPCB-rev1-5/BOM.csv",
+      "JLCPCB-rev1-5/CPL.csv"
+    ],
+    "local_files_match_sha256_above": true,
+    "board_detected": "2 layers, 116 x 129.5 mm",
+    "settings": "FR-4 TG135, 1.6 mm, green, white silkscreen, LeadFree HASL, 2 oz outer copper, tented vias, flying probe test, Standard PCBA top side, 5 pcs, edge rails added by JLCPCB (126 x 129.5 mm), confirm production file and confirm parts placement both on with automatic confirmation off",
+    "parts_detected": 24,
+    "parts_confirmed": 24,
+    "basic_parts": 12,
+    "extended_parts": 12,
+    "shortfall": "none reported",
+    "quote_eur": {
+      "pcb": 49.23,
+      "pcba": 96.17,
+      "components_24_items": 27.05,
+      "total": 145.40,
+      "note": "5 pcs, PCB 24 hours, assembly 3-4 days, without shipping and taxes; snapshot, stock not reserved"
+    },
+    "placement_preview": {
+      "view": "top side, Ethernet on the right, 2D and 3D",
+      "pin1_bottom_left": ["U4"],
+      "pin1_top_left": ["U7", "U9", "U10", "U11", "U12", "U13", "U14", "Q1"],
+      "plus_right": ["D1", "D3", "D4"],
+      "plus_top_cathode_band_bottom": ["D2"],
+      "plus_left_minus_stripe_right": ["C7", "C14", "C15", "C16"],
+      "on_pads_no_polarity": ["R40", "R41"],
+      "empty_as_intended": ["R39", "C22"],
+      "placements_changed_in_viewer": "none",
+      "result": "matches the board",
+      "limitation": "JLCPCB states the preview is for reference only; the final placement drawing still has to be approved after ordering"
+    },
+    "saved_to_cart": {
+      "date": "2026-12-15",
+      "cart_item": "PhotoboothHub-1.5_Y20",
+      "pcb_order_code": "Y20-2515444A",
+      "product_description": "Sensor\\Controller\\Precision Instrument / Circuit Control - HS Code 853890",
+      "cart_lines_eur": {"pcb": 49.23, "pcba": 96.17},
+      "cart_details_checked": "2 layers, 126 x 129.5 mm incl. edge rails, 5 pcs, 2 oz, LeadFree HASL, flying probe test, 4-wire Kelvin test no, confirm production file yes, Standard PCBA top side, confirm parts placement yes, edge rails not removed before delivery",
+      "cart_after": "5 projects on 2026-12-15 after the owner removed Y17: Y20 and four other projects, nothing selected"
+    },
+    "not_done": "nothing ordered"
+  },
+  "placements_per_pcb": 55,
+  "bom_lines": 24,
   "quantity": 5,
-  "project": "PhotoboothHub-1.5_Y17",
-  "layers_changed_vs_Y16": [
+  "layers_changed_vs_Y17": [
     "PhotoboothHub-1.5-B_Cu.gbl",
-    "PhotoboothHub-1.5-B_Mask.gbs",
-    "PhotoboothHub-1.5-B_Silkscreen.gbo",
     "PhotoboothHub-1.5-F_Cu.gtl",
     "PhotoboothHub-1.5-F_Mask.gts",
+    "PhotoboothHub-1.5-F_Paste.gtp",
     "PhotoboothHub-1.5-F_Silkscreen.gto",
     "PhotoboothHub-1.5-PTH.drl"
   ],
+  "layers_equal_to_Y17": [
+    "PhotoboothHub-1.5-B_Mask.gbs",
+    "PhotoboothHub-1.5-B_Silkscreen.gbo",
+    "PhotoboothHub-1.5-Edge_Cuts.gm1",
+    "PhotoboothHub-1.5-NPTH.drl"
+  ],
+  "PTH_drill_count_by_mm": {
+    "0.300": 66,
+    "0.350": 21,
+    "0.400": 6,
+    "1.000": 28,
+    "1.300": 3,
+    "1.500": 25,
+    "1.780": 16
+  },
   "top_silkscreen": [
     "J2 FRONT AUX",
     "J3 FRONT",
     "J4 PRINTER",
     "J5 DOWN",
-    "J8  BUTTON"
+    "J8  BUTTON",
+    "ESP32-POE-ISO: WROOM ONLY, NO WROVER"
   ],
-  "pcb_eur": 49.04,
-  "pcba_eur": 94.26,
-  "parts_confirmed": 23,
+  "silkscreen_text_min_mm": {
+    "height": 1.0,
+    "thickness": 0.15
+  },
+  "parts_in_jlcpcb_catalogue": {
+    "checked": "2026-12-15",
+    "found": 24,
+    "of": 24,
+    "note": "catalogue lookup per LCSC code; stock is not reserved"
+  },
+  "Y17_quote_for_reference": {
+    "pcb_eur": 49.04,
+    "pcba_eur": 94.26,
+    "parts_confirmed": 23,
+    "placements_per_pcb": 53
+  },
   "pcb_size_mm": [
     116,
     129.5

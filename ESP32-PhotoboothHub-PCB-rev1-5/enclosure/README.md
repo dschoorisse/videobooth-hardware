@@ -1,6 +1,6 @@
 # DIN-behuizing voor PhotoboothHub 1.5
 
-Open [de complete montage](Photobooth-DIN-met-PCB-rev1-5.FCStd) voor de oriëntatie. De [parametrische behuizing](Photobooth-DIN.FCStd) en [Bambu A1-printset](Photobooth-DIN-A1.3mf) horen bij de uitgelijnde bovenste rij van Y17. De basis, het deksel en de [twee losse DIN-clips](DIN-clips-A1.3mf) zijn ongewijzigd. Als deze al geprint zijn, volstaat plaat 2 met het nieuwe frame. Een oud frame voor de verspringende rij belemmert de bovenste stekkers.
+Open [de complete montage](Photobooth-DIN-met-PCB-rev1-5.FCStd) voor de oriëntatie. De [parametrische behuizing](Photobooth-DIN.FCStd) en [Bambu A1-printset](Photobooth-DIN-A1.3mf) horen bij de uitgelijnde bovenste rij van Y17 en Y18. De basis, het deksel en de [twee losse DIN-clips](DIN-clips-A1.3mf) zijn ongewijzigd. Als deze al geprint zijn, volstaat plaat 2 met het nieuwe frame. Een oud frame voor de verspringende rij belemmert de bovenste stekkers.
 
 [Pasrapport](Pascontrole-PhotoboothHub-1-5.pdf) · [Meetwaarden](../docs/validation/rev1-5-freecad.txt) · [Aansluitingen en stuklijst](../README.md)
 

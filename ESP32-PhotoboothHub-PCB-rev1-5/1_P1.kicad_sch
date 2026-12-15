@@ -4,7 +4,7 @@
 	(generator_version "10.0")
 	(uuid "a820ca40-cdf6-4a8a-90b6-5dcff5b2cfde")
 	(paper "User" 330.2 235)
-	(title_block (title "Photobooth Hub - Controller and lighting") (date "2026-12-12") (rev "1.5"))
+	(title_block (title "Photobooth Hub - Controller and lighting") (date "2026-12-15") (rev "1.5"))
 	(lib_symbols
 		(symbol "PhotoboothPower:Keystone_3568_MINI"
 			(exclude_from_sim no)
@@ -3960,6 +3960,12 @@
 			(type none)
 		)
 		(uuid "f7e85c92-bcf8-489b-8db5-55dca645fc55")
+	)
+	(text "U2 = Olimex ESP32-POE-ISO, WROOM versions only: ESP32-POE-ISO, -IND, -EA, -EA-IND, -16MB, -16MB-IND, -EA-16MB.\nDo NOT fit ESP32-POE-ISO-WROVER / -WROVER-EA: their PSRAM occupies GPIO16 and GPIO17,\nso printer DATA (GPIO16) and the Ethernet clock (GPIO17) would not work."
+		(exclude_from_sim no)
+		(at 22.86 13.3 0)
+		(effects (font (size 1.27 1.27) (bold yes)) (justify left top))
+		(uuid "d5af74fb-a76b-4407-8940-27d3bac4dc6c")
 	)
 	(text "External supply: regulated 4.75-5.25 V. Place C19/C20 at U12. Lighting current bypasses U12."
 		(exclude_from_sim no)
@@ -10673,6 +10679,28 @@
 				)
 			)
 		)
+		(property "Supplier" "LCSC"
+			(at 205.74 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part" "C2649430"
+			(at 205.74 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e66ba018-4de7-4f8e-9201-1482badc26c0")
 		)
@@ -10978,6 +11006,17 @@
 			)
 		)
 		(property "LCSC Part Name" "ESP32-POE-ISO"
+			(at 82.55 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Assembly Note" "WROOM versions only: ESP32-POE-ISO, -IND, -EA, -EA-IND, -16MB, -16MB-IND or -EA-16MB. Never fit ESP32-POE-ISO-WROVER or -WROVER-EA: on WROVER the PSRAM occupies GPIO16 and GPIO17, so printer DATA (GPIO16) and the Ethernet clock (GPIO17) do not work on this board."
 			(at 82.55 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -13540,7 +13579,7 @@
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Manufacturer Part" "0470002.DR"
+		(property "Manufacturer Part" "0470002.DRSNP"
 			(at 120.65 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -13554,14 +13593,14 @@
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier Part" "0470002.DR"
+		(property "Supplier Part" "C2760739"
 			(at 120.65 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier" "Littelfuse"
+		(property "Supplier" "LCSC"
 			(at 120.65 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -14172,14 +14211,14 @@
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier" "Yageo"
+		(property "Supplier" "LCSC"
 			(at 121.92 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier Part" ""
+		(property "Supplier Part" "C105579"
 			(at 121.92 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -14286,14 +14325,14 @@
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier" "Yageo"
+		(property "Supplier" "LCSC"
 			(at 121.92 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier Part" ""
+		(property "Supplier Part" "C105579"
 			(at 121.92 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -14519,14 +14558,14 @@
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier" "Yageo"
+		(property "Supplier" "LCSC"
 			(at 121.92 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "Supplier Part" ""
+		(property "Supplier Part" "C105579"
 			(at 121.92 106.68 0)
 			(hide yes)
 			(show_name no)

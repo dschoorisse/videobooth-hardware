@@ -1,36 +1,39 @@
-﻿Groep;Posities;Fabrikant;Bestelnummer ontwerp;Per print;Nodig voor 5;LCSC bij JLCPCB;Beschikbaarheid JLCPCB 12-12-2026;Montage of inkoop;JLC-offerte aantal incl. toeslagmateriaal;JLC-regelprijs EUR;Opmerking;Bestelbron ontwerp
-PCB SMD;C7, C14, C15, C16;Honor Elec;RVT1C471M0810;4;20;C3341;Bevestigd in offerte;Y17 SMD;21;1,2583;;https://www.lcsc.com/product-detail/C3341.html
-PCB SMD;C8, C9, C10, C11, C12, C17, C21;Yageo;CC0603KRX7R9BB104;7;35;C14663;Bevestigd in offerte;Y17 SMD;50;0,2362;100 nF, 0603 (1608), X7R, 50 V, ±10%.;https://www.lcsc.com/product-detail/C14663.html
-PCB SMD;C13;Samsung;CL10A475KO8NNNC;1;5;C19666;Bevestigd in offerte;Y17 SMD;20;0,2500;;https://www.lcsc.com/product-detail/C19666.html
-PCB SMD;C18;Samsung;CL21A106KAYNNNE;1;5;C15850;Bevestigd in offerte;Y17 SMD;20;0,4093;;https://www.lcsc.com/product-detail/C15850.html
-PCB SMD;C19, C20;Samsung;CL10A105KB8NNNC;2;10;C15849;Bevestigd in offerte;Y17 SMD;20;0,1611;;https://www.lcsc.com/product-detail/C15849.html
-PCB SMD;D1, D3, D4;Nationstar;NCD0805R1;3;15;C84256;Bevestigd in offerte;Y17 SMD;25;0,3079;PCB-pad 1 is anode.;https://www.lcsc.com/product-detail/C84256.html
-PCB SMD;D2;Guangdong Semtech (ST);1N4148W;1;5;C81598;Bevestigd in offerte;Y17 SMD;19;0,2164;Selecteer 1N4148W in SOD-123. Polariteit en elektrisch datablad verifiëren.;https://www.lcsc.com/product-detail/C81598.html
-PCB SMD;F5;Littelfuse;0470002.DR;1;5;C2760739;Bevestigd in offerte;Y17 SMD;5;10,4844;KiCad 0470002.DR. JLCPCB bestelt 0470002.DRSNP, C2760739. 2 A snel.;https://www.mouser.nl/c/?q=0470002.DR
+﻿Groep;Posities;Fabrikant;Bestelnummer ontwerp;Per print;Nodig voor 5;LCSC bij JLCPCB;Beschikbaarheid JLCPCB;Montage of inkoop;Y18-offerte aantal incl. toeslagmateriaal;Y18-offerte regelprijs EUR;Opmerking;Bestelbron ontwerp
+PCB SMD;C7, C14, C15, C16;Honor Elec;RVT1C471M0810;4;20;C3341;Bevestigd in Y18-offerte 15-12-2026;Y18 SMD;21;1,2614;;https://www.lcsc.com/product-detail/C3341.html
+PCB SMD;C8, C9, C10, C11, C12, C17, C21;Yageo;CC0603KRX7R9BB104;7;35;C14663;Bevestigd in Y18-offerte 15-12-2026;Y18 SMD;50;0,2371;100 nF, 0603 (1608), X7R, 50 V, ±10%.;https://www.lcsc.com/product-detail/C14663.html
+PCB SMD;C13;Samsung;CL10A475KO8NNNC;1;5;C19666;Bevestigd in Y18-offerte 15-12-2026;Y18 SMD;20;0,2510;;https://www.lcsc.com/product-detail/C19666.html
+PCB SMD;C18;Samsung;CL21A106KAYNNNE;1;5;C15850;Bevestigd in Y18-offerte 15-12-2026;Y18 SMD;20;0,4110;;https://www.lcsc.com/product-detail/C15850.html
+PCB SMD;C19, C20;Samsung;CL10A105KB8NNNC;2;10;C15849;Bevestigd in Y18-offerte 15-12-2026;Y18 SMD;20;0,1618;;https://www.lcsc.com/product-detail/C15849.html
+PCB SMD optioneel;C22;PSA (Prosperity Dielectrics);FV55X472K202EFG;0;0;C692324;In catalogus 15-12-2026;Niet geplaatst;;;Standaard NIET geplaatst. Lege plaats over de DMX-isolatie tussen GND en DMX-massa. Alleen monteren als ESD- of EMC-metingen daarom vragen.;https://www.lcsc.com/product-detail/C692324.html
+PCB SMD;D1, D3, D4;Nationstar;NCD0805R1;3;15;C84256;Bevestigd in Y18-offerte 15-12-2026;Y18 SMD;25;0,3092;PCB-pad 1 is anode.;https://www.lcsc.com/product-detail/C84256.html
+PCB SMD;D2;Guangdong Semtech (ST);1N4148W;1;5;C81598;Bevestigd in Y18-offerte 15-12-2026;Y18 SMD;19;0,2173;Selecteer 1N4148W in SOD-123. Polariteit en elektrisch datablad verifiëren.;https://www.lcsc.com/product-detail/C81598.html
+PCB SMD;F5;Littelfuse;0470002.DR;1;5;C2760739;Bevestigd in Y18-offerte 15-12-2026;Y18 SMD;5;10,5058;KiCad 0470002.DR. JLCPCB bestelt 0470002.DRSNP, C2760739. 2 A snel.;https://www.mouser.nl/c/?q=0470002.DR
 PCB THT;F1, F2, F3, F4;Keystone Electronics;3568;4;20;;;Zelf solderen;;;Geen aangetoonde 30 A-contactrating of vierpennenpatroon 9,9 × 3,4 mm. Bestel Keystone voor deze revisie.;https://www.mouser.nl/c/?q=Keystone%203568
 PCB THT;J1;Weidmüller;1930600000;1;5;;;Zelf solderen;;;Zwarte 7,62 mm voeding. Pin 1 GND, pin 2 +5 V. Alle vier de soldeerpennen doorverbinden.;https://eshop.weidmueller.com/en/sv-7-62hp02180g-3-5sn-bk-bx/p/1930600000
 PCB THT;J2, J7, J8;Weidmüller;2445180000;3;15;;;Zelf solderen;;;J8 potentiaalvrije knop, J7 cameracontact, J2 frontvoeding. Markeer en codeer. Gebruik op J2 2,5 mm² voor plus en retour.;https://eshop.weidmueller.com/en/sl-5-08hc02180b-4-5sn-or-bx/p/2445180000
-PCB THT;J3, J4, J5;Weidmüller;2496210000;3;15;;;Zelf solderen;;;J3 FRONT, J4 PRINTER, J5 DOWN. Afgewerkt gat Ø1,40 +0,10/−0,00 mm. Bestel ook drie BLT-stekkers.;https://eshop.weidmueller.com/en/sl-5-08hc04180b-4-5sn-or-bx/p/2496210000
+PCB THT;J3, J4, J5;Weidmüller;2496210000;3;15;;;Zelf solderen;;;J3 FRONT, J4 PRINTER, J5 DOWN. Printgat nominaal Ø1,50 mm (Weidmüller vraagt 1,40 +0,10 mm, JLCPCB levert −0,08/+0,13 mm). Bestel ook drie BLT-stekkers.;https://eshop.weidmueller.com/en/sl-5-08hc04180b-4-5sn-or-bx/p/2496210000
 PCB THT;J6;Weidmüller;2496200000;1;5;;;Zelf solderen;;;1 ISO, 2 D-, 3 D+. Geïsoleerde DMX-massa vrijhouden van primaire massa.;https://eshop.weidmueller.com/en/sl-5-08hc03180b-4-5sn-or-bx/p/2496200000
 PCB THT;JP1;Harwin;M20-9990246;1;5;;;Zelf solderen;;;;https://www.mouser.nl/c/?q=M20-9990246
 PCB THT;K3;QLRELAY;BRD-SS-105L;1;5;;;Zelf solderen;;;;https://www.lcsc.com/product-detail/C22384955.html
-PCB SMD;Q1;onsemi;MMBT2222ALT1G;1;5;C82460;Bevestigd in offerte;Y17 SMD;10;0,1510;Gebruik het onsemi-bestelnummer uit het huidige schema.;https://www.mouser.nl/c/?q=MMBT2222ALT1G
-PCB SMD;R6;UNI-ROYAL;0603WAF4700T5E;1;5;C23179;Bevestigd in offerte;Y17 SMD;20;0,0370;Kies exact dezelfde weerstand, 0603 (1608), 1%, 0,1 W.;https://www.lcsc.com/product-detail/C23179.html
-PCB SMD;R13, R27, R28, R30, R31, R33, R34, R37;UNI-ROYAL;0603WAF1002T5E;8;40;C25804;Bevestigd in offerte;Y17 SMD;50;0,0787;Kies exact dezelfde weerstand, 0603 (1608), 1%, 0,1 W.;https://www.lcsc.com/product-detail/C25804.html
-PCB SMD;R14;Yageo;RC0603FR-07300RL;1;5;C114617;Bevestigd in offerte;Y17 SMD;20;0,0796;Basisweerstand Q1.;https://www.mouser.nl/c/?q=RC0603FR-07300RL
-PCB SMD;R35, R36, R38;Yageo;RC0603FR-0747KL;3;15;C105579;Bevestigd in offerte;Y17 SMD;25;0,0486;Zwakke pull-downs naast pull-ups van Olimex N1.;https://www.mouser.nl/c/?q=RC0603FR-0747KL
-PCB SMD;R15, R16, R32;UNI-ROYAL;0603WAF1001T5E;3;15;C21190;Bevestigd in offerte;Y17 SMD;25;0,0347;Kies exact dezelfde weerstand, 0603 (1608), 1%, 0,1 W.;https://www.lcsc.com/product-detail/C21190.html
-PCB SMD;R17, R18, R19, R20, R21, R22;UNI-ROYAL;0603WAF1000T5E;6;30;C22775;Bevestigd in offerte;Y17 SMD;40;0,0593;Kies exact dezelfde weerstand, 0603 (1608), 1%, 0,1 W.;https://www.lcsc.com/product-detail/C22775.html
-PCB SMD;R26;UNI-ROYAL;0603WAF3600T5E;1;5;C25194;Bevestigd in offerte;Y17 SMD;20;0,0296;Kies exact dezelfde weerstand, 0603 (1608), 1%, 0,1 W.;https://www.lcsc.com/product-detail/C25194.html
-PCB SMD;R29;UNI-ROYAL;0603WAF2200T5E;1;5;C22962;Bevestigd in offerte;Y17 SMD;20;0,0296;Kies exact dezelfde weerstand, 0603 (1608), 1%, 0,1 W.;https://www.mouser.nl/c/?q=0603WAF2200T5E
-Module;U2;Olimex;ESP32-POE-ISO;1;5;;;Los kopen;;;Removable 98 mm-module. Twee losse sockets op de carrier.;https://www.olimex.com/Products/IoT/ESP32/ESP32-POE-ISO/open-source-hardware
+PCB SMD;Q1;onsemi;MMBT2222ALT1G;1;5;C82460;Bevestigd in Y18-offerte 15-12-2026;Y18 SMD;10;0,1441;Gebruik het onsemi-bestelnummer uit het huidige schema.;https://www.mouser.nl/c/?q=MMBT2222ALT1G
+PCB SMD;R6;UNI-ROYAL;0603WAF4700T5E;1;5;C23179;Bevestigd in Y18-offerte 15-12-2026;Y18 SMD;20;0,0372;Kies exact dezelfde weerstand, 0603 (1608), 1%, 0,1 W.;https://www.lcsc.com/product-detail/C23179.html
+PCB SMD;R13, R27, R28, R30, R31, R33, R34, R37;UNI-ROYAL;0603WAF1002T5E;8;40;C25804;Bevestigd in Y18-offerte 15-12-2026;Y18 SMD;50;0,0790;Kies exact dezelfde weerstand, 0603 (1608), 1%, 0,1 W.;https://www.lcsc.com/product-detail/C25804.html
+PCB SMD;R14;Yageo;RC0603FR-07300RL;1;5;C114617;Bevestigd in Y18-offerte 15-12-2026;Y18 SMD;20;0,0800;Basisweerstand Q1.;https://www.mouser.nl/c/?q=RC0603FR-07300RL
+PCB SMD;R35, R36, R38;Yageo;RC0603FR-0747KL;3;15;C105579;Bevestigd in Y18-offerte 15-12-2026;Y18 SMD;25;0,0488;Zwakke pull-downs naast pull-ups van Olimex N1.;https://www.mouser.nl/c/?q=RC0603FR-0747KL
+PCB SMD;R15, R16, R32;UNI-ROYAL;0603WAF1001T5E;3;15;C21190;Bevestigd in Y18-offerte 15-12-2026;Y18 SMD;25;0,0349;Kies exact dezelfde weerstand, 0603 (1608), 1%, 0,1 W.;https://www.lcsc.com/product-detail/C21190.html
+PCB SMD;R17, R18, R19, R20, R21, R22;UNI-ROYAL;0603WAF1000T5E;6;30;C22775;Bevestigd in Y18-offerte 15-12-2026;Y18 SMD;40;0,0595;Kies exact dezelfde weerstand, 0603 (1608), 1%, 0,1 W.;https://www.lcsc.com/product-detail/C22775.html
+PCB SMD;R26;UNI-ROYAL;0603WAF3600T5E;1;5;C25194;Bevestigd in Y18-offerte 15-12-2026;Y18 SMD;20;0,0298;Kies exact dezelfde weerstand, 0603 (1608), 1%, 0,1 W.;https://www.lcsc.com/product-detail/C25194.html
+PCB SMD;R29;UNI-ROYAL;0603WAF2200T5E;1;5;C22962;Bevestigd in Y18-offerte 15-12-2026;Y18 SMD;20;0,0298;Kies exact dezelfde weerstand, 0603 (1608), 1%, 0,1 W.;https://www.mouser.nl/c/?q=0603WAF2200T5E
+PCB SMD optioneel;R39;Vishay;CRHV2512AF100MFKE5;0;0;C2073729;In catalogus 15-12-2026;Niet geplaatst;;;Standaard NIET geplaatst. Lege plaats over de DMX-isolatie tussen GND en DMX-massa. Alleen monteren als ESD- of EMC-metingen daarom vragen.;https://www.lcsc.com/product-detail/C2073729.html
+PCB SMD;R40, R41;UNI-ROYAL;0603WAF5600T5E;2;10;C23204;Bevestigd in Y18-offerte 15-12-2026;Y18 SMD;20;0,0595;DMX-rustinstelling: R40 van D+ naar geïsoleerde 5 V, R41 van D− naar DMX-massa. Kies exact dezelfde weerstand, 0603 (1608), 1%, 0,1 W.;https://www.lcsc.com/product-detail/C23204.html
+Module;U2;Olimex;ESP32-POE-ISO;1;5;;;Los kopen;;;UITSLUITEND WROOM: ESP32-POE-ISO, -IND, -EA, -EA-IND, -16MB, -16MB-IND of -EA-16MB. NOOIT ESP32-POE-ISO-WROVER of -WROVER-EA: daar bezet het PSRAM GPIO16 en GPIO17, zodat printer-DATA (GPIO16) en de Ethernetklok (GPIO17) niet werken. Removable 98 mm-module. Twee losse sockets op de carrier.;https://www.olimex.com/Products/IoT/ESP32/ESP32-POE-ISO/open-source-hardware
 PCB THT;U3;TRACO POWER;TMR 1-0511;1;5;;;Zelf solderen;;;;https://www.lcsc.com/product-detail/C7362907.html
-PCB SMD;U4;Texas Instruments;THVD1500DR;1;5;C191014;Bevestigd in offerte;Y17 SMD;5;1,8193;;https://www.mouser.nl/c/?q=THVD1500DR
-PCB SMD;U7;UMW;6N137S;1;5;C5123515;Bevestigd in offerte;Y17 SMD;5;1,3725;;https://www.lcsc.com/product-detail/C5123515.html
-PCB SMD;U9, U10, U13;Texas Instruments;SN74AHCT125DR;3;15;C155176;Bevestigd in offerte;Y17 SMD;15;5,0162;KiCad-variant TI-buffers voor JLCPCB. Zie JLCPCB-rev1-5.;https://www.lcsc.com/product-detail/C155176.html
-PCB SMD;U11;Texas Instruments;SN74LVC1G07DBVR;1;5;C7829;Bevestigd in offerte;Y17 SMD;9;0,7493;;https://www.mouser.nl/c/?q=SN74LVC1G07DBVR
-PCB SMD;U12;Analog Devices;MAX40200AUK+T;1;5;C2649430;Bevestigd in offerte;Y17 SMD;5;3,2682;;https://www.mouser.nl/c/?q=MAX40200AUK%2BT
-PCB SMD;U14;Lite-On;LTV-817S-TA1;1;5;C125121;Bevestigd in offerte;Y17 SMD;9;0,8035;;https://www.mouser.nl/c/?q=LTV-817S-TA1
+PCB SMD;U4;Texas Instruments;THVD1500DR;1;5;C191014;Bevestigd in Y18-offerte 15-12-2026;Y18 SMD;5;1,8605;;https://www.mouser.nl/c/?q=THVD1500DR
+PCB SMD;U7;UMW;6N137S;1;5;C5123515;Bevestigd in Y18-offerte 15-12-2026;Y18 SMD;5;1,3752;;https://www.lcsc.com/product-detail/C5123515.html
+PCB SMD;U9, U10, U13;Texas Instruments;SN74AHCT125DR;3;15;C155176;Bevestigd in Y18-offerte 15-12-2026;Y18 SMD;15;5,0265;KiCad-variant TI-buffers voor JLCPCB. Zie JLCPCB-rev1-5.;https://www.lcsc.com/product-detail/C155176.html
+PCB SMD;U11;Texas Instruments;SN74LVC1G07DBVR;1;5;C7829;Bevestigd in Y18-offerte 15-12-2026;Y18 SMD;9;0,7464;;https://www.mouser.nl/c/?q=SN74LVC1G07DBVR
+PCB SMD;U12;Analog Devices;MAX40200AUK+T;1;5;C2649430;Bevestigd in Y18-offerte 15-12-2026;Y18 SMD;5;3,2748;;https://www.mouser.nl/c/?q=MAX40200AUK%2BT
+PCB SMD;U14;Lite-On;LTV-817S-TA1;1;5;C125121;Bevestigd in Y18-offerte 15-12-2026;Y18 SMD;9;0,8050;;https://www.mouser.nl/c/?q=LTV-817S-TA1
 Kabelstekker;J1;Weidmüller;1929930000;1;5;;;Los kopen;;;Uitneembare schroefstekker. Zwarte 7,62 mm voeding. Pin 1 GND, pin 2 +5 V.;https://eshop.weidmueller.com/en/bvz-7-62hp02180-sn-bk-bx/p/1929930000
 Kabelstekker;J3, J4, J5;Weidmüller;1502060000;3;15;;;Los kopen;;;J3 FRONT, J4 PRINTER, J5 DOWN. Uitneembare schroefstekker. Label de kabels. Alleen J3 en J2 samen aan de frontstrip, elk met 2,5 mm² voor plus en retour.;https://eshop.weidmueller.com/en/blt-5-08hc04180b-sn-or-bx/p/1502060000
 Kabelstekker;J2, J7, J8;Weidmüller;1501860000;3;15;;;Los kopen;;;Uitneembare schroefstekker. J8 potentiaalvrije knop, J7 cameracontact, J2 frontvoeding. Markeer en codeer. Gebruik op J2 2,5 mm² voor plus en retour.;https://eshop.weidmueller.com/en/blt-5-08hc02180b-sn-or-bx/p/1501860000
