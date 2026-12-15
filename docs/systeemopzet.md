@@ -6,7 +6,7 @@ De **Intel NUC7i3BNK met MemoryMachine** verzorgt de bediening, opnamen en afdru
 
 ![Systeemoverzicht van kiosk-pc, touchscreen, Canon EOS R50, DNP DS620, UniFi UMR, PhotoboothHub, drukknop en verlichting](schema/01-systeem.svg)
 
-**De aansluitnummers gelden voor PhotoboothHub 1.5 vanaf productieversie Y16. De actuele versie is Y18.** J2 voedt het einde van de frontstrip en J8 is de drukknop. Op de eerdere Y15-opdruk waren die nummers verwisseld. De kastfoto’s tonen een oudere hub en dienen hier als referentie voor de voedingen.
+**De aansluitnummers gelden voor PhotoboothHub 2.0 en zijn gelijk aan die van 1.5 vanaf Y16.** J2 voedt het einde van de frontstrip en J8 is de drukknop. Op de eerdere Y15-opdruk waren die nummers verwisseld. De kastfoto’s tonen een oudere hub en dienen hier als referentie voor de voedingen.
 
 | Apparaat | Verbinding met de Intel NUC | Verbinding met de hub |
 |---|---|---|
@@ -84,7 +84,7 @@ De netvoeding heeft vier aftakkingen. De DNP DS620 krijgt rechtstreeks netspanni
 |---|---|---|
 | Netvoeding | DNP DS620 en de drie voedingen hieronder | De printerstrip krijgt apart voeding via J4. |
 | Eltako | Canon EOS R50 via het schakelcontact COM–NC van J7 | Het kastlabel vermeldt `PSU 7.2VDC`. Op de keuzeschakelaar staat onder meer 7,5 V. De werkelijke uitgangsspanning is nog onbekend. |
-| [Phoenix Contact UNO POWER 2904375](https://www.phoenixcontact.com/en-pc/products/power-supply-unit-uno-ps-1ac-5dc-40w-2904375) · 5 V DC, 8 A, 40 W | PhotoboothHub 1.5 via J1, met frontstrip, printerstrip en onderlicht | De huidige voeding blijft in het schema. **40 W is onvoldoende voor alle leds op vol wit.** |
+| [Phoenix Contact UNO POWER 2904375](https://www.phoenixcontact.com/en-pc/products/power-supply-unit-uno-ps-1ac-5dc-40w-2904375) · 5 V DC, 8 A, 40 W | PhotoboothHub 2.0 via J1, met frontstrip, printerstrip en onderlicht | De huidige voeding blijft in het schema. **40 W is onvoldoende voor alle leds op vol wit.** |
 | [Phoenix Contact UNO POWER 2902999](https://www.phoenixcontact.com/en-ca/products/power-supply-uno-ps1ac12dc-55w-2902999) · 12 V DC, 4,6 A, 55 W | Intel NUC7i3BNK | **55 W ligt 10 W onder de vermogensgrens van de NUC.** De aansluiting van het scherm op deze voeding is nog onzeker. |
 
 De [Eltako SNT12U](https://www.eltako.com/fileadmin/downloads/en/_datasheets/Datasheet_SNT12U_3%2C3-12V%20DC-1A.pdf) heeft een stand voor 7,5 V. Het precieze model in de kast is nog te controleren.
@@ -119,7 +119,7 @@ Het [ontwerp van de hub](../ESP32-PhotoboothHub-PCB/README.md) rekent met **50 m
 
 ![Koppeling tussen de externe voedingsaansluitingen van de hub, de zekeringwaarden van het ontwerp en de gevolgen bij uitval](schema/06-zekeringen.svg)
 
-De zekeringwaarden van **revisie 1.5 (Y18)** zijn ontwerpwaarden voor de aansluitingen op de hub. De externe beveiligingen van de kast zijn nog onbekend.
+De zekeringwaarden van **revisie 2.0** zijn ontwerpwaarden voor de aansluitingen op de hub. De externe beveiligingen van de kast zijn nog onbekend.
 
 - **F2 geldt voor de twee frontkabels samen.** De verdeling over J3 en J2 kan ongelijk zijn.
 - **F3 hoort bij de printerstrip.** De DNP DS620 zelf heeft een eigen netaansluiting.
@@ -139,7 +139,7 @@ De zekeringwaarden van **revisie 1.5 (Y18)** zijn ontwerpwaarden voor de aanslui
 ## Bronnen en onderhoud
 
 - De [hubconfiguratie](../ESP32-PhotoboothHub/PhotoboothHub.yaml) legt de MQTT-opdrachten, wachttijden en aantallen leds vast.
-- De [aansluitgegevens van de hub](../ESP32-PhotoboothHub-PCB/README.md) en het [bovenaanzicht van de print](../ESP32-PhotoboothHub-PCB/docs/pcb-rev1-5-top.png) horen bij revisie 1.5.
+- De [aansluitgegevens van de hub](../ESP32-PhotoboothHub-PCB/README.md) en het [bovenaanzicht van de print](../ESP32-PhotoboothHub-PCB/docs/pcb-rev2-0-top.png) horen bij revisie 2.0.
 - De rolverdeling tussen pc, camera en printer volgt `docs/hardware.md`, `docs/lighting.md` en `docs/mqtt-spec.md` uit het MemoryMachine-project.
 
 Bewerk de tabbladen in [videobooth.drawio](schema/videobooth.drawio). Exporteer elk gewijzigd tabblad als SVG met dezelfde bestandsnaam in de map `schema`. De afbeeldingen hierboven gebruiken relatieve paden en werken ook lokaal.

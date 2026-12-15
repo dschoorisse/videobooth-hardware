@@ -1,6 +1,6 @@
-# Alternatieve inkoop voor PhotoboothHub 1.5
+# Alternatieve inkoop voor PhotoboothHub 2.0
 
-[Volledige stuklijst per print](../../docs/Bestel-BOM-rev1-5-BLZP.csv) · [FreeCAD met BLZP](Photobooth-DIN-met-PCB-rev1-5-BLZP.FCStd) · [Bambu A1](Photobooth-DIN-BLZP-A1.3mf) · [Los frame](Aansluitframe-BLZP.stl) · [STEP](Aansluitframe-BLZP.step) · [Pascontrole](pascontrole.txt)
+[Volledige stuklijst per print](../../docs/Bestel-BOM-rev2-0-BLZP.csv) · [FreeCAD met BLZP](Photobooth-DIN-met-PCB-rev1-5-BLZP.FCStd) · [Bambu A1](Photobooth-DIN-BLZP-A1.3mf) · [Los frame](Aansluitframe-BLZP.stl) · [STEP](Aansluitframe-BLZP.step) · [Pascontrole](pascontrole.txt)
 
 **Voor vijf prototypes adviseer ik de volgende sets.** De zeven oranje aansluitingen blijven uitneembare schroefstekkers. Neem bij elke oranje aansluiting zowel het aangegeven printdeel als de bijpassende kabelstekker. J1 blijft de zwarte 7,62 mm-voedingsaansluiting. Weidmüller vermeldt onderstaande paren expliciet als passend. De kolommen met artikelnummers verwijzen naar mogelijke distributeurs. Controleer actuele leverdatum, hoeveelheid en prijs voor Nederland. De voorraadwaarneming van 12 december 2026 is geen reservering.
 

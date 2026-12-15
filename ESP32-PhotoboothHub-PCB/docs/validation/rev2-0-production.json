@@ -1,0 +1,38 @@
+{
+  "revision": "2.0",
+  "baseline": "rev-1.6 (Y18)",
+  "sha256": {
+    "PhotoboothHub-2.0.kicad_pcb": "168e25021e069ea1a4dbcbef41429cfa02348fdb46764deb9d33fc5a98733f98",
+    "PhotoboothHub-2.0.kicad_pro": "5ef1a867f9ec7af01ad872991d2370626c3b339d695ffe2428e8e228a0c46894",
+    "PhotoboothHub-2.0.kicad_dru": "059becf779b2e74a57399dbb5ee3f17cef2278e5e08bd454e36e171cd3edf8f5",
+    "1_P1.kicad_sch": "784c72304d43aea3f783f9ce99a180d8ca081b50fc8224de605223fc3124cfdf",
+    "2_P2.kicad_sch": "923819b70cbef37fbac172a116a241f1ee8b86343f29719ccb664f3ab897d143",
+    "PhotoboothHub-2.0.kicad_sch": "105abd11ae73d56131c4c338012a00b0a7c026ec9f866e1e3a484b6b02bb1cc7",
+    "DMXFixes.kicad_sym": "9555bfe14618ec193439df1745877c6724cf0c4b0425dd38c57afe06012f85a3",
+    "JLCPCB/PhotoboothHub-2.0.zip": "ace1209b446e2599d42b5be1d609c436f0d2a4b340eb6d2f3e237029d2605ce7",
+    "JLCPCB/BOM.csv": "3d26b6fd616baece23ac4a669679fbce55bc8a21e6c0ebb673ce6fa6ad5c9286",
+    "JLCPCB/CPL.csv": "f8a8fa17d18da603a7b2935afbb4e10a08dcda6c39174f50f2f747aac7899ee7",
+    "Photobooth.pretty/Fuse_0470_1206.kicad_mod": "068714fc5ba0982746615deedc1702c8e46754f2bae8036385af12eead1e1616",
+    "Photobooth.pretty/Weidmueller_SL_5.08HC_02_180B_4.5SN_2445180000.kicad_mod": "540177fb0a0663c20e18992b45523c9d36c67933d148fc79ea949a297af21918",
+    "Photobooth.pretty/Weidmueller_SL_5.08HC_03_180B_4.5SN_2496200000.kicad_mod": "43f4fee49c604a3ae28c785e9a157a4bfd672536560b832af32ab0a99366eb15",
+    "Photobooth.pretty/Weidmueller_SL_5.08HC_04_180B_4.5SN_2496210000.kicad_mod": "6f041a094dbe59409da773458364aa0c66eecae62dad3827c1bd3b1b15b45546",
+    "Photobooth.pretty/Weidmueller_SL_5.08HC_04_180B_4.5SN_2496210000_Rev14_J4_J5.kicad_mod": "d7b787c339fa02b02323933ad552fb68763dae4d76af0299fd3429070e9ef8a8",
+    "Photobooth.pretty/Weidmueller_SV_7.62HP_02_180G_1930600000.kicad_mod": "bc83b63074053e83f2fa2fc39f3db65630943fd93ee9aec9d333cfb0405cdccc"
+  },
+  "compared_files": [
+    "PhotoboothHub-2.0-B_Cu.gbl",
+    "PhotoboothHub-2.0-B_Mask.gbs",
+    "PhotoboothHub-2.0-B_Silkscreen.gbo",
+    "PhotoboothHub-2.0-Edge_Cuts.gm1",
+    "PhotoboothHub-2.0-F_Cu.gtl",
+    "PhotoboothHub-2.0-F_Mask.gts",
+    "PhotoboothHub-2.0-F_Paste.gtp",
+    "PhotoboothHub-2.0-F_Silkscreen.gto",
+    "PhotoboothHub-2.0-NPTH.drl",
+    "PhotoboothHub-2.0-PTH.drl"
+  ],
+  "changed_files": [
+    "PhotoboothHub-2.0-F_Silkscreen.gto"
+  ],
+  "ignored": "Project ID, timestamps, line endings and whitespace"
+}

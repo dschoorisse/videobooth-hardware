@@ -1,4 +1,4 @@
-# DIN-behuizing voor PhotoboothHub 1.5
+# DIN-behuizing voor PhotoboothHub 2.0
 
 Open [de complete montage](Photobooth-DIN-met-PCB-rev1-5.FCStd) voor de oriëntatie. De [parametrische behuizing](Photobooth-DIN.FCStd) en [Bambu A1-printset](Photobooth-DIN-A1.3mf) horen bij de uitgelijnde bovenste rij van Y17 en Y18. De basis, het deksel en de [twee losse DIN-clips](DIN-clips-A1.3mf) zijn ongewijzigd. Als deze al geprint zijn, volstaat plaat 2 met het nieuwe frame. Een oud frame voor de verspringende rij belemmert de bovenste stekkers.
 
@@ -38,7 +38,7 @@ Gebruik de aparte [3MF voor twee clips](DIN-clips-A1.3mf) of print de [STL](DIN-
 
 Open het [3MF-project voor de Bambu Lab A1](Photobooth-DIN-A1.3mf) als project in Bambu Studio. Plaat 1 bevat de basis en het deksel. Plaat 2 bevat het aansluitframe. Het profiel gebruikt een 0,4 mm nozzle, Generic PETG, Textured PEI Plate, 0,20 mm lagen, vier wanden en automatische ondersteuning. Controleer de printtijd en het verbruik in de slicer voor dit aangepaste frame. Kies in de slicer het daadwerkelijk geplaatste filament en de bouwplaat.
 
-De [bestel-BOM](../docs/Bestel-BOM-rev1-5.csv) bevat de geprinte clips, inserts, schroeven en elektronica. Voor de behuizing heb je een soldeerbout met M3-insertpunt, een 2,5 mm inbussleutel voor de M3-cilinderschroeven en een 10IP-bit voor de geselecteerde PCB-schroeven nodig. Gebruik hetzelfde bit voor de vier clipschroeven.
+De [bestel-BOM](../docs/Bestel-BOM-rev2-0.csv) bevat de geprinte clips, inserts, schroeven en elektronica. Voor de behuizing heb je een soldeerbout met M3-insertpunt, een 2,5 mm inbussleutel voor de M3-cilinderschroeven en een 10IP-bit voor de geselecteerde PCB-schroeven nodig. Gebruik hetzelfde bit voor de vier clipschroeven.
 
 1. Print op 100%. De basis ligt met de railzijde op het bed. Het aansluitframe en luik liggen met de zichtzijde op het bed. PETG, 0,2 mm laaghoogte en vier omtrekken zijn een uitgangspunt voor de proefprint. Controleer in de slicer de ondersteuning onder de twee smalle oplegranden en de insertbussen van het frame. De luikspeling is 0,4 mm rondom.
 2. Schroef beide DIN-clips in dezelfde richting op de basis. Plaats vier M3-inserts vlak in de hoekpalen van de basis en twee in de bussen van het frame, vanaf de zijde waar het luik op rust. De insertboringen zijn 7 mm diep.

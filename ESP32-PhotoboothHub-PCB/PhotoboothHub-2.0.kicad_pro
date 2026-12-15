@@ -492,7 +492,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "PhotoboothHub-1.5.kicad_pro",
+    "filename": "PhotoboothHub-2.0.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -780,8 +780,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "PhotoboothHub-1.5.kicad_sch",
-        "name": "PhotoboothHub-1.5",
+        "filename": "PhotoboothHub-2.0.kicad_sch",
+        "name": "PhotoboothHub-2.0",
         "uuid": "00000000-0000-0000-0000-000000000000"
       }
     ],

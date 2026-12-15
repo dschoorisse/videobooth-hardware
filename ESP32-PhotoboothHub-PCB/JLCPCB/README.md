@@ -1,6 +1,8 @@
-# PhotoboothHub 1.5 bij JLCPCB
+# PhotoboothHub 2.0 bij JLCPCB
 
-**De bestanden in deze map zijn PhotoboothHub-1.5_Y18 van 15 december 2026. Y18 staat sinds 15 december 2026 in het winkelmandje van JLCPCB. JLCPCB noemt de regel daar PhotoboothHub-1.5_Y20 (Y20-2515444A). Er is niets besteld.** JLCPCB kent dat volgnummer zelf toe. Het wijkt daarom af van de naam Y18 in deze documentatie. Y17 is op 15 december 2026 uit het mandje verwijderd. De onderdelen en de plaatsingspreview van Y18 zijn gecontroleerd. Zie Productievrijgave. Gebruik bij een nieuwe upload de [productie-zip](PhotoboothHub-1.5.zip), [BOM.csv](BOM.csv) en [CPL.csv](CPL.csv) en loop die lijst opnieuw na.
+Gebruik voor **HW Rev 2.0** de [productie-zip](PhotoboothHub-2.0.zip), [BOM.csv](BOM.csv) en [CPL.csv](CPL.csv). De bestaande winkelmandregel PhotoboothHub-1.5_Y20 heeft nog de oude opdruk. Upload 2.0 apart en controleer de plaatsingspreview opnieuw.
+
+## Historie van de vorige uitvoering
 
 **Wat Y18 wijzigt ten opzichte van Y17.** De 25 soldeergaten van J1 t/m J8 zijn nominaal 1,50 mm. R40 en R41 (560 Ω, C23204) zijn toegevoegd voor de DMX-rustinstelling. R39 en C22 zijn lege plaatsen en staan daarom niet in BOM en CPL. De opdruk is groter en bij U2 staat **ESP32-POE-ISO: WROOM ONLY, NO WROVER**. De printcontour, de connectorposities en de 53 bestaande plaatsingen zijn gelijk gebleven.
 
@@ -10,9 +12,9 @@
 
 **Controleer de rij van J2 t/m J5.** De nieuwe versie is in de JLCPCB-preview herkenbaar aan veertien gaten op één lijn, 6,00 mm vanaf de bovenrand. De opdruk zit onder de stekkers. Van links naar rechts staat er J2 FRONT AUX, J3 FRONT, J4 PRINTER en J5 DOWN. J8 BUTTON zit linksonder. Ten opzichte van Y16 zijn in Y17 de twaalf aansluitgaten van J3, J4 en J5 verplaatst. Y18 houdt die posities aan. Gebruik de [actuele montagetekening](../enclosure/Pascontrole-PhotoboothHub-1-5.pdf) en het [nieuwe frame](../enclosure/README.md).
 
-De [productie-zip](PhotoboothHub-1.5.zip) bevat acht Gerberlagen en aparte PTH- en NPTH-boorbestanden. [BOM.csv](BOM.csv) en [CPL.csv](CPL.csv) zijn de bestanden voor de TI-uitvoering. Y18 heeft **24 codes voor 55 SMD-posities** per print. Bij het uploaden op 15 december 2026 herkende JLCPCB 24 van de 24 codes en bevestigde het alle 24 uit eigen voorraad, zonder tekortmelding. Twaalf codes zijn basisonderdelen en twaalf zijn Extended. De 24e code ten opzichte van Y17 is C23204 voor R40 en R41, een basisonderdeel. Alle vijf de printen worden aan de bovenkant geassembleerd. [Voorraad en inkoop](Voorraad-en-inkoop.csv) bevat de aantallen en prijzen uit de Y18-offerte inclusief door JLCPCB gerekend toeslagmateriaal, en de apart te bestellen onderdelen van de BLT-uitvoering.
+De [productie-zip](PhotoboothHub-2.0.zip) bevat acht Gerberlagen en aparte PTH- en NPTH-boorbestanden. [BOM.csv](BOM.csv) en [CPL.csv](CPL.csv) zijn de bestanden voor de TI-uitvoering. Y18 heeft **24 codes voor 55 SMD-posities** per print. Bij het uploaden op 15 december 2026 herkende JLCPCB 24 van de 24 codes en bevestigde het alle 24 uit eigen voorraad, zonder tekortmelding. Twaalf codes zijn basisonderdelen en twaalf zijn Extended. De 24e code ten opzichte van Y17 is C23204 voor R40 en R41, een basisonderdeel. Alle vijf de printen worden aan de bovenkant geassembleerd. [Voorraad en inkoop](Voorraad-en-inkoop.csv) bevat de aantallen en prijzen uit de Y18-offerte inclusief door JLCPCB gerekend toeslagmateriaal, en de apart te bestellen onderdelen van de BLT-uitvoering.
 
-Voor de **doorsteekcomponenten** kun je kiezen tussen de twee [inkoopopties](../README.md). De connectoren, kabelstekkers, losse zekeringen, sockets en Olimex-module zijn niet inbegrepen. Voor de [alternatieve BLZP-bestelstuklijst](../docs/Bestel-BOM-rev1-5-BLZP.csv) geldt exact dezelfde JLCPCB-opdracht.
+Voor de **doorsteekcomponenten** kun je kiezen tussen de twee [inkoopopties](../README.md). De connectoren, kabelstekkers, losse zekeringen, sockets en Olimex-module zijn niet inbegrepen. Voor de [alternatieve BLZP-bestelstuklijst](../docs/Bestel-BOM-rev2-0-BLZP.csv) geldt exact dezelfde JLCPCB-opdracht.
 
 **Olimex-module: uitsluitend WROOM.** Koop ESP32-POE-ISO, -IND, -EA, -EA-IND, -16MB, -16MB-IND of -EA-16MB. Koop nooit ESP32-POE-ISO-WROVER of -WROVER-EA. Daar bezet het PSRAM GPIO16 en GPIO17, zodat de printerstrip en Ethernet niet werken. Zie de [uitleg in de hoofd-README](../README.md).
 
@@ -34,18 +36,18 @@ Exclusief verzending, eventuele belastingen en alles wat je apart monteert. De c
 
 ## Productievrijgave
 
-- Vergelijk de opdruk **HW Rev 1.5**, **J2 FRONT AUX**, **J8 BUTTON**, J1 met vier soldeergaten en één centreergat, en de onderste rij met 2, 2 en 3 contacten. De 25 connectorgaten zijn in Y18 nominaal 1,50 mm. Met de standaardtolerantie wordt het afgewerkte gat 1,42 tot 1,63 mm. Zie de [toelichting bij de boormaten](../README.md).
+- Vergelijk de opdruk **HW Rev 2.0**, **J2 FRONT AUX**, **J8 BUTTON**, J1 met vier soldeergaten en één centreergat, en de onderste rij met 2, 2 en 3 contacten. De 25 connectorgaten zijn in Y18 nominaal 1,50 mm. Met de standaardtolerantie wordt het afgewerkte gat 1,42 tot 1,63 mm. Zie de [toelichting bij de boormaten](../README.md).
 - De 53 bestaande plaatsen, footprints, rotaties en onderdeelkeuzes zijn in Y18 regel voor regel gelijk aan Y17 en daarmee aan de gecorrigeerde Y14-bestanden. Nieuw zijn R40 op 103,0 / 118,0 mm en R41 op 105,6 / 126,9 mm, beide 0603 zonder polariteit en met hoek 0. De hoekcorrecties uit Y14 zitten al in de CPL. Pas ze niet nogmaals toe. De printcontour is gelijk gebleven. De pastalaag heeft openingen voor R40 en R41 en ook voor de lege plaatsen R39 en C22.
 - **R39 en C22 moeten in de preview leeg blijven.** R39 ligt links van J6 en C22 rechts naast U4. Ze staan niet in BOM en CPL. Er komt wel soldeerpasta op hun pads. Dat is onschadelijk. In de Y18-preview van 15 december 2026 zijn beide plaatsen leeg.
-- **Polariteit in de Y18-preview gecontroleerd op 15 december 2026.** In de plaatsingspreview van JLCPCB, in componentaanzicht met Ethernet rechts, staat de pin 1-markering van U4 linksonder en van U7, U9, U10, U11, U12, U13, U14 en Q1 linksboven. D1, D3 en D4 hebben de plus rechts. D2 heeft de plus boven en de kathodestreep onder. C7 en C14–C16 hebben de plus links en de zwarte minstreep rechts. Dat is gelijk aan de print. R40 en R41 liggen op hun pads. In de viewer is niets verschoven of gedraaid. JLCPCB noemt deze preview alleen ter referentie. Loop dezelfde lijst nog één keer na in de definitieve plaatsingstekening die JLCPCB na het bestellen ter goedkeuring voorlegt, samen met het [schema](../docs/PhotoboothHub-rev1-5.pdf).
+- **Polariteit in de Y18-preview gecontroleerd op 15 december 2026.** In de plaatsingspreview van JLCPCB, in componentaanzicht met Ethernet rechts, staat de pin 1-markering van U4 linksonder en van U7, U9, U10, U11, U12, U13, U14 en Q1 linksboven. D1, D3 en D4 hebben de plus rechts. D2 heeft de plus boven en de kathodestreep onder. C7 en C14–C16 hebben de plus links en de zwarte minstreep rechts. Dat is gelijk aan de print. R40 en R41 liggen op hun pads. In de viewer is niets verschoven of gedraaid. JLCPCB noemt deze preview alleen ter referentie. Loop dezelfde lijst nog één keer na in de definitieve plaatsingstekening die JLCPCB na het bestellen ter goedkeuring voorlegt, samen met het [schema](../docs/PhotoboothHub-rev2-0.pdf).
 
 ### Exportcontrole herhalen
 
-De [controlelijst met SHA-256](../docs/validation/rev1-5-production.json) hoort bij de Y18-bestanden. Voer de volgende opdrachten uit in de projectmap met KiCad 10.0.8 en een lege vergelijkingsmap.
+De [controlelijst met SHA-256](../docs/validation/rev2-0-production.json) hoort bij de 2.0-bestanden. Voer de volgende opdrachten uit in de projectmap met KiCad 10.0.8 en een lege vergelijkingsmap.
 
 ```powershell
-kicad-cli pcb export gerbers --no-x2 --subtract-soldermask -o vergelijking/ -l F.Cu,B.Cu,F.Paste,F.Silkscreen,B.Silkscreen,F.Mask,B.Mask,Edge.Cuts PhotoboothHub-1.5.kicad_pcb
-kicad-cli pcb export drill --excellon-separate-th -o vergelijking/ --format excellon --excellon-units mm --excellon-zeros-format decimal PhotoboothHub-1.5.kicad_pcb
+kicad-cli pcb export gerbers --no-x2 --subtract-soldermask -o vergelijking/ -l F.Cu,B.Cu,F.Paste,F.Silkscreen,B.Silkscreen,F.Mask,B.Mask,Edge.Cuts PhotoboothHub-2.0.kicad_pcb
+kicad-cli pcb export drill --excellon-separate-th -o vergelijking/ --format excellon --excellon-units mm --excellon-zeros-format decimal PhotoboothHub-2.0.kicad_pcb
 ```
 
 Vergelijk de acht Gerbers en de twee boorbestanden met de inhoud van de zip. De vergelijking laat exporttijdstippen, lege regels en omliggende witruimte buiten beschouwing. Het extra KiCad-jobbestand hoort niet in deze zip.

@@ -4,7 +4,7 @@
 	(generator_version "10.0")
 	(uuid "a820ca40-cdf6-4a8a-90b6-5dcff5b2cfde")
 	(paper "User" 330.2 235)
-	(title_block (title "Photobooth Hub - Controller and lighting") (date "2026-12-15") (rev "1.5"))
+	(title_block (title "Photobooth Hub - Controller and lighting") (date "2026-12-15") (rev "2.0"))
 	(lib_symbols
 		(symbol "PhotoboothPower:Keystone_3568_MINI"
 			(exclude_from_sim no)
@@ -6254,7 +6254,7 @@
 			(uuid "af240c9e-4919-458f-a1ae-211da8bdeab8")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "#PWR0001")
 					(unit 1)
@@ -6378,7 +6378,7 @@
 		(pin "1" (uuid "f8f5b9bd-02b6-471c-b26e-24857c4bd640"))
 		(pin "2" (uuid "31c1a77a-6047-4298-8ecf-ff507c84f862"))
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4" (reference "F3") (unit 1))
 			)
 		)
@@ -6452,7 +6452,7 @@
 			(uuid "d1b8154d-0068-4039-bf56-b11aaec9b384")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "#PWR0002")
 					(unit 1)
@@ -6622,7 +6622,7 @@
 			(uuid "20f98250-1f36-4881-a87c-57f679afe421")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "C16")
 					(unit 1)
@@ -6758,7 +6758,7 @@
 			(uuid "9a87c0cd-f0e6-43f8-acef-d10bd9f9503f")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "R22")
 					(unit 1)
@@ -6835,7 +6835,7 @@
 			(uuid "4fa71391-8884-4e9e-a606-9102226eba9b")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "#PWR0003")
 					(unit 1)
@@ -6912,7 +6912,7 @@
 			(uuid "6c4c3596-38a5-4a09-b142-efb584f39ea6")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "#PWR0004")
 					(unit 1)
@@ -7048,7 +7048,7 @@
 			(uuid "4c12ef2f-f990-4392-b584-9abe9a442752")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "R18")
 					(unit 1)
@@ -7125,7 +7125,7 @@
 			(uuid "64f6f672-fa3b-4a43-a96f-32176980a83d")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "#PWR0005")
 					(unit 1)
@@ -7249,7 +7249,7 @@
 		(pin "2" (uuid "b11c346e-d3ff-41b0-a696-2a6def9872b2"))
 		(pin "1" (uuid "fbdc2f7d-1b7b-43ef-857d-e6ce0d24161b"))
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4" (reference "F1") (unit 1))
 			)
 		)
@@ -7370,7 +7370,7 @@
 		(pin "1" (uuid "abb93fea-56f3-4cf5-abcc-7674bdb20b10"))
 		(pin "2" (uuid "f957cd89-582a-4f6b-a761-ba3128fd98a4"))
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4" (reference "F4") (unit 1))
 			)
 		)
@@ -7444,7 +7444,7 @@
 			(uuid "6ec8b76e-c99b-40f6-88e8-f5b0d850f4e2")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "#PWR0006")
 					(unit 1)
@@ -7567,7 +7567,7 @@
 			(uuid "eaedb40c-e676-431a-9010-b04aa485dc18")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "JP1")
 					(unit 1)
@@ -7701,7 +7701,7 @@
 		(pin "3" (uuid "27b3af99-1661-4c6e-8699-517f32ad63d3"))
 		(pin "4" (uuid "2d81bd62-10d5-4d80-98f3-4d819a8a8399"))
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4" (reference "J3") (unit 1))
 			)
 		)
@@ -7776,7 +7776,7 @@
 			(uuid "3e06b8d3-3082-4fdd-a20d-2252abd9919f")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "#FLG101")
 					(unit 1)
@@ -7932,7 +7932,7 @@
 			(uuid "c4128204-3a13-49da-b0d5-f7dba35b94b3")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "C20")
 					(unit 1)
@@ -8115,7 +8115,7 @@
 			(uuid "28d5389b-38c9-436b-95c1-7f0326840b5d")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "U9")
 					(unit 1)
@@ -8272,7 +8272,7 @@
 		(pin "2" (uuid "c621b67e-097d-4038-822d-be2123e9e51e"))
 		(pin "3" (uuid "4452e87f-8d78-44ef-84cf-016c3572ca29"))
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4" (reference "J4") (unit 1))
 			)
 		)
@@ -8401,7 +8401,7 @@
 		(pin "2" (uuid "ee3adba1-92f5-49e8-b7c7-9b179f3d3607"))
 		(pin "1" (uuid "77ba3680-1a71-4d50-92a5-1ad125e48534"))
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4" (reference "J8") (unit 1))
 			)
 		)
@@ -8554,7 +8554,7 @@
 			(uuid "a9cb8964-0891-408a-ab2d-a72ae1541acb")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "C19")
 					(unit 1)
@@ -8631,7 +8631,7 @@
 			(uuid "f2f0e144-67aa-4b93-a452-c2ed7a173f21")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "#PWR0007")
 					(unit 1)
@@ -8767,7 +8767,7 @@
 			(uuid "12f177a1-b6e0-4955-b39a-b8104f85b256")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "R20")
 					(unit 1)
@@ -8903,7 +8903,7 @@
 			(uuid "51ab6363-e9cc-4e19-afd4-9ff19934c4ee")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "C8")
 					(unit 1)
@@ -9039,7 +9039,7 @@
 			(uuid "1594498b-e02a-478a-b524-df9521f06f35")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "R17")
 					(unit 1)
@@ -9163,7 +9163,7 @@
 		(pin "2" (uuid "801a5e64-ef84-4cc8-86ed-e9093c0dfd74"))
 		(pin "1" (uuid "52f72e1d-ee1e-476d-98a1-c86093e3d0c0"))
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4" (reference "F2") (unit 1))
 			)
 		)
@@ -9330,7 +9330,7 @@
 			(uuid "636e2afc-7791-4cfd-9b12-328d78a671f3")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "C15")
 					(unit 1)
@@ -9407,7 +9407,7 @@
 			(uuid "2817241d-e3fe-46d0-bcb5-75d94764d109")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "#PWR0008")
 					(unit 1)
@@ -9484,7 +9484,7 @@
 			(uuid "cf4f4076-e22a-4aa0-b875-016a6a35bdf8")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "#PWR0009")
 					(unit 1)
@@ -9620,7 +9620,7 @@
 			(uuid "6dc487e5-1b54-4a5f-9797-d111798a8c37")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "R16")
 					(unit 1)
@@ -9756,7 +9756,7 @@
 			(uuid "8adf0239-01ae-4f60-9089-f84fbd6be54a")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "R19")
 					(unit 1)
@@ -9833,7 +9833,7 @@
 			(uuid "4daa0d37-56b3-4235-88f8-1f9798302f56")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "#PWR0011")
 					(unit 1)
@@ -9910,7 +9910,7 @@
 			(uuid "a12eabe8-d46c-4810-b424-aa68653a8e69")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "#PWR0012")
 					(unit 1)
@@ -10047,7 +10047,7 @@
 			(uuid "aace8612-7631-4430-bf1e-f5368fb9d0dc")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "R27")
 					(unit 1)
@@ -10217,7 +10217,7 @@
 			(uuid "1fff75b7-bd79-4627-b616-a69102908dea")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "C7")
 					(unit 1)
@@ -10295,7 +10295,7 @@
 			(uuid "fd672418-d230-4fba-8d24-54528e529f70")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "#PWR0013")
 					(unit 1)
@@ -10372,7 +10372,7 @@
 			(uuid "28e50bb7-ef95-4a91-b2bd-8d0147aa82ab")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "#PWR0014")
 					(unit 1)
@@ -10449,7 +10449,7 @@
 			(uuid "65cfa08a-dde9-4dcb-80f5-31abd0aac120")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "#PWR0015")
 					(unit 1)
@@ -10585,7 +10585,7 @@
 			(uuid "dfc87b93-ff95-47bf-a3ea-780e43243994")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "R21")
 					(unit 1)
@@ -10717,7 +10717,7 @@
 			(uuid "76b84cc6-6250-4b5a-bfac-c9e4b5ce8b4c")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "U12")
 					(unit 1)
@@ -10887,7 +10887,7 @@
 			(uuid "e3c6e61d-5783-4d3c-abee-3504fb5113b5")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "D1")
 					(unit 1)
@@ -11088,7 +11088,7 @@
 			(uuid "f97056af-c52f-47f3-90b4-98786d7adec9")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "U2")
 					(unit 1)
@@ -11165,7 +11165,7 @@
 			(uuid "d5c5853b-7d05-4aa7-876d-c14a30905436")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "#PWR0016")
 					(unit 1)
@@ -11301,7 +11301,7 @@
 			(uuid "3cb9694d-1a7c-4f37-bbf4-eb24fa24d55e")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "C9")
 					(unit 1)
@@ -11379,7 +11379,7 @@
 			(uuid "1c8b73b1-6a25-4199-9c40-6d6c1c1ada1e")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "#FLG102")
 					(unit 1)
@@ -11562,7 +11562,7 @@
 			(uuid "52c8f615-84f0-4b0f-8fa1-4289a48b3a2a")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "U10")
 					(unit 1)
@@ -11755,7 +11755,7 @@
 			(uuid "0aefce67-8cf5-4bc8-a2a5-614047b7dc29")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "C14")
 					(unit 1)
@@ -11832,7 +11832,7 @@
 			(uuid "42731bb6-b186-4d49-bb81-5997b61f630f")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "#PWR0018")
 					(unit 1)
@@ -11964,7 +11964,7 @@
 		(pin "1" (uuid "5336e855-8b82-44ac-8153-fb0a4a7697a1"))
 		(pin "2" (uuid "831b0d08-f7c0-4642-80ca-6db5e0e26173"))
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4" (reference "J1") (unit 1))
 			)
 		)
@@ -12095,7 +12095,7 @@
 		(pin "3" (uuid "cedb3da7-922f-4885-8f49-d7d697180659"))
 		(pin "4" (uuid "0390d683-d4b5-4753-b7d6-bd59b206cf8d"))
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4" (reference "J5") (unit 1))
 			)
 		)
@@ -12203,7 +12203,7 @@
 			(uuid "1dcf9e27-16aa-4fa8-b926-4e3c657239ee")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "#FLG103")
 					(unit 1)
@@ -12314,7 +12314,7 @@
 			(uuid "0473df63-2244-4195-930b-ce7f0056268a")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "#FLG104")
 					(unit 1)
@@ -12625,7 +12625,7 @@
 			(uuid "61b931fe-096b-4114-bf2a-d0d1a2287384")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "U13")
 					(unit 1)
@@ -13127,7 +13127,7 @@
 			(uuid "ca57971f-a53e-4eea-8e21-ab20b8a9115a")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "C21")
 					(unit 1)
@@ -13266,7 +13266,7 @@
 			(uuid "d3b269d4-78ae-4d24-ae2e-994d04e6df6a")
 		)
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "#FLG105")
 					(unit 1)
@@ -13431,7 +13431,7 @@
 		(pin "1" (uuid "c88b2a7a-dbdc-4a90-b22c-6a6b0abb5f75"))
 		(pin "2" (uuid "75c3042a-82bd-4819-b0c3-677fcca4249a"))
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4" (reference "J2") (unit 1))
 			)
 		)
@@ -13617,7 +13617,7 @@
 		(pin "2" (uuid "2d1b5a1b-95dd-5258-998a-a559ea28b84f"))
 		(pin "1" (uuid "49569d9a-506e-58f2-9c95-13a464818907"))
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4" (reference "F5") (unit 1))
 			)
 		)
@@ -13722,7 +13722,7 @@
 		(pin "2" (uuid "91b2ce93-8ba7-57fa-99be-c15fe2380c29"))
 		(pin "1" (uuid "d79c711e-0672-5638-83e8-792f554154f1"))
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "R32")
 					(unit 1)
@@ -13834,7 +13834,7 @@
 		(pin "1" (uuid "bd1d86d0-7fb4-574c-9b72-2e45b520b9ac"))
 		(pin "2" (uuid "0c8c3a89-820c-581c-bc92-f703c9d31493"))
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4" (reference "D4") (unit 1))
 			)
 		)
@@ -13909,7 +13909,7 @@
 		)
 		(pin "1" (uuid "74f7f92e-b960-5abc-988c-15720c3fab51"))
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "#FLG106")
 					(unit 1)
@@ -14007,7 +14007,7 @@
 		(pin "1" (uuid "06f09ed9-f9b7-5396-b96e-4451e85e10f4"))
 		(pin "2" (uuid "5247e8dd-825a-5469-8c80-ac370278cd06"))
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "R33")
 					(unit 1)
@@ -14121,7 +14121,7 @@
 		(pin "1" (uuid "9c4cf376-2a11-5f1e-87e3-1a820c095592"))
 		(pin "2" (uuid "29e84077-7707-5edb-991a-27703332a721"))
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "R34")
 					(unit 1)
@@ -14235,7 +14235,7 @@
 		(pin "1" (uuid "753bf08a-f410-5190-af74-4b9c9e723b2d"))
 		(pin "2" (uuid "93650f0c-c8bc-5239-adc4-47ca27258795"))
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "R35")
 					(unit 1)
@@ -14349,7 +14349,7 @@
 		(pin "1" (uuid "ecf19c7a-166c-5c13-9fdf-01ea6720be93"))
 		(pin "2" (uuid "b6dc10d0-413d-5000-bf26-3729ba30567f"))
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "R36")
 					(unit 1)
@@ -14463,7 +14463,7 @@
 		(pin "1" (uuid "1be09cb0-b880-5984-be44-cdec07c5cbe5"))
 		(pin "2" (uuid "2d9263c6-7e9d-5a5e-bffa-23ca633c7f07"))
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "R37")
 					(unit 1)
@@ -14582,7 +14582,7 @@
 		(pin "1" (uuid "59bb8fa3-bd47-57cf-aa16-c95ac020e397"))
 		(pin "2" (uuid "a962155b-0d70-52e5-b940-658f9b8a5d6a"))
 		(instances
-			(project "PhotoboothHub-1.5"
+			(project "PhotoboothHub-2.0"
 				(path "/1a06e780-7284-4b2d-8d1d-452e4ee14a37/2f3692dd-5578-416b-b523-c1cbab56c6b4"
 					(reference "R38")
 					(unit 1)

@@ -10,7 +10,7 @@
 	(title_block
 		(title "Photobooth Hub")
 		(date "2026-12-15")
-		(rev "1.5")
+		(rev "2.0")
 	)
 	(layers
 		(0 "F.Cu" signal)
@@ -22397,7 +22397,7 @@
 			)
 		)
 	)
-	(gr_text "HW Rev 1.5"
+	(gr_text "HW Rev 2.0"
 		(at 51 99.8 0)
 		(layer "F.SilkS")
 		(uuid "682b8bb0-94ce-4901-b43f-5250cb2a1601")
@@ -22430,7 +22430,7 @@
 			)
 		)
 	)
-	(gr_text "PhotoboothHub 1.5"
+	(gr_text "PhotoboothHub 2.0"
 		(at 67 17 0)
 		(layer "Dwgs.User")
 		(uuid "3c8279d8-3dc8-4fd0-be66-615e1372ffd8")
