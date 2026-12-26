@@ -89,6 +89,8 @@ Controleer de aderafwerking vóór het bedraden. De [BLT-specificaties](https://
 
 ## Controle van de soldeervlakken in 2.1
 
+[Bekijk de vijf vergelijkingen van 2.0 en 2.1](docs/review-2-1/README.md) · [C8, R20 en U4 naast elkaar](docs/review-2-1/01-jlcpcb.png) · [Hele print en opdruk](docs/review-2-1/05-overzicht.png)
+
 Bij 2.0 zag JLCPCB te weinig soldeer op onder meer C8, R20 en U4. Tijdens het solderen vloeide tin in de via’s. De fabriek meldde geen koude soldeerverbindingen of onderbrekingen. De foto’s tonen een deel van de aansluitingen. De geometrische controle van de productie-zip vond twaalf boringen in soldeervlakken, verdeeld over elf onderdelen. Dat is geen telling van defecte verbindingen.
 
 | Groep | Pads met een via in 2.0 |
