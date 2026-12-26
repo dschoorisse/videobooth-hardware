@@ -1,4 +1,24 @@
-# PhotoboothHub 2.0 bij JLCPCB
+# PhotoboothHub 2.1 bij JLCPCB
+
+**Voor de volgende serie** gebruik je [PhotoboothHub-2.1.zip](PhotoboothHub-2.1.zip), [BOM.csv](BOM.csv) en [CPL.csv](CPL.csv). De 24 BOM-regels en 55 plaatsingen van de TI-uitvoering zijn gelijk gebleven. Controleer in de fabrieksvoorvertoning de opdruk **HW Rev 2.1**, de soldeervlakken bij C8, R20 en U4 en de polariteit van de onderdelen. R39 en C22 blijven leeg. De controle van de vorige serie geldt alleen voor die serie.
+
+## Exportcontrole voor 2.1
+
+Maak vanuit de projectmap met KiCad 10 en Python 3.9 of hoger een nieuwe set in een lege map. De [exportopdracht](../tools/build_jlcpcb.py) stopt bij ERC- of DRC-meldingen, ontbrekende ontwerpregels of een afgekeurde productie-zip. De opdracht overschrijft geen bestaande zip. Gebruik zo nodig `--cli` met het pad naar `kicad-cli.exe`.
+
+```powershell
+python tools/build_jlcpcb.py PhotoboothHub-2.1.kicad_pro vergelijking
+```
+
+Je kunt een bestaande zip ook los controleren. De [via-controle](../tools/check_vias.py) koppelt de via’s uit het PTH-boorbestand aan de koperringen en vergelijkt de SMD-pads met het masker en de pastalaag. De controle is bedoeld voor deze print met uitsluitend SMD-plaatsingen op de bovenzijde en 1-op-1 openingen in masker en pasta.
+
+```powershell
+python tools/check_vias.py JLCPCB/PhotoboothHub-2.1.zip
+```
+
+De [controlelijst van 2.1](../docs/validation/rev2-1-production.json) bevat de uitkomsten. De controle moet slagen voor 2.1. Als tegenproef geeft hetzelfde commando met `PhotoboothHub-2.0.zip` exitcode 1. In die zip liggen twaalf boorgaten in SMD-pads en nog zeventien combinaties van een pad en een via onder de gekozen afstandsgrenzen. Zie de [toelichting bij de print](../README.md#controle-van-de-soldeervlakken-in-21).
+
+## Productiearchief 2.0
 
 **HW Rev 2.0 is geproduceerd.** Git-tag `rev-2.0` markeert de productieversie in commit `3d44206`. De productieset bestaat uit de [productie-zip](PhotoboothHub-2.0.zip), [BOM.csv](BOM.csv) en [CPL.csv](CPL.csv). De eerdere winkelmandregel PhotoboothHub-1.5_Y20 had nog de oude opdruk.
 
@@ -36,14 +56,14 @@ Y17 kwam op 12 december 2026 op €143,30, ofwel €28,66 per print.
 
 Exclusief verzending, eventuele belastingen en alles wat je apart monteert. De configuratie is FR-4, twee lagen, 1,6 mm, 116 × 129,5 mm, groen, witte opdruk, loodvrije HASL, 2 oz buitenkoper en Standard PCBA op de bovenzijde. Voor de assemblage voegt JLCPCB twee afbreekranden van 5 mm toe. De breedte inclusief randen is 126 mm. Verwijder die vóór montage in de behuizing. De productcategorie is, net als bij Y17, Sensor\Controller\Precision Instrument / Circuit Control (HS-code 853890). JLCPCB verwijdert de afbreekranden niet vóór levering. Bevestiging van productiebestand (€0,98) en plaatsing (€0,42) staan aan. Voor beide is automatische goedkeuring uitgeschakeld. De offerte rekent met 24 uur voor de print en 3 tot 4 dagen voor de assemblage. De offerte is een momentopname en de voorraad is niet gereserveerd.
 
-## Productievrijgave
+## Productiecontrole van 2.0 en eerdere series
 
 - Vergelijk de opdruk **HW Rev 2.0**, **J2 FRONT AUX**, **J8 BUTTON**, J1 met vier soldeergaten en één centreergat, en de onderste rij met 2, 2 en 3 contacten. De 25 connectorgaten zijn in Y18 nominaal 1,50 mm. Met de standaardtolerantie wordt het afgewerkte gat 1,42 tot 1,63 mm. Zie de [toelichting bij de boormaten](../README.md).
 - De 53 bestaande plaatsen, footprints, rotaties en onderdeelkeuzes zijn in Y18 regel voor regel gelijk aan Y17 en daarmee aan de gecorrigeerde Y14-bestanden. Nieuw zijn R40 op 103,0 / 118,0 mm en R41 op 105,6 / 126,9 mm, beide 0603 zonder polariteit en met hoek 0. De hoekcorrecties uit Y14 zitten al in de CPL. Pas ze niet nogmaals toe. De printcontour is gelijk gebleven. De pastalaag heeft openingen voor R40 en R41 en ook voor de lege plaatsen R39 en C22.
 - **R39 en C22 moeten in de preview leeg blijven.** R39 ligt links van J6 en C22 rechts naast U4. Ze staan niet in BOM en CPL. Er komt wel soldeerpasta op hun pads. Dat is onschadelijk. In de Y18-preview van 15 december 2026 zijn beide plaatsen leeg.
 - **Polariteit in de Y18-preview gecontroleerd op 15 december 2026.** In de plaatsingspreview van JLCPCB, in componentaanzicht met Ethernet rechts, staat de pin 1-markering van U4 linksonder en van U7, U9, U10, U11, U12, U13, U14 en Q1 linksboven. D1, D3 en D4 hebben de plus rechts. D2 heeft de plus boven en de kathodestreep onder. C7 en C14–C16 hebben de plus links en de zwarte minstreep rechts. Dat is gelijk aan de print. R40 en R41 liggen op hun pads. In de viewer is niets verschoven of gedraaid. JLCPCB noemt deze preview alleen ter referentie. Loop dezelfde lijst nog één keer na in de definitieve plaatsingstekening die JLCPCB na het bestellen ter goedkeuring voorlegt, samen met het [schema](../docs/PhotoboothHub-rev2-0.pdf).
 
-### Exportcontrole herhalen
+### Exportcontrole van 2.0 herhalen
 
 De [controlelijst met SHA-256](../docs/validation/rev2-0-production.json) hoort bij de 2.0-bestanden. Voer de volgende opdrachten uit in de projectmap met KiCad 10.0.8 en een lege vergelijkingsmap.
 

@@ -10,4 +10,4 @@ De [systeemopzet van de videobooth](docs/systeemopzet.md) beschrijft de kiosk-pc
 
 - [Kiosk-pc instellen](Kiosk-PC/Instructions.md)
 - [ESPHome-configuratie van de hub](ESP32-PhotoboothHub/PhotoboothHub.yaml)
-- [PhotoboothHub 2.0 en montagegegevens](ESP32-PhotoboothHub-PCB/README.md)
+- [PhotoboothHub 2.1, geproduceerde revisie 2.0 en montagegegevens](ESP32-PhotoboothHub-PCB/README.md)

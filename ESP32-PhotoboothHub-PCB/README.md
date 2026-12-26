@@ -1,8 +1,10 @@
-# PhotoboothHub 2.0
+# PhotoboothHub 2.1
 
-[Schema met TI-buffers](docs/PhotoboothHub-rev2-0.pdf) · [Print van boven](docs/pcb-rev2-0-top.png) · [Bestelstuklijst](docs/Bestel-BOM-rev2-0.csv) · [Productie bij JLCPCB](JLCPCB/README.md) · [Behuizing met print](enclosure/Photobooth-DIN-met-PCB-rev1-5.FCStd)
+[KiCad-project 2.1](PhotoboothHub-2.1.kicad_pro) · [Productie bij JLCPCB](JLCPCB/README.md) · [Bestelstuklijst](docs/Bestel-BOM-rev2-0.csv) · [Behuizing met print](enclosure/Photobooth-DIN-met-PCB-rev1-5.FCStd)
 
-Open [PhotoboothHub-2.0.kicad_pro](PhotoboothHub-2.0.kicad_pro) in KiCad 10 met de bijbehorende bibliotheken en het bestand **PhotoboothHub-2.0.kicad_dru**.
+**Voor de volgende serie** is revisie 2.1 voorbereid. Open het project in KiCad 10 met de [ontwerpregels](PhotoboothHub-2.1.kicad_dru). Via’s liggen vrij van de SMD-soldeervlakken. De schakeling, de componentposities, de printcontour, de connectoren, de behuizing en de firmware zijn gelijk aan 2.0. De bestaande stuklijsten en de CPL blijven geldig.
+
+**Geproduceerde serie 2.0** · [KiCad-project](PhotoboothHub-2.0.kicad_pro) · [Schema met TI-buffers](docs/PhotoboothHub-rev2-0.pdf) · [Print van boven](docs/pcb-rev2-0-top.png) · [Productiearchief](JLCPCB/PhotoboothHub-2.0.zip). Git-tag `rev-2.0` wijst naar de geproduceerde versie.
 
 **Hardwareversie 2.0** onderscheidt deze KiCad-print van de eerder via EasyEDA bestelde uitvoering. De basis is Git-tag rev-1.6 met opdruk 1.5 (Y18). Alleen de twee versieteksten op de voorzijde zijn gewijzigd. De firmware, aansluitingen en behuizing blijven gelijk. De montagebestanden met 1.5 in de naam blijven geldig.
 
@@ -85,9 +87,28 @@ Controleer de aderafwerking vóór het bedraden. De [BLT-specificaties](https://
 - **DMX-rustinstelling sinds Y18.** R40 (560 Ω) trekt D+ naar de geïsoleerde 5 V en R41 (560 Ω) trekt D− naar de DMX-massa. Als de zender uit staat, bijvoorbeeld tijdens het opstarten, blijft de lijn daardoor in rust. De ingebouwde failsafe van de THVD1500 geldt alleen voor zijn eigen ontvanger en die wordt hier niet gebruikt. De berekende rustspanning is ongeveer 0,48 V met één afsluiter van 120 Ω en ongeveer 0,25 V met twee afsluiters. Meet dit met de echte kabel en armaturen. De waarden zijn een startpunt.
 - **R39 en C22 zijn standaard leeg.** Ze liggen over de isolatiespleet tussen GND en DMX-massa en zijn bedoeld voor 100 MΩ / 3 kV (2512) en 4,7 nF / 2 kV (2220). De pads liggen minstens 3 mm uit elkaar. Monteer ze alleen als ESD- of EMC-metingen daarom vragen. Met een onderdeel op deze plaatsen is de DMX-uitgang niet meer volledig zwevend.
 
+## Controle van de soldeervlakken in 2.1
+
+Bij 2.0 zag JLCPCB te weinig soldeer op onder meer C8, R20 en U4. Tijdens het solderen vloeide tin in de via’s. De fabriek meldde geen koude soldeerverbindingen of onderbrekingen. De foto’s tonen een deel van de aansluitingen. De geometrische controle van de productie-zip vond twaalf boringen in soldeervlakken, verdeeld over elf onderdelen. Dat is geen telling van defecte verbindingen.
+
+| Groep | Pads met een via in 2.0 |
+| --- | --- |
+| Condensatoren | C8.2, C9.2 |
+| Weerstanden | R15.2, R20.1, R26.1, R28.2, R30.2, R31.1 |
+| IC’s | U4.3, U13.2, U13.5, U14.2 |
+
+Voor 2.1 zijn 27 via’s verplaatst en twee overbodige via’s bij R28 en R30 verwijderd. Twee [fysieke afstandsregels van KiCad](https://docs.kicad.org/10.0/en/pcbnew/pcbnew.html#custom_design_rules) werken ook binnen hetzelfde net. De gekozen projectgrenzen gelden van rand tot rand. De laag soldeermasker boven een via kan volgens [JLCPCB](https://jlcpcb.com/help/article/pcb-via-covering) dun zijn. Daarom blijft het boorgat ook bij een afgedekte via buiten het soldeervlak.
+
+| Afstand tot een SMD-pad | Minimum in het project | Kleinste afstand in de 2.1-zip |
+| --- | ---: | ---: |
+| Boorrand | 0,45 mm | 0,4785 mm |
+| Buitenrand van de koperring | 0,20 mm | 0,2250 mm |
+
+De [exportcontrole](JLCPCB/README.md) vergelijkt 91 via’s met alle 171 SMD-pads. De [controlelijst](docs/validation/rev2-1-production.json) bevat de vergelijking met 2.0 en de SHA-256-waarden. [ERC](docs/validation/rev2-1-erc.json) en [DRC](docs/validation/rev2-1-drc.json) geven nul meldingen, nul open verbindingen en nul schemaverschillen. De productiebestanden zijn lokaal gecontroleerd. De assemblage van 2.1 is nog niet fysiek getest.
+
 ## Controles voor 2.0
 
-[ERC](docs/validation/rev2-0-erc.json) en [DRC](docs/validation/rev2-0-drc.json) geven nul meldingen, nul open verbindingen en nul schemaverschillen. De [vergelijking met Y18](docs/validation/rev2-0-production.json) toont uitsluitend verschillen in de vooropdruk na correctie voor exportmetadata. Gebruik de [2.0-zip](JLCPCB/PhotoboothHub-2.0.zip) voor een nieuwe upload.
+De toenmalige [ERC](docs/validation/rev2-0-erc.json) en [DRC](docs/validation/rev2-0-drc.json) gaven nul meldingen. Die versie controleerde de afstand van via’s tot pads op hetzelfde net nog niet. De [vergelijking met Y18](docs/validation/rev2-0-production.json) toont uitsluitend verschillen in de vooropdruk na correctie voor exportmetadata.
 
 ## Eerdere controles voor 1.5 (Y18)
 

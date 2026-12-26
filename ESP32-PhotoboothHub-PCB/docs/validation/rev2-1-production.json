@@ -1,0 +1,78 @@
+{
+  "revision": "2.1",
+  "baseline": "rev-2.0 (3d44206)",
+  "kicad": "10.0.8",
+  "date": "2026-12-26",
+  "sha256": {
+    "PhotoboothHub-2.1.kicad_pcb": "3724673c40a34586d70539e421867d251cc3373706b9951408b05654e57551d3",
+    "PhotoboothHub-2.1.kicad_pro": "d7ed6bc8029b8b1cf6c2ddc74798302904cf3c0f65dc2209a1c171418046e3b4",
+    "PhotoboothHub-2.1.kicad_dru": "3e366a577f5b22a3877f68ae463cde795dd08a16f6177a9d897c3364557ab71a",
+    "1_P1-2.1.kicad_sch": "d3cc07ad637892deece2d674c5f572f5ccf6eb8a93a658b26a813daf46d7081d",
+    "2_P2-2.1.kicad_sch": "3496fd76aff1362f2dc463cbdc15c85faeec80c60cad717f907afb92fe8f56f9",
+    "PhotoboothHub-2.1.kicad_sch": "02a3f55a87a00863a3062b126946ad820d69d491a611719c58a5a26983f17553",
+    "DMXFixes.kicad_sym": "9555bfe14618ec193439df1745877c6724cf0c4b0425dd38c57afe06012f85a3",
+    "JLCPCB/PhotoboothHub-2.1.zip": "bc9e804992ce26bebad5aeaacdc6c8c45265b71d86bdd57b69a7c6aad0cc635c",
+    "JLCPCB/BOM.csv": "3d26b6fd616baece23ac4a669679fbce55bc8a21e6c0ebb673ce6fa6ad5c9286",
+    "JLCPCB/CPL.csv": "f8a8fa17d18da603a7b2935afbb4e10a08dcda6c39174f50f2f747aac7899ee7",
+    "Photobooth.pretty/Fuse_0470_1206.kicad_mod": "068714fc5ba0982746615deedc1702c8e46754f2bae8036385af12eead1e1616",
+    "Photobooth.pretty/Weidmueller_SL_5.08HC_02_180B_4.5SN_2445180000.kicad_mod": "540177fb0a0663c20e18992b45523c9d36c67933d148fc79ea949a297af21918",
+    "Photobooth.pretty/Weidmueller_SL_5.08HC_03_180B_4.5SN_2496200000.kicad_mod": "43f4fee49c604a3ae28c785e9a157a4bfd672536560b832af32ab0a99366eb15",
+    "Photobooth.pretty/Weidmueller_SL_5.08HC_04_180B_4.5SN_2496210000.kicad_mod": "6f041a094dbe59409da773458364aa0c66eecae62dad3827c1bd3b1b15b45546",
+    "Photobooth.pretty/Weidmueller_SL_5.08HC_04_180B_4.5SN_2496210000_Rev14_J4_J5.kicad_mod": "d7b787c339fa02b02323933ad552fb68763dae4d76af0299fd3429070e9ef8a8",
+    "Photobooth.pretty/Weidmueller_SV_7.62HP_02_180G_1930600000.kicad_mod": "bc83b63074053e83f2fa2fc39f3db65630943fd93ee9aec9d333cfb0405cdccc"
+  },
+  "production_comparison": {
+    "changed_files": [
+      "PhotoboothHub-2.1-B_Cu.gbl",
+      "PhotoboothHub-2.1-F_Cu.gtl",
+      "PhotoboothHub-2.1-F_Silkscreen.gto",
+      "PhotoboothHub-2.1-PTH.drl"
+    ],
+    "ignored": "project ID, timestamps and line endings",
+    "repeat_export_identical_except_timestamps": true,
+    "unchanged_component_drills": true,
+    "unchanged_bom_lines": 24,
+    "unchanged_cpl_placements": 55,
+    "identical_kicad_ti_position_csv_sha256": "b5ac2e035700e8d19494e4af6ad6f3c184c532bc18d0a96fa992b2e84a98150f"
+  },
+  "limits_mm": {
+    "smd_to_via_drill": 0.45,
+    "smd_to_via_copper": 0.2
+  },
+  "baseline_regression": {
+    "smd_pads": 171,
+    "vias": 93,
+    "drill_overlaps": [
+      "C8.2",
+      "C9.2",
+      "R15.2",
+      "R20.1",
+      "R26.1",
+      "R28.2",
+      "R30.2",
+      "R31.1",
+      "U13.2",
+      "U13.5",
+      "U14.2",
+      "U4.3"
+    ],
+    "pairs_below_limits": 29,
+    "kicad_errors_with_new_rules": {
+      "clearance": 29,
+      "hole_clearance": 28
+    }
+  },
+  "result": {
+    "smd_pads": 171,
+    "vias": 91,
+    "vias_moved": 27,
+    "vias_removed": 2,
+    "pairs_below_limits": 0,
+    "min_drill_gap_mm": 0.478493,
+    "min_copper_gap_mm": 0.225,
+    "drc": 0,
+    "erc": 0,
+    "unconnected": 0,
+    "schematic_parity_issues": 0
+  }
+}
