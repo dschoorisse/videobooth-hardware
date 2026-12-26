@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "Lichtvingers")(type "KiCad")(uri "${KIPRJMOD}/Lichtvingers.pretty")(options "")(descr "SK9822-001 volgens OPSCO rev B/1")))

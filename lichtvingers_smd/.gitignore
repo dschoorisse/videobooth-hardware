@@ -1,0 +1,6 @@
+*.kicad_prl
+*.lck
+~*.lock
+*-backups/
+.history/
+__pycache__/
