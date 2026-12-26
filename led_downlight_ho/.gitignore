@@ -1,0 +1,7 @@
+*.kicad_prl
+*.lck
+*-backups/
+*.FCBak
+*.FCStd[0-9]*
+.esphome/
+__pycache__/

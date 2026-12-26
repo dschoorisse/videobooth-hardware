@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="760" viewBox="0 0 1300 760">
+  <title>Inbouw van de Ø63 mm ledprint binnen de Ø64 mm rand</title>
+  <desc>Schematische doorsnede. De oorspronkelijke houder ligt met de diffuser onder. De print hangt tussen de wanden aan de twee oorspronkelijke M3-inserts. Boven de print is een optionele aluminium plaat getekend.</desc>
+  <defs>
+    <style>text{font-family:Arial,sans-serif;fill:#162c3c}.h{font-size:36px;font-weight:bold}.b{font-size:21px;font-weight:bold}.s{font-size:19px}.cap{font-size:17px;font-weight:bold;letter-spacing:2px}.dim{font-size:22px;font-weight:bold;fill:#c33d29}.guide{stroke:#637989;stroke-width:1.75;fill:none}.small{font-size:16px;fill:#425e72}</style>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4 0 8Z" fill="#c33d29"/></marker>
+    <g id="led"><rect width="57" height="42" rx="4" fill="white" stroke="#709099" stroke-width="1.5"/><rect x="13" y="33" width="31" height="10" rx="3" fill="#ffbf3e"/><path d="M14 44L-15 134H72L43 44" fill="#ffe59e" opacity=".55"/></g>
+    <g id="mount">
+      <path d="M-30 255H30V282H-30ZM-30 324H30V458H-30Z" fill="#c6d3db" stroke="#708493"/>
+      <path d="M-20 458H20V539H-20Z" fill="#d2a75a" stroke="#856621"/>
+      <path d="M-14 186H14V522H-14Z" fill="#586b78"/><rect x="-28" y="138" width="56" height="63" rx="7" fill="#5f7280"/>
+    </g>
+  </defs>
+  <rect width="1300" height="760" fill="#f9fbfd"/>
+  <text x="54" y="52" class="cap" fill="#28665b">VIDEOPAAL   /   DOWNLIGHT   /   V7</text>
+  <text x="54" y="105" class="h">De ledprint valt binnen de bestaande rand</text>
+  <text x="475" y="200" class="cap" text-anchor="middle">KABELZIJDE</text>
+  <g transform="translate(0 40)">
+    <path d="M50 566V512H140V270H155V458H795V270H810V512H900V566Z" fill="#d7e8f3" stroke="#708b9b" stroke-width="2"/>
+    <path d="M155 277V72M795 277V72" stroke-dasharray="6 6" stroke="#c33d29" stroke-width="2"/>
+    <path d="M159 95H791" stroke="#c33d29" stroke-width="2.5" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <rect x="342" y="71" width="266" height="45" fill="#f9fbfd"/>
+    <text x="475" y="103" text-anchor="middle" class="dim">Ø64 mm binnenmaat</text>
+    <path d="M162.5 201H787.5V255H162.5Z" fill="#94a7ba" stroke="#53697b" stroke-width="1.4"/>
+    <path d="M235 255H715V282H235Z" fill="#69c8d0"/>
+    <rect x="160" y="282" width="630" height="42" fill="#0c7763" stroke="#085548" stroke-width="1.5"/>
+    <text x="475" y="311" text-anchor="middle" style="fill:white" class="b">Ø63 mm   ·   1,6 mm FR-4</text>
+    <use href="#mount" x="194.07"/><use href="#mount" x="755.93"/>
+    <use href="#led" x="252" y="324"/><use href="#led" x="330" y="324"/><use href="#led" x="408" y="324"/>
+    <use href="#led" x="486" y="324"/><use href="#led" x="564" y="324"/><use href="#led" x="642" y="324"/>
+    <text x="475" y="422" text-anchor="middle" class="b">3,4 mm tot de diffuser</text>
+    <text x="475" y="522" text-anchor="middle" class="b">Bestaande diffuser</text>
+    <path class="guide" d="M789 225H935M811 271H895V310H935M780 391H935M776 486H935"/>
+    <text x="955" y="213" class="b">Aluminium · 2 mm</text>
+    <text x="955" y="239" class="s">Optie met isolerende pads</text>
+    <text x="955" y="302" class="b">Opstaande rand</text>
+    <text x="955" y="328" class="s">0,5 mm vrij per kant</text>
+    <text x="955" y="383" class="b">Afstandbus · 5 mm</text>
+    <text x="955" y="410" class="s">Vanaf de vlakke bodem</text>
+    <text x="955" y="479" class="b">Messing M3-insert</text>
+    <text x="955" y="505" class="s">Hartafstand 56,19 mm</text>
+  </g>
+  <text x="54" y="653" class="cap">LICHTZIJDE</text>
+  <path d="M54 678H1246" stroke="#c4d2da"/>
+  <text x="54" y="710" class="s">De Ø85 mm flens en het gat in het hout blijven ongewijzigd. Het witte achterdeksel vervalt.</text>
+  <text x="54" y="738" class="small">Nominale maten. Hoogte vergroot weergegeven. De plaat en schroefkoppen steken aan de kabelzijde boven de rand uit.</text>
+</svg>

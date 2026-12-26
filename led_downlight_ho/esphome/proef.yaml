@@ -1,0 +1,31 @@
+# Zelfstandige configuratietest. De definitieve hub gebruikt ook MQTT en de andere lichtuitgangen.
+esphome:
+  name: downlight-proef
+
+esp32:
+  board: esp32-poe
+  framework:
+    type: esp-idf
+
+external_components:
+  - source:
+      type: local
+      path: components
+    components: [downlight_sk9822]
+
+spi:
+  - id: spi_downlight
+    interface: software
+    clk_pin: GPIO13
+    mosi_pin: GPIO14
+
+light:
+  - platform: downlight_sk9822
+    id: downlight_light
+    name: "Downlight LED Strip"
+    spi_id: spi_downlight
+    data_rate: 500kHz
+    num_leds: 60  # 61 voor één extra pixel aan OUT, 120 voor twee complete printen.
+    current_code: 5
+    restore_mode: ALWAYS_OFF
+    default_transition_length: 0.2s

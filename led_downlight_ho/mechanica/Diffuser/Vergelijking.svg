@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="542" viewBox="0 0 1200 542">
+<title>Doorsnede van v7 en de 2 mm proefversie</title>
+<style>text{font-family:Arial,sans-serif;fill:#172f40;text-anchor:middle}.hd{font-weight:bold;font-size:24px}.note{font-size:18px;fill:#486174}</style>
+<rect width="1200" height="542" fill="#f7fafc"/>
+<text x="600" y="52" style="font-weight:bold;font-size:32px">Meer ruimte tussen de leds en het lichtvlak</text>
+<text x="600" y="85" class="note">De Ø63 mm print en de twee messing inserts blijven op dezelfde hoogte.</text>
+<path d="M600 121V456M40 480H1160" stroke="#cedde4" stroke-width="1.5"/>
+<g transform="translate(304 0)">
+ <text y="135" class="hd">Huidige houder v7</text>
+ <text y="162" class="note">60 leds op de nieuwe print</text>
+ <path d="M-255 419V379H-201V199H-192V339H-141.56V339H141.56V339H192V199H201V379H255V419Z" fill="#d0e6f4" stroke="#688ca3" stroke-width="1.8"/>
+ <rect x="-189" y="207" width="378" height="32" fill="#0b7364" rx="2"/>
+ <text y="229" style="fill:white;font-size:17px;font-weight:bold">Ledprint  ·  1,6 mm</text>
+ <g transform="translate(-168.56,0)"><rect x="-18" y="239" width="36" height="100" fill="#becdd6" stroke="#7f93a0"/><rect x="-12" y="339" width="24" height="60" fill="#deac55" stroke="#8f621e"/><rect x="-8" y="185" width="16" height="202" fill="#526579"/><rect x="-17" y="181" width="34" height="26" rx="4" fill="#526579"/></g><g transform="translate(168.56,0)"><rect x="-18" y="239" width="36" height="100" fill="#becdd6" stroke="#7f93a0"/><rect x="-12" y="339" width="24" height="60" fill="#deac55" stroke="#8f621e"/><rect x="-8" y="185" width="16" height="202" fill="#526579"/><rect x="-17" y="181" width="34" height="26" rx="4" fill="#526579"/></g>
+ <g transform="translate(-112.8,239)"><rect x="-16.2" width="32.4" height="32" rx="2.5" fill="#fff" stroke="#7f93a0"/><rect x="-10" y="24" width="20" height="9" rx="2" fill="#f3bd4d"/></g><g transform="translate(-67.67999999999999,239)"><rect x="-16.2" width="32.4" height="32" rx="2.5" fill="#fff" stroke="#7f93a0"/><rect x="-10" y="24" width="20" height="9" rx="2" fill="#f3bd4d"/></g><g transform="translate(-22.56,239)"><rect x="-16.2" width="32.4" height="32" rx="2.5" fill="#fff" stroke="#7f93a0"/><rect x="-10" y="24" width="20" height="9" rx="2" fill="#f3bd4d"/></g><g transform="translate(22.56,239)"><rect x="-16.2" width="32.4" height="32" rx="2.5" fill="#fff" stroke="#7f93a0"/><rect x="-10" y="24" width="20" height="9" rx="2" fill="#f3bd4d"/></g><g transform="translate(67.67999999999999,239)"><rect x="-16.2" width="32.4" height="32" rx="2.5" fill="#fff" stroke="#7f93a0"/><rect x="-10" y="24" width="20" height="9" rx="2" fill="#f3bd4d"/></g><g transform="translate(112.8,239)"><rect x="-16.2" width="32.4" height="32" rx="2.5" fill="#fff" stroke="#7f93a0"/><rect x="-10" y="24" width="20" height="9" rx="2" fill="#f3bd4d"/></g>
+ <path d="M0 271V339" stroke="#c7532d" stroke-width="2"/>
+ <path d="M0 271l-5 9h10ZM0 339l-5 -9h10Z" fill="#c7532d"/>
+ <text x="12" y="311" style="text-anchor:start;fill:#ba4722;font-size:18px;font-weight:bold">3,4 mm</text>
+ <text y="385" style="font-size:18px;font-weight:bold;fill:#234f6a">Lichtvlak 4,0 mm</text>
+ <text y="455" class="note">Lichtzijde</text>
+</g><g transform="translate(896 0)">
+ <text y="135" class="hd">Dunnere diffuser</text>
+ <text y="162" class="note">Dezelfde print en afstandbussen</text>
+ <path d="M-255 419V379H-201V199H-192V339H-141.56V379H141.56V339H192V199H201V379H255V419Z" fill="#d0e6f4" stroke="#688ca3" stroke-width="1.8"/>
+ <rect x="-189" y="207" width="378" height="32" fill="#0b7364" rx="2"/>
+ <text y="229" style="fill:white;font-size:17px;font-weight:bold">Ledprint  ·  1,6 mm</text>
+ <g transform="translate(-168.56,0)"><rect x="-18" y="239" width="36" height="100" fill="#becdd6" stroke="#7f93a0"/><rect x="-12" y="339" width="24" height="60" fill="#deac55" stroke="#8f621e"/><rect x="-8" y="185" width="16" height="202" fill="#526579"/><rect x="-17" y="181" width="34" height="26" rx="4" fill="#526579"/></g><g transform="translate(168.56,0)"><rect x="-18" y="239" width="36" height="100" fill="#becdd6" stroke="#7f93a0"/><rect x="-12" y="339" width="24" height="60" fill="#deac55" stroke="#8f621e"/><rect x="-8" y="185" width="16" height="202" fill="#526579"/><rect x="-17" y="181" width="34" height="26" rx="4" fill="#526579"/></g>
+ <g transform="translate(-112.8,239)"><rect x="-16.2" width="32.4" height="32" rx="2.5" fill="#fff" stroke="#7f93a0"/><rect x="-10" y="24" width="20" height="9" rx="2" fill="#f3bd4d"/></g><g transform="translate(-67.67999999999999,239)"><rect x="-16.2" width="32.4" height="32" rx="2.5" fill="#fff" stroke="#7f93a0"/><rect x="-10" y="24" width="20" height="9" rx="2" fill="#f3bd4d"/></g><g transform="translate(-22.56,239)"><rect x="-16.2" width="32.4" height="32" rx="2.5" fill="#fff" stroke="#7f93a0"/><rect x="-10" y="24" width="20" height="9" rx="2" fill="#f3bd4d"/></g><g transform="translate(22.56,239)"><rect x="-16.2" width="32.4" height="32" rx="2.5" fill="#fff" stroke="#7f93a0"/><rect x="-10" y="24" width="20" height="9" rx="2" fill="#f3bd4d"/></g><g transform="translate(67.67999999999999,239)"><rect x="-16.2" width="32.4" height="32" rx="2.5" fill="#fff" stroke="#7f93a0"/><rect x="-10" y="24" width="20" height="9" rx="2" fill="#f3bd4d"/></g><g transform="translate(112.8,239)"><rect x="-16.2" width="32.4" height="32" rx="2.5" fill="#fff" stroke="#7f93a0"/><rect x="-10" y="24" width="20" height="9" rx="2" fill="#f3bd4d"/></g>
+ <path d="M0 271V379" stroke="#c7532d" stroke-width="2"/>
+ <path d="M0 271l-5 9h10ZM0 379l-5 -9h10Z" fill="#c7532d"/>
+ <text x="12" y="331" style="text-anchor:start;fill:#ba4722;font-size:18px;font-weight:bold">5,4 mm</text>
+ <text y="405" style="font-size:18px;font-weight:bold;fill:#234f6a">Lichtvlak 2,0 mm</text>
+ <text y="455" class="note">Lichtzijde</text>
+</g>
+<text x="600" y="517" class="note">Schematische doorsnede met vergrote hoogte. De aluminium achterplaat is hier weggelaten.</text>
+</svg>
