@@ -1,0 +1,23 @@
+Gebruik;Leverancier;Fabrikantnummer;Positie;Onderdeel;Per hub;Nodig voor 5;Bestel voor 5;Voorraad 18-12-2026;Valuta;Stukprijs bij afname voor 5;Productpagina
+Elektronica;DigiKey;1930600000;J1;Printdeel voeding;1;5;5;68;EUR;4,46;https://www.digikey.nl/nl/products/detail/weidm%C3%BCller/1930600000/4019678
+Elektronica;DigiKey;1929930000;J1;Kabelstekker voeding;1;5;5;78;EUR;6,33;https://www.digikey.nl/nl/products/detail/weidm%C3%BCller/1929930000/4012744
+Elektronica;DigiKey;1146730000;J2/J7/J8;Printdeel 2-polig;3;15;15;1051;EUR;0,9;https://www.digikey.nl/nl/products/detail/weidm%C3%BCller/1146730000/4017494
+Elektronica;DigiKey;1943580000;J2/J7/J8;Kabelstekker BLZP 2-polig;3;15;15;5904;EUR;2,339;https://www.digikey.nl/nl/products/detail/weidm%C3%BCller/1943580000/2194842
+Elektronica;DigiKey;1146750000;J6;Printdeel 3-polig;1;5;5;128;EUR;1,78;https://www.digikey.nl/nl/products/detail/weidm%C3%BCller/1146750000/4017514
+Elektronica;DigiKey;1943590000;J6;Kabelstekker BLZP 3-polig;1;5;5;2060;EUR;4,71;https://www.digikey.nl/nl/products/detail/weidm%C3%BCller/1943590000/2194843
+Elektronica;DigiKey;1146780000;J3/J4/J5;Printdeel 4-polig;3;15;15;299;EUR;1,659;https://www.digikey.nl/nl/products/detail/weidm%C3%BCller/1146780000/4017535
+Elektronica;DigiKey;1943600000;J3/J4/J5;Kabelstekker BLZP 4-polig;3;15;15;2159;EUR;4,318;https://www.digikey.nl/nl/products/detail/weidm%C3%BCller/1943600000/2194844
+Elektronica;DigiKey;ESP32-POE-ISO;U2;Olimex WROOM;1;5;5;211;EUR;25,71;https://www.digikey.nl/nl/products/detail/olimex-ltd/ESP32-POE-ISO/10258716
+Elektronica;DigiKey;3568;F1-F4;Keystone MINI-zekeringhouder;4;20;20;128264;EUR;0,893;https://www.digikey.nl/nl/products/detail/keystone-electronics/3568/2137306
+Elektronica;DigiKey;M20-9990246;JP1;Harwin pinheader;1;5;5;193124;EUR;0,09;https://www.digikey.nl/nl/products/detail/harwin-inc/M20-9990246/3728226
+Elektronica;DigiKey;M7566-46;JP1;Harwin jumper;1;5;5;1979;EUR;0,37;https://www.digikey.nl/nl/products/detail/harwin-inc/M7566-46/3922846
+Elektronica;DigiKey;M20-7821046;U2 EXT1/EXT2;Harwin socket 1x10;2;10;10;1559;EUR;2,28;https://www.digikey.nl/nl/products/detail/harwin-inc/M20-7821046/3727814
+Elektronica;DigiKey;0297025.WXNV;F1;Littelfuse MINI 25 A;1;5;5;40783;EUR;0,3;https://www.digikey.nl/nl/products/detail/littelfuse-inc/0297025-WXNV/146602
+Elektronica;DigiKey;0297020.WXNV;F2;Littelfuse MINI 20 A;1;5;5;64175;EUR;0,3;https://www.digikey.nl/nl/products/detail/littelfuse-inc/0297020-WXNV/146599
+Elektronica;DigiKey;0297003.WXNV;F3/F4;Littelfuse MINI 3 A;2;10;10;80614;EUR;0,277;https://www.digikey.nl/nl/products/detail/littelfuse-inc/0297003-WXNV/146575
+Alleen indien nodig;DigiKey;M20-9991046;U2 EXT1/EXT2;Harwin tegenpinstrip alleen als deze ontbreekt op module;2;10;10;4665;EUR;0,302;https://www.digikey.nl/nl/products/detail/harwin-inc/M20-9991046/3727810
+Elektronica;TME;TMR 1-0511;U3;TRACO geïsoleerde DC/DC-converter;1;5;5;84;USD;8,93;https://www.tme.eu/en/details/tmr1-0511/dc-dc-converters/traco-power/tmr-1-0511/
+Elektronica;LCSC;BRD-SS-105L;K3;QLRELAY relais C22384955;1;5;5;223;USD;0,6182;https://www.lcsc.com/product-detail/C22384955.html
+Behuizing;TME;3304812;Print + DIN-clips;Bossard 3×8 kunststofschroef;8;40;100;13900;;;https://www.tme.eu/nl/details/b3x8_bn20173/
+Behuizing;TME;1000039;Frame + serviceluik;Bossard DIN 912 M3×8 in plaats van Fabory 07015.030.008 (maatalternatief);6;30;100;6500;;;https://www.tme.eu/en/details/b3x8_bn272/bolts/bossard/1000039/
+Behuizing;3DJake;RX-M3x5.7;Basis + frame;ruthex M3×5,7 smeltinsert. Zak 100 kost EUR 9,09 incl. btw;6;30;100;Op voorraad;;;https://www.3djake.nl/ruthex/schroefdraadinzetstukken-m3-100-stuks

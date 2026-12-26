@@ -1,6 +1,8 @@
 # PhotoboothHub 2.0 bij JLCPCB
 
-Gebruik voor **HW Rev 2.0** de [productie-zip](PhotoboothHub-2.0.zip), [BOM.csv](BOM.csv) en [CPL.csv](CPL.csv). De bestaande winkelmandregel PhotoboothHub-1.5_Y20 heeft nog de oude opdruk. Upload 2.0 apart en controleer de plaatsingspreview opnieuw.
+**HW Rev 2.0 is geproduceerd.** Git-tag `rev-2.0` markeert de productieversie in commit `3d44206`. De productieset bestaat uit de [productie-zip](PhotoboothHub-2.0.zip), [BOM.csv](BOM.csv) en [CPL.csv](CPL.csv). De eerdere winkelmandregel PhotoboothHub-1.5_Y20 had nog de oude opdruk.
+
+Voor de losse onderdelen van vijf hubs met BLZP-connectoren zijn er een [inkooplijst](../docs/Los-bestellen-rev2-0-BLZP.csv) en een [DigiKey-importbestand](../docs/DigiKey-5-hubs-BLZP.csv).
 
 ## Historie van de vorige uitvoering
 
